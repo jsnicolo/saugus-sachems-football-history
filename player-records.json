@@ -4941,7 +4941,7 @@
       "name": "Darren McCullough",
       "position": "LB",
       "schoolClass": "1987",
-      "bio": "Darren McCullough ranks among the best all-around players in Sachems history and is one of the few Saugus players to earn Lynn Item All-Scholastic honors twice.\n\nAs a junior in 1985, he recorded 123 tackles and four interceptions while playing linebacker and defensive back. On offense, he rushed for 442 yards and added 232 receiving yards, finishing with six total touchdowns. He earned Northeastern Conference All-Star honors that season, and the Boston Globe listed him on the East roster for the 1986 Harry Agganis All-Star game.\n\nAs a senior in 1986, McCullough again led the team in tackles and rushed for 1,081 yards and 11 touchdowns. His standout performance came against Danvers, when he rushed for 225 yards and four touchdowns while also making 16 tackles. That effort earned him the Item/Coca-Cola Gold Helmet Award.\n\nHis senior honors also included Northeastern Conference All-Star recognition at back and selection to the North squad for the 1987 Shriners Football Classic. He continued in college football at Springfield, whose 1987 roster lists him as a running back from Saugus.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 1997.",
+      "bio": "Darren McCullough ranks among the best all-around players in Sachems history and is one of the few Saugus players to earn Lynn Item All-Scholastic honors twice.\n\nAs a junior in 1985, he recorded 123 tackles and four interceptions while playing linebacker and defensive back. On offense, he rushed for 442 yards and added 232 receiving yards, finishing with six total touchdowns. He earned Northeastern Conference All-Star honors that season, and the Boston Globe listed him on the East roster for the 1986 Harry Agganis All-Star game.\n\nAs a senior in 1986, McCullough again led the team in tackles and rushed for 1,081 yards and 11 touchdowns. On October 4, he carried 36 times for 229 yards and scored all four touchdowns in a 24–14 win over Danvers. He also made 16 unassisted tackles and recorded two sacks, earning the Item/Coca-Cola Gold Helmet. The game report and Division 2 capsule give him 229 yards. The Item’s season-end profile gives him 225.\n\nHis senior honors also included Northeastern Conference All-Star recognition at back and selection to the North squad for the 1987 Shriners Football Classic. He continued in college football at Springfield, whose 1987 roster lists him as a running back from Saugus.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 1997.",
       "row": 17,
       "hallOfFameYear": 1997,
       "sources": [
@@ -4956,6 +4956,14 @@
         {
           "label": "Boston Globe, School Notebook (1986) · Harry Agganis East roster",
           "url": "documents/1986-boston-globe-agganis-east-roster.webp"
+        },
+        {
+          "label": "Newspaper game report · Saugus 24, Danvers 14",
+          "url": "documents/1986-10-04-saugus-danvers-game-report.png"
+        },
+        {
+          "label": "Division 2 offense · Darren McCullough",
+          "url": "documents/1986-10-04-darren-mccullough-division-2-offense.png"
         },
         {
           "label": "The 1986 Item Football All-Stars · Darren McCullough",
@@ -10682,9 +10690,45 @@
       "schoolClass": "Sr.",
       "values": {
         "Rushing Yards": 1081,
-        "Rushing Touchdowns": 11
+        "Rushing Touchdowns": 11,
+        "Carries": 36
       },
-      "row": 10
+      "row": 10,
+      "statSources": {
+        "Carries": {
+          "clipping": "Newspaper game report and Division 2 performance capsule · Oct. 4, 1986 vs. Danvers",
+          "note": "Carries documented against Danvers.",
+          "partial": true
+        }
+      }
+    },
+    {
+      "category": "Defensive",
+      "year": 1986,
+      "name": "Darren McCullough",
+      "schoolClass": "Sr.",
+      "values": {
+        "Tackles": 16,
+        "Solo Tackles": 16,
+        "Sacks": 2
+      },
+      "statSources": {
+        "Tackles": {
+          "clipping": "Newspaper game report and Division 2 performance capsule · Oct. 4, 1986 vs. Danvers",
+          "note": "Documented against Danvers.",
+          "partial": true
+        },
+        "Solo Tackles": {
+          "clipping": "Newspaper game report and Division 2 performance capsule · Oct. 4, 1986 vs. Danvers",
+          "note": "Documented against Danvers.",
+          "partial": true
+        },
+        "Sacks": {
+          "clipping": "Newspaper game report and Division 2 performance capsule · Oct. 4, 1986 vs. Danvers",
+          "note": "Documented against Danvers.",
+          "partial": true
+        }
+      }
     },
     {
       "category": "Rushing",

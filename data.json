@@ -6736,6 +6736,13 @@
       "sourceRow": 91,
       "games": [
         {
+          "date": "1986-10-04",
+          "opponent": "Danvers",
+          "result": "W 24–14",
+          "status": "Played",
+          "sourceUrl": "documents/1986-10-04-saugus-danvers-game-report.png"
+        },
+        {
           "date": "—",
           "opponent": "Peabody",
           "result": "L 12–33",
@@ -6744,6 +6751,18 @@
       ],
       "scheduleNote": "Partial schedule. Additional results are being documented.",
       "seasonSources": [
+        {
+          "label": "Newspaper game report · Saugus 24, Danvers 14",
+          "url": "documents/1986-10-04-saugus-danvers-game-report.png"
+        },
+        {
+          "label": "Division 2 offense · Darren McCullough",
+          "url": "documents/1986-10-04-darren-mccullough-division-2-offense.png"
+        },
+        {
+          "label": "Daily Evening Item · McCullough’s Gold Helmet and season profile",
+          "url": "photos/honors-IMG_4170.webp"
+        },
         {
           "label": "Thanksgiving result · Daily Evening Item, Nov. 21, 1995, p. 21; IMG_4048.jpg",
           "url": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/thanksgiving-IMG_4048.webp"
@@ -6764,7 +6783,7 @@
           "label": "2004 Shriners Football Classic program · p. 106 · Darren McCullough"
         }
       ],
-      "seasonNote": "Darren McCullough represented Saugus in the 1987 Shriners Football Classic on the North squad."
+      "seasonNote": "On October 4, Saugus beat Danvers 24–14 to improve to 2–1. Darren McCullough carried 36 times for 229 yards and all four Saugus touchdowns, made 16 unassisted tackles and recorded two sacks. He earned the Item/Coca-Cola Gold Helmet. Two contemporary clippings give him 229 yards, and the Item’s season-end profile gives him 225.\n\nDarren McCullough represented Saugus in the 1987 Shriners Football Classic on the North squad."
     },
     {
       "year": 1987,
