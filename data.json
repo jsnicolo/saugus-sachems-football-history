@@ -6692,7 +6692,7 @@
       "league": "Northeastern Conference",
       "title": null,
       "players": "Daren Thomas (Captain), Shane Meredith (Captain), Robert Cunio (Captain)",
-      "awards": "Darren McCullough - Lynn Item and NEC",
+      "awards": "Darren McCullough - Lynn Item and NEC (Defensive Line)\nArthur Brickley - NEC (Offensive Line)",
       "nickname": "Sachems",
       "sourceRow": 90,
       "games": [
@@ -6720,9 +6720,13 @@
         {
           "label": "Boston Globe, School Notebook (1986) · Harry Agganis East roster",
           "url": "documents/1986-boston-globe-agganis-east-roster.webp"
+        },
+        {
+          "label": "Northeastern All-Stars · Arthur Brickley and Darren McCullough",
+          "url": "documents/1985-nec-all-stars-brickley-mccullough.jpeg"
         }
       ],
-      "seasonNote": "Junior Darren McCullough earned Lynn Item All-Scholastic and Northeastern Conference All-Star honors. The Boston Globe named him as Saugus’s representative on the East roster for the 1986 Harry Agganis All-Star game at Manning Bowl in Lynn."
+      "seasonNote": "Junior Darren McCullough earned Lynn Item All-Scholastic and was named to the Northeastern Conference defensive line. Senior Arthur Brickley made the NEC offensive line. The Boston Globe named him as Saugus’s representative on the East roster for the 1986 Harry Agganis All-Star game at Manning Bowl in Lynn."
     },
     {
       "year": 1986,
@@ -6736,6 +6740,13 @@
       "sourceRow": 91,
       "games": [
         {
+          "date": "—",
+          "opponent": "Winthrop",
+          "result": "L 14–22",
+          "status": "Season opener",
+          "sourceUrl": "documents/1986-saugus-winthrop-game-report.jpeg"
+        },
+        {
           "date": "1986-10-04",
           "opponent": "Danvers",
           "result": "W 24–14",
@@ -6744,9 +6755,17 @@
         },
         {
           "date": "—",
+          "opponent": "Lynn English",
+          "result": "W 29–6",
+          "status": "Played",
+          "sourceUrl": "documents/1986-saugus-lynn-english-game-report.jpeg"
+        },
+        {
+          "date": "—",
           "opponent": "Peabody",
           "result": "L 12–33",
-          "status": "Thanksgiving"
+          "status": "Thanksgiving",
+          "sourceUrl": "documents/1986-globe-saugus-peabody-thanksgiving.jpeg"
         }
       ],
       "scheduleNote": "Partial schedule. Additional results are being documented.",
@@ -6781,9 +6800,25 @@
         },
         {
           "label": "2004 Shriners Football Classic program · p. 106 · Darren McCullough"
+        },
+        {
+          "label": "Newspaper roundup · Winthrop opener",
+          "url": "documents/1986-saugus-winthrop-game-report.jpeg"
+        },
+        {
+          "label": "Newspaper roundup · Lynn English game",
+          "url": "documents/1986-saugus-lynn-english-game-report.jpeg"
+        },
+        {
+          "label": "Boston Globe · Ed Giulotti’s Thanksgiving report",
+          "url": "documents/1986-globe-saugus-peabody-thanksgiving.jpeg"
+        },
+        {
+          "label": "Boston Globe · Larry Ames’s 1987 Agganis East roster",
+          "url": "documents/1987-globe-agganis-east-mccullough.jpeg"
         }
       ],
-      "seasonNote": "On October 4, Saugus beat Danvers 24–14 to improve to 2–1. Darren McCullough carried 36 times for 229 yards and all four Saugus touchdowns, made 16 unassisted tackles and recorded two sacks. He earned the Item/Coca-Cola Gold Helmet. Two contemporary clippings give him 229 yards, and the Item’s season-end profile gives him 225.\n\nDarren McCullough represented Saugus in the 1987 Shriners Football Classic on the North squad."
+      "seasonNote": "McCullough ran 26 times for 167 yards and both touchdowns in the 22–14 opening loss to Winthrop. The game was tied 14–14 midway through the fourth when a bad punt snap gave Winthrop the ball at the Saugus one, and Ron Tallent scored on the next play.\n\nOn October 4, Saugus beat Danvers 24–14 to improve to 2–1. Darren McCullough carried 36 times for 229 yards and all four Saugus touchdowns, made 16 unassisted tackles and recorded two sacks. He earned the Item/Coca-Cola Gold Helmet. Two contemporary clippings give him 229 yards, and the Item’s season-end profile gives him 225.\n\nMcCullough ran 29 times for 132 yards and two touchdowns in the 29–6 victory over Lynn English, which put Saugus at 3–4–1. Joe Barressi ran for a score, threw for another and passed for two conversions.\n\nOn Thanksgiving, unbeaten Peabody won 33–12. The Boston Globe credited McCullough with 53 rushing yards, 14 in the first half. Barressi completed one of six passes for eight yards, and freshman Marc Fauci shared quarterback duties in the second half and led two late scoring drives. Saugus finished 3–6–1.\n\nMcCullough wore No. 45 on the North roster for the 1987 Shriners Football Classic and was listed as No. 85 on the East roster for the 26th Harry Agganis All-Star Game."
     },
     {
       "year": 1987,
