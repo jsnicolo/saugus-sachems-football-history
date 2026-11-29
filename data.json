@@ -2434,6 +2434,26 @@
     },
     {
       "year": 1940,
+      "seasonPhotos": [
+        {
+          "file": "photos/1940-saugus-yearbook-1.webp",
+          "alt": "Yearbook collage of player portraits, game action and the marching band",
+          "width": 1014,
+          "height": 1291
+        },
+        {
+          "file": "photos/1940-saugus-yearbook-2.webp",
+          "alt": "Yearbook collage 2 of player portraits and game action",
+          "width": 1008,
+          "height": 1273
+        },
+        {
+          "file": "photos/1940-saugus-yearbook-3.webp",
+          "alt": "Yearbook collage 3 of player portraits and game action",
+          "width": 1008,
+          "height": 1270
+        }
+      ],
       "coach": "Charles \"Buzz\" Harvey",
       "record": "5 - 3 - 2",
       "league": "Independent ",
