@@ -3290,6 +3290,15 @@
     },
     {
       "year": 1946,
+      "seasonPhotos": [
+        {
+          "file": "photos/1946-saugus-team.webp",
+          "alt": "Saugus High football team and printed roster",
+          "width": 1206,
+          "height": 722,
+          "caption": "This portrait also appears under 1945. The season it depicts is uncertain."
+        }
+      ],
       "coach": "Dave Lucey",
       "record": "4 - 4 - 2",
       "league": "Independent ",
@@ -3402,6 +3411,14 @@
     },
     {
       "year": 1947,
+      "seasonPhotos": [
+        {
+          "file": "photos/1947-saugus-team.webp",
+          "alt": "Saugus High football team and printed roster",
+          "width": 1176,
+          "height": 754
+        }
+      ],
       "coach": "John Janusas",
       "record": "7 - 3",
       "league": "Independent",
@@ -3604,6 +3621,14 @@
     },
     {
       "year": 1948,
+      "seasonPhotos": [
+        {
+          "file": "photos/1948-saugus-team.webp",
+          "alt": "Saugus High football team and printed roster",
+          "width": 1353,
+          "height": 584
+        }
+      ],
       "coach": "John Janusas",
       "record": "3 - 8",
       "league": "Northeastern Conference",
@@ -4174,6 +4199,14 @@
     },
     {
       "year": 1951,
+      "seasonPhotos": [
+        {
+          "file": "photos/1951-saugus-team.webp",
+          "alt": "Saugus High football team and printed roster",
+          "width": 1357,
+          "height": 773
+        }
+      ],
       "coach": "John Janusas",
       "record": "6 - 2 - 3",
       "league": "Northeastern Conference",
@@ -4293,6 +4326,14 @@
     },
     {
       "year": 1952,
+      "seasonPhotos": [
+        {
+          "file": "photos/1952-saugus-team.webp",
+          "alt": "Saugus High football team and printed roster",
+          "width": 1128,
+          "height": 764
+        }
+      ],
       "coach": "John Janusas",
       "record": "1 - 9",
       "league": "Northeastern Conference",
@@ -4327,6 +4368,14 @@
     },
     {
       "year": 1953,
+      "seasonPhotos": [
+        {
+          "file": "photos/1953-saugus-team.webp",
+          "alt": "Saugus High football team and printed roster",
+          "width": 1167,
+          "height": 917
+        }
+      ],
       "coach": "John Janusas",
       "record": "6 - 1 - 1",
       "league": "North Shore League",
@@ -4476,6 +4525,14 @@
     },
     {
       "year": 1954,
+      "seasonPhotos": [
+        {
+          "file": "photos/1954-saugus-team.webp",
+          "alt": "Saugus High football team and printed roster",
+          "width": 1133,
+          "height": 617
+        }
+      ],
       "coach": "John Janusas",
       "record": "6 - 3",
       "league": "Northeastern Conference",
@@ -4579,6 +4636,14 @@
     },
     {
       "year": 1955,
+      "seasonPhotos": [
+        {
+          "file": "photos/1955-saugus-team.webp",
+          "alt": "Saugus High football team and printed roster",
+          "width": 1176,
+          "height": 566
+        }
+      ],
       "coach": "John Janusas",
       "record": "1 - 7",
       "league": "Northeastern Conference",
@@ -4653,6 +4718,14 @@
     },
     {
       "year": 1956,
+      "seasonPhotos": [
+        {
+          "file": "photos/1956-saugus-team.webp",
+          "alt": "Saugus High football team and printed roster",
+          "width": 1536,
+          "height": 843
+        }
+      ],
       "coach": "John Janusas",
       "record": "4 - 4",
       "league": "Northeastern Conference",
@@ -4683,6 +4756,14 @@
     },
     {
       "year": 1957,
+      "seasonPhotos": [
+        {
+          "file": "photos/1957-saugus-team.webp",
+          "alt": "Saugus High football team and printed roster",
+          "width": 1334,
+          "height": 1179
+        }
+      ],
       "coach": "John Janusas",
       "record": "5 - 3",
       "league": "Northeastern Conference",
