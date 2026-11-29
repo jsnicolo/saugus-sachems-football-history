@@ -2875,10 +2875,9 @@
       "seasonPhotos": [
         {
           "file": "photos/1943-saugus-team.webp",
-          "alt": "Yearbook football team portrait and printed roster",
+          "alt": "Saugus High football team and printed roster",
           "width": 1206,
-          "height": 786,
-          "caption": "This scan shows the same portrait as the 1944 season entry. The season it depicts is uncertain."
+          "height": 786
         }
       ],
       "coach": "Dave Lucey",
@@ -3004,10 +3003,10 @@
       "year": 1944,
       "seasonPhotos": [
         {
-          "file": "photos/1944-saugus-team.webp",
+          "file": "photos/1944-saugus-football-squad.webp",
           "alt": "Saugus High football team and yearbook roster",
           "width": 1206,
-          "height": 788
+          "height": 924
         }
       ],
       "coach": "Dave Lucey",
