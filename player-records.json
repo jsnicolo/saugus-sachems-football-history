@@ -9027,6 +9027,622 @@
   ],
   "stats": [
     {
+      "category": "Scoring",
+      "year": 1931,
+      "name": "Harry Gates",
+      "schoolClass": "",
+      "values": {
+        "Total Touchdowns": 4,
+        "Points": 24
+      },
+      "statSources": {
+        "Total Touchdowns": {
+          "clipping": "Contemporary newspaper report · Saugus 52, Hamilton 0, Nov. 11, 1931",
+          "note": "Touchdown types are unspecified in the season account.",
+          "partial": true
+        },
+        "Points": {
+          "clipping": "Contemporary newspaper report · Saugus 52, Hamilton 0, Nov. 11, 1931",
+          "note": "Touchdown types are unspecified in the season account.",
+          "partial": true
+        }
+      }
+    },
+    {
+      "category": "Scoring",
+      "year": 1931,
+      "name": "Woodman",
+      "schoolClass": "",
+      "values": {
+        "Total Touchdowns": 2,
+        "Points": 12
+      },
+      "statSources": {
+        "Total Touchdowns": {
+          "clipping": "Contemporary newspaper report · Saugus 52, Hamilton 0, Nov. 11, 1931",
+          "note": "Touchdown types are unspecified in the season account.",
+          "partial": true
+        },
+        "Points": {
+          "clipping": "Contemporary newspaper report · Saugus 52, Hamilton 0, Nov. 11, 1931",
+          "note": "Touchdown types are unspecified in the season account.",
+          "partial": true
+        }
+      }
+    },
+    {
+      "category": "Scoring",
+      "year": 1931,
+      "name": "O’Neill",
+      "schoolClass": "",
+      "values": {
+        "Total Touchdowns": 2,
+        "Points": 12
+      },
+      "statSources": {
+        "Total Touchdowns": {
+          "clipping": "Contemporary newspaper report · Saugus 52, Hamilton 0, Nov. 11, 1931",
+          "note": "Touchdown types are unspecified in the season account.",
+          "partial": true
+        },
+        "Points": {
+          "clipping": "Contemporary newspaper report · Saugus 52, Hamilton 0, Nov. 11, 1931",
+          "note": "Touchdown types are unspecified in the season account.",
+          "partial": true
+        }
+      }
+    },
+    {
+      "category": "Kicking",
+      "year": 1931,
+      "name": "Joe Scarozza",
+      "schoolClass": "",
+      "values": {
+        "Extra Points": 4
+      },
+      "statSources": {
+        "Extra Points": {
+          "clipping": "Contemporary newspaper report · Saugus 52, Hamilton 0, Nov. 11, 1931",
+          "note": "Four extra points against Hamilton.",
+          "partial": true
+        }
+      }
+    },
+    {
+      "category": "Scoring",
+      "year": 1931,
+      "name": "Joe Scarozza",
+      "schoolClass": "",
+      "values": {
+        "Points": 4
+      },
+      "statSources": {
+        "Points": {
+          "clipping": "Contemporary newspaper report · Saugus 52, Hamilton 0, Nov. 11, 1931",
+          "note": "Four extra points against Hamilton.",
+          "partial": true
+        }
+      }
+    },
+    {
+      "category": "Scoring",
+      "year": 1931,
+      "name": "Edward Oljey",
+      "schoolClass": "",
+      "values": {
+        "Total Touchdowns": 4,
+        "Points": 24
+      },
+      "statSources": {
+        "Total Touchdowns": {
+          "clipping": "Contemporary game reports · Punchard and Mission High, 1931",
+          "note": "One touchdown against Punchard and three against Mission High.",
+          "partial": true
+        },
+        "Points": {
+          "clipping": "Contemporary game reports · Punchard and Mission High, 1931",
+          "note": "One touchdown against Punchard and three against Mission High.",
+          "partial": true
+        }
+      }
+    },
+    {
+      "category": "Defensive",
+      "year": 1964,
+      "name": "Ron Barressi",
+      "schoolClass": "Sr.",
+      "values": {
+        "Interceptions": 1
+      },
+      "statSources": {
+        "Interceptions": {
+          "clipping": "Contemporary newspaper game reports · Saugus vs. Lynn English and Peabody, 1964",
+          "note": "Interception against Lynn English.",
+          "partial": true
+        }
+      }
+    },
+    {
+      "category": "Receiving",
+      "year": 1964,
+      "name": "Ron Barressi",
+      "schoolClass": "Sr.",
+      "values": {
+        "Receptions": 1,
+        "Receiving Touchdowns": 1
+      },
+      "statSources": {
+        "Receptions": {
+          "clipping": "Contemporary newspaper game reports · Saugus vs. Lynn English and Peabody, 1964",
+          "note": "Winning touchdown catch against Lynn English.",
+          "partial": true
+        },
+        "Receiving Touchdowns": {
+          "clipping": "Contemporary newspaper game reports · Saugus vs. Lynn English and Peabody, 1964",
+          "note": "Winning touchdown catch against Lynn English.",
+          "partial": true
+        }
+      }
+    },
+    {
+      "category": "Rushing",
+      "year": 1964,
+      "name": "Ron Barressi",
+      "schoolClass": "Sr.",
+      "values": {
+        "Carries": 2,
+        "Rushing Touchdowns": 2
+      },
+      "statSources": {
+        "Carries": {
+          "clipping": "Contemporary newspaper game reports · Saugus vs. Lynn English and Peabody, 1964",
+          "note": "Two touchdown runs against Peabody.",
+          "partial": true
+        },
+        "Rushing Touchdowns": {
+          "clipping": "Contemporary newspaper game reports · Saugus vs. Lynn English and Peabody, 1964",
+          "note": "Two touchdown runs against Peabody.",
+          "partial": true
+        }
+      }
+    },
+    {
+      "category": "Scoring",
+      "year": 1964,
+      "name": "Ron Barressi",
+      "schoolClass": "Sr.",
+      "values": {
+        "Total Touchdowns": 3,
+        "Points": 18
+      },
+      "statSources": {
+        "Total Touchdowns": {
+          "clipping": "Contemporary newspaper game reports · Saugus vs. Lynn English and Peabody, 1964",
+          "note": "One receiving touchdown against Lynn English and two rushing touchdowns against Peabody.",
+          "partial": true
+        },
+        "Points": {
+          "clipping": "Contemporary newspaper game reports · Saugus vs. Lynn English and Peabody, 1964",
+          "note": "One receiving touchdown against Lynn English and two rushing touchdowns against Peabody.",
+          "partial": true
+        }
+      }
+    },
+    {
+      "category": "Passing",
+      "year": 1964,
+      "name": "Chris Serino",
+      "schoolClass": "",
+      "values": {
+        "Passing Touchdowns": 2,
+        "Completions": 2,
+        "Passing Yards": 21
+      },
+      "statSources": {
+        "Passing Touchdowns": {
+          "clipping": "Contemporary newspaper game reports · Saugus vs. Lynn English and Peabody, 1964",
+          "note": "Touchdown passes to Barressi against Lynn English and Sands against Peabody. The Sands catch covered 21 yards.",
+          "partial": true
+        },
+        "Completions": {
+          "clipping": "Contemporary newspaper game reports · Saugus vs. Lynn English and Peabody, 1964",
+          "note": "Touchdown passes to Barressi against Lynn English and Sands against Peabody. The Sands catch covered 21 yards.",
+          "partial": true
+        },
+        "Passing Yards": {
+          "clipping": "Contemporary newspaper game reports · Saugus vs. Lynn English and Peabody, 1964",
+          "note": "Touchdown passes to Barressi against Lynn English and Sands against Peabody. The Sands catch covered 21 yards.",
+          "partial": true
+        }
+      }
+    },
+    {
+      "category": "Receiving",
+      "year": 1964,
+      "name": "John Sands",
+      "schoolClass": "",
+      "values": {
+        "Receptions": 1,
+        "Receiving Yards": 21,
+        "Receiving Touchdowns": 1
+      },
+      "statSources": {
+        "Receptions": {
+          "clipping": "Contemporary newspaper game reports · Saugus vs. Lynn English and Peabody, 1964",
+          "note": "21-yard touchdown catch against Peabody.",
+          "partial": true
+        },
+        "Receiving Yards": {
+          "clipping": "Contemporary newspaper game reports · Saugus vs. Lynn English and Peabody, 1964",
+          "note": "21-yard touchdown catch against Peabody.",
+          "partial": true
+        },
+        "Receiving Touchdowns": {
+          "clipping": "Contemporary newspaper game reports · Saugus vs. Lynn English and Peabody, 1964",
+          "note": "21-yard touchdown catch against Peabody.",
+          "partial": true
+        }
+      }
+    },
+    {
+      "category": "Scoring",
+      "year": 1964,
+      "name": "John Sands",
+      "schoolClass": "",
+      "values": {
+        "Points": 6
+      },
+      "statSources": {
+        "Points": {
+          "clipping": "Contemporary newspaper game reports · Saugus vs. Lynn English and Peabody, 1964",
+          "note": "Touchdown catch against Peabody.",
+          "partial": true
+        }
+      }
+    },
+    {
+      "category": "Rushing",
+      "year": 1964,
+      "name": "Gordie Shephard",
+      "schoolClass": "",
+      "values": {
+        "Carries": 1,
+        "Rushing Yards": 23,
+        "Rushing Touchdowns": 1
+      },
+      "statSources": {
+        "Carries": {
+          "clipping": "Contemporary newspaper game reports · Saugus vs. Lynn English and Peabody, 1964",
+          "note": "23-yard touchdown run against Peabody.",
+          "partial": true
+        },
+        "Rushing Yards": {
+          "clipping": "Contemporary newspaper game reports · Saugus vs. Lynn English and Peabody, 1964",
+          "note": "23-yard touchdown run against Peabody.",
+          "partial": true
+        },
+        "Rushing Touchdowns": {
+          "clipping": "Contemporary newspaper game reports · Saugus vs. Lynn English and Peabody, 1964",
+          "note": "23-yard touchdown run against Peabody.",
+          "partial": true
+        }
+      }
+    },
+    {
+      "category": "Scoring",
+      "year": 1964,
+      "name": "Gordie Shephard",
+      "schoolClass": "",
+      "values": {
+        "Points": 6
+      },
+      "statSources": {
+        "Points": {
+          "clipping": "Contemporary newspaper game reports · Saugus vs. Lynn English and Peabody, 1964",
+          "note": "Touchdown run against Peabody.",
+          "partial": true
+        }
+      }
+    },
+    {
+      "category": "Defensive",
+      "year": 1978,
+      "name": "Don Trainor",
+      "schoolClass": "",
+      "values": {
+        "Tackles": 8,
+        "Solo Tackles": 8,
+        "Interceptions": 1,
+        "Interception Return TDs": 1,
+        "Interception Return Yards": 44,
+        "Fumble Recoveries": 1
+      },
+      "statSources": {
+        "Tackles": {
+          "clipping": "Daily Evening Item · Mike Shanahan, Saugus vs. Lynn English; Boston Globe · Saugus vs. Beverly, 1978",
+          "note": "Eight unassisted tackles against Beverly. A 44-yard interception return for a touchdown and a fumble recovery against Lynn English.",
+          "partial": true
+        },
+        "Solo Tackles": {
+          "clipping": "Daily Evening Item · Mike Shanahan, Saugus vs. Lynn English; Boston Globe · Saugus vs. Beverly, 1978",
+          "note": "Eight unassisted tackles against Beverly. A 44-yard interception return for a touchdown and a fumble recovery against Lynn English.",
+          "partial": true
+        },
+        "Interceptions": {
+          "clipping": "Daily Evening Item · Mike Shanahan, Saugus vs. Lynn English; Boston Globe · Saugus vs. Beverly, 1978",
+          "note": "Eight unassisted tackles against Beverly. A 44-yard interception return for a touchdown and a fumble recovery against Lynn English.",
+          "partial": true
+        },
+        "Interception Return TDs": {
+          "clipping": "Daily Evening Item · Mike Shanahan, Saugus vs. Lynn English; Boston Globe · Saugus vs. Beverly, 1978",
+          "note": "Eight unassisted tackles against Beverly. A 44-yard interception return for a touchdown and a fumble recovery against Lynn English.",
+          "partial": true
+        },
+        "Interception Return Yards": {
+          "clipping": "Daily Evening Item · Mike Shanahan, Saugus vs. Lynn English; Boston Globe · Saugus vs. Beverly, 1978",
+          "note": "Eight unassisted tackles against Beverly. A 44-yard interception return for a touchdown and a fumble recovery against Lynn English.",
+          "partial": true
+        },
+        "Fumble Recoveries": {
+          "clipping": "Daily Evening Item · Mike Shanahan, Saugus vs. Lynn English; Boston Globe · Saugus vs. Beverly, 1978",
+          "note": "Eight unassisted tackles against Beverly. A 44-yard interception return for a touchdown and a fumble recovery against Lynn English.",
+          "partial": true
+        }
+      }
+    },
+    {
+      "category": "Scoring",
+      "year": 1978,
+      "name": "Don Trainor",
+      "schoolClass": "",
+      "values": {
+        "Points": 6
+      },
+      "statSources": {
+        "Points": {
+          "clipping": "Daily Evening Item · Mike Shanahan, Saugus vs. Lynn English; Boston Globe · Saugus vs. Beverly, 1978",
+          "note": "Interception return touchdown against Lynn English.",
+          "partial": true
+        }
+      }
+    },
+    {
+      "category": "Rushing",
+      "year": 1982,
+      "name": "Steve Fauci",
+      "schoolClass": "",
+      "values": {
+        "Carries": 16,
+        "Rushing Yards": 82
+      },
+      "statSources": {
+        "Carries": {
+          "clipping": "Contemporary Danvers game report · “A ‘Spooktacular’ Win By Saugus Over Danvers!”; 1982 scoring summaries",
+          "note": "16 carries for 82 yards against Danvers.",
+          "partial": true
+        },
+        "Rushing Yards": {
+          "clipping": "Contemporary Danvers game report · “A ‘Spooktacular’ Win By Saugus Over Danvers!”; 1982 scoring summaries",
+          "note": "16 carries for 82 yards against Danvers.",
+          "partial": true
+        }
+      }
+    },
+    {
+      "category": "Defensive",
+      "year": 1982,
+      "name": "Steve Fauci",
+      "schoolClass": "",
+      "values": {
+        "Sacks": 0.5
+      },
+      "statSources": {
+        "Sacks": {
+          "clipping": "Contemporary Danvers game report · “A ‘Spooktacular’ Win By Saugus Over Danvers!”; 1982 scoring summaries",
+          "note": "Shared a fourth-down sack against Danvers.",
+          "partial": true
+        }
+      }
+    },
+    {
+      "category": "Defensive",
+      "year": 1982,
+      "name": "Kevin Pelley",
+      "schoolClass": "",
+      "values": {
+        "Sacks": 0.5
+      },
+      "statSources": {
+        "Sacks": {
+          "clipping": "Contemporary Danvers game report · “A ‘Spooktacular’ Win By Saugus Over Danvers!”; 1982 scoring summaries",
+          "note": "Shared a fourth-down sack against Danvers.",
+          "partial": true
+        }
+      }
+    },
+    {
+      "category": "Defensive",
+      "year": 1982,
+      "name": "Mike Watts",
+      "schoolClass": "Sr.",
+      "values": {
+        "Interceptions": 1,
+        "Fumble Recoveries": 1,
+        "Interception Return Yards": 23
+      },
+      "statSources": {
+        "Interceptions": {
+          "clipping": "Contemporary Danvers game report · “A ‘Spooktacular’ Win By Saugus Over Danvers!”; 1982 scoring summaries",
+          "note": "Intercepted a pass and recovered a fumble against Danvers.",
+          "partial": true
+        },
+        "Fumble Recoveries": {
+          "clipping": "Contemporary Danvers game report · “A ‘Spooktacular’ Win By Saugus Over Danvers!”; 1982 scoring summaries",
+          "note": "Intercepted a pass and recovered a fumble against Danvers.",
+          "partial": true
+        },
+        "Interception Return Yards": {
+          "clipping": "Contemporary Danvers game report · “A ‘Spooktacular’ Win By Saugus Over Danvers!”; 1982 scoring summaries",
+          "note": "Intercepted a pass and recovered a fumble against Danvers.",
+          "partial": true
+        }
+      }
+    },
+    {
+      "category": "Defensive",
+      "year": 1995,
+      "name": "Dave Lucchesi",
+      "schoolClass": "",
+      "values": {
+        "Interceptions": 1
+      },
+      "statSources": {
+        "Interceptions": {
+          "clipping": "Daily Evening Item · Steve Krause, “Saugus prevails”",
+          "note": "Third-quarter interception set up Saugus’s second Derek Bilton touchdown against Salem.",
+          "partial": true
+        }
+      }
+    },
+    {
+      "category": "Rushing",
+      "year": 2026,
+      "name": "Paxton Ferraro",
+      "schoolClass": "Sr.",
+      "values": {
+        "Rushing Yards": 103,
+        "Rushing Touchdowns": 3
+      },
+      "statSources": {
+        "Rushing Yards": {
+          "clipping": "Saugus Advocate · O’Bryant game report; Boston North News · Nov. 27 Thanksgiving recap",
+          "note": "Two rushing touchdowns, one receiving touchdown and a two-point conversion at O’Bryant. On Thanksgiving, 103 rushing yards, a rushing touchdown and a two-point conversion against Peabody.",
+          "partial": true
+        },
+        "Rushing Touchdowns": {
+          "clipping": "Saugus Advocate · O’Bryant game report; Boston North News · Nov. 27 Thanksgiving recap",
+          "note": "Two rushing touchdowns, one receiving touchdown and a two-point conversion at O’Bryant. On Thanksgiving, 103 rushing yards, a rushing touchdown and a two-point conversion against Peabody.",
+          "partial": true
+        }
+      }
+    },
+    {
+      "category": "Receiving",
+      "year": 2026,
+      "name": "Paxton Ferraro",
+      "schoolClass": "Sr.",
+      "values": {
+        "Receptions": 1,
+        "Receiving Touchdowns": 1
+      },
+      "statSources": {
+        "Receptions": {
+          "clipping": "Saugus Advocate · O’Bryant game report; Boston North News · Nov. 27 Thanksgiving recap",
+          "note": "Two rushing touchdowns, one receiving touchdown and a two-point conversion at O’Bryant. On Thanksgiving, 103 rushing yards, a rushing touchdown and a two-point conversion against Peabody.",
+          "partial": true
+        },
+        "Receiving Touchdowns": {
+          "clipping": "Saugus Advocate · O’Bryant game report; Boston North News · Nov. 27 Thanksgiving recap",
+          "note": "Two rushing touchdowns, one receiving touchdown and a two-point conversion at O’Bryant. On Thanksgiving, 103 rushing yards, a rushing touchdown and a two-point conversion against Peabody.",
+          "partial": true
+        }
+      }
+    },
+    {
+      "category": "Scoring",
+      "year": 2026,
+      "name": "Paxton Ferraro",
+      "schoolClass": "Sr.",
+      "values": {
+        "Total Touchdowns": 4,
+        "Two-Point Conversions": 2,
+        "Points": 28
+      },
+      "statSources": {
+        "Total Touchdowns": {
+          "clipping": "Saugus Advocate · O’Bryant game report; Boston North News · Nov. 27 Thanksgiving recap",
+          "note": "Two rushing touchdowns, one receiving touchdown and a two-point conversion at O’Bryant. On Thanksgiving, 103 rushing yards, a rushing touchdown and a two-point conversion against Peabody.",
+          "partial": true
+        },
+        "Two-Point Conversions": {
+          "clipping": "Saugus Advocate · O’Bryant game report; Boston North News · Nov. 27 Thanksgiving recap",
+          "note": "Two rushing touchdowns, one receiving touchdown and a two-point conversion at O’Bryant. On Thanksgiving, 103 rushing yards, a rushing touchdown and a two-point conversion against Peabody.",
+          "partial": true
+        },
+        "Points": {
+          "clipping": "Saugus Advocate · O’Bryant game report; Boston North News · Nov. 27 Thanksgiving recap",
+          "note": "Two rushing touchdowns, one receiving touchdown and a two-point conversion at O’Bryant. On Thanksgiving, 103 rushing yards, a rushing touchdown and a two-point conversion against Peabody.",
+          "partial": true
+        }
+      }
+    },
+    {
+      "category": "Passing",
+      "year": 2026,
+      "name": "Dicky Nuzzo III",
+      "schoolClass": "Fr.",
+      "values": {
+        "Completions": 1,
+        "Passing Touchdowns": 1
+      },
+      "statSources": {
+        "Completions": {
+          "clipping": "Saugus Advocate · O’Bryant game report",
+          "note": "Touchdown pass to Paxton Ferraro at O’Bryant.",
+          "partial": true
+        },
+        "Passing Touchdowns": {
+          "clipping": "Saugus Advocate · O’Bryant game report",
+          "note": "Touchdown pass to Paxton Ferraro at O’Bryant.",
+          "partial": true
+        }
+      }
+    },
+    {
+      "category": "Scoring",
+      "year": 2026,
+      "name": "Leo Exantus",
+      "schoolClass": "",
+      "values": {
+        "Two-Point Conversions": 1,
+        "Points": 2
+      },
+      "statSources": {
+        "Two-Point Conversions": {
+          "clipping": "Saugus Advocate · O’Bryant game report",
+          "note": "Successful two-point conversion at O’Bryant.",
+          "partial": true
+        },
+        "Points": {
+          "clipping": "Saugus Advocate · O’Bryant game report",
+          "note": "Successful two-point conversion at O’Bryant.",
+          "partial": true
+        }
+      }
+    },
+    {
+      "category": "Scoring",
+      "year": 2026,
+      "name": "Isaiah Santiago",
+      "schoolClass": "",
+      "values": {
+        "Two-Point Conversions": 1,
+        "Points": 2
+      },
+      "statSources": {
+        "Two-Point Conversions": {
+          "clipping": "Saugus Advocate · O’Bryant game report",
+          "note": "Successful two-point conversion at O’Bryant.",
+          "partial": true
+        },
+        "Points": {
+          "clipping": "Saugus Advocate · O’Bryant game report",
+          "note": "Successful two-point conversion at O’Bryant.",
+          "partial": true
+        }
+      }
+    },
+    {
       "category": "Defensive",
       "year": 2002,
       "name": "Rob Gannon",
@@ -21185,8 +21801,9 @@
       "values": {
         "Passing Touchdowns": 8,
         "Conversion Passes": 1,
-        "Passing Yards": 99,
-        "Completions": 8
+        "Passing Yards": 154,
+        "Completions": 16,
+        "Passing Attempts": 20
       },
       "statSources": {
         "Passing Touchdowns": {
@@ -21200,14 +21817,19 @@
           "note": "Season total from all ten scoring summaries."
         },
         "Passing Yards": {
-          "partial": true,
-          "clipping": "Ten contributed 1982 Saugus game scoring summaries",
-          "note": "Documented scoring plays only."
+          "clipping": "Contemporary Danvers game report · “A ‘Spooktacular’ Win By Saugus Over Danvers!”; 1982 scoring summaries",
+          "note": "Danvers game totals and six touchdown completions from other games. Yardage combines the 98 at Danvers with documented touchdown catches by Watts, Trainor and Monico in other games.",
+          "partial": true
         },
         "Completions": {
-          "partial": true,
-          "clipping": "Ten contributed 1982 Saugus game scoring summaries",
-          "note": "Documented scoring plays only."
+          "clipping": "Contemporary Danvers game report · “A ‘Spooktacular’ Win By Saugus Over Danvers!”; 1982 scoring summaries",
+          "note": "Danvers game totals and six touchdown completions from other games. Yardage combines the 98 at Danvers with documented touchdown catches by Watts, Trainor and Monico in other games.",
+          "partial": true
+        },
+        "Passing Attempts": {
+          "clipping": "Contemporary Danvers game report · “A ‘Spooktacular’ Win By Saugus Over Danvers!”; 1982 scoring summaries",
+          "note": "Danvers game totals and six touchdown completions from other games. Yardage combines the 98 at Danvers with documented touchdown catches by Watts, Trainor and Monico in other games.",
+          "partial": true
         }
       }
     },
@@ -21218,8 +21840,8 @@
       "schoolClass": "Sr.",
       "values": {
         "Receiving Touchdowns": 2,
-        "Receiving Yards": 28,
-        "Receptions": 2
+        "Receiving Yards": 58,
+        "Receptions": 4
       },
       "statSources": {
         "Receiving Touchdowns": {
@@ -21228,14 +21850,14 @@
           "note": "Season total from all ten scoring summaries."
         },
         "Receiving Yards": {
-          "partial": true,
-          "clipping": "Ten contributed 1982 Saugus game scoring summaries",
-          "note": "Documented scoring plays only."
+          "clipping": "Contemporary Danvers game report · “A ‘Spooktacular’ Win By Saugus Over Danvers!”; 1982 scoring summaries",
+          "note": "Two season touchdown catches plus two non-scoring catches for 17 and 13 yards against Danvers.",
+          "partial": true
         },
         "Receptions": {
-          "partial": true,
-          "clipping": "Ten contributed 1982 Saugus game scoring summaries",
-          "note": "Documented scoring plays only."
+          "clipping": "Contemporary Danvers game report · “A ‘Spooktacular’ Win By Saugus Over Danvers!”; 1982 scoring summaries",
+          "note": "Two season touchdown catches plus two non-scoring catches for 17 and 13 yards against Danvers.",
+          "partial": true
         }
       }
     },
@@ -24264,7 +24886,8 @@
       "schoolClass": "",
       "values": {
         "Rushing Yards": 240,
-        "Rushing Touchdowns": 2
+        "Rushing Touchdowns": 2,
+        "Carries": 38
       },
       "statSources": {
         "Rushing Yards": {
@@ -24275,6 +24898,11 @@
         "Rushing Touchdowns": {
           "clipping": "Daily Evening Item Winthrop report (IMG_4046.jpg); Danvers report and IMG_4199.jpeg",
           "note": "71 yards against Winthrop and 169 yards and both touchdowns against Danvers.",
+          "partial": true
+        },
+        "Carries": {
+          "clipping": "Daily Evening Item · Danvers Top Performers and Salem game report",
+          "note": "28 carries against Danvers and 10 at Salem.",
           "partial": true
         }
       }
