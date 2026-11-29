@@ -6451,8 +6451,12 @@
       "awards": "Steve Peach - Lynn Item and NEC\nArt Polimeno - Lynn Item and NEC\nBob Cordeau - Lynn Item and NEC",
       "nickname": "Sachems",
       "sourceRow": 85,
-      "seasonNote": "Saugus recovered from a slow start with wins over Gloucester, Marblehead, Swampscott and a Lynn English team the yearbook describes as unbeaten entering the game. The Sachems finished 5–5. In the 40–6 Thanksgiving win over Peabody, Steve Peach completed five of nine passes for 100 yards and two touchdowns and returned an interception 40 yards for another score, according to Ginolfi’s account in the Item’s rivalry retrospective.\n\nPeach, linebacker Art Polimeno and lineman Bob Cordeau made the Item All-Star team. Peach was also selected for the 1981 Agganis and Shriners games following his senior season.\n\nSteve Peach scored on a one-yard run for the North in the 1981 Shriners Football Classic at Boston College. The South won 21–16.",
+      "seasonNote": "Saugus recovered from a slow start with wins over Gloucester, Marblehead, Swampscott and unbeaten Lynn English, whom the Sachems upset 15–8. Senior defensive end Greg Nickolas made 12 unassisted tackles, recorded two sacks and recovered a fumble. Senior linebacker Art Polimeno made 18 unassisted tackles and forced the fumble that set up Saugus’s first touchdown. Both earned Division 2 defensive honors for the game. The Sachems finished 5–5. In the 40–6 Thanksgiving win over Peabody, Steve Peach completed five of nine passes for 100 yards and two touchdowns and returned an interception 40 yards for another score, according to Ginolfi’s account in the Item’s rivalry retrospective.\n\nPeach, linebacker Art Polimeno and lineman Bob Cordeau made the Item All-Star team. Peach was also selected for the 1981 Agganis and Shriners games following his senior season.\n\nSteve Peach scored on a one-yard run for the North in the 1981 Shriners Football Classic at Boston College. The South won 21–16.",
       "seasonSources": [
+        {
+          "label": "Division 2 defensive honors · Lynn English upset",
+          "url": "documents/1980-lynn-english-division-2-defense.webp"
+        },
         {
           "label": "Daily Evening Item · Nov. 22, 1983, p. 21 · rivalry retrospective",
           "url": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/thanksgiving-IMG_3288.webp"
@@ -6482,6 +6486,13 @@
         }
       ],
       "games": [
+        {
+          "date": "—",
+          "opponent": "Lynn English",
+          "result": "W 15–8",
+          "status": "Played",
+          "sourceUrl": "documents/1980-lynn-english-division-2-defense.webp"
+        },
         {
           "date": "1980-11-27",
           "opponent": "Peabody",
