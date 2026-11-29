@@ -3835,6 +3835,28 @@
       "award": "NEC All-Star",
       "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/honors-IMG_3356.webp",
       "sourceLabel": "Daily Evening Item · 1997 All-Star profile"
+    },
+    {
+      "name": "Greg Nickolas",
+      "position": "DE",
+      "schoolClass": "Sr",
+      "year": 1980,
+      "publisher": "Newspaper clipping",
+      "award": "Division 2 Defensive Honors",
+      "sourceUrl": "documents/1980-lynn-english-division-2-defense.webp",
+      "sourceLabel": "Division 2 defensive honors · Lynn English upset (newspaper clipping)",
+      "sourceNote": "12 unassisted tackles, two sacks and a fumble recovery."
+    },
+    {
+      "name": "Art Polimeno",
+      "position": "LB",
+      "schoolClass": "Sr",
+      "year": 1980,
+      "publisher": "Newspaper clipping",
+      "award": "Division 2 Defensive Honors",
+      "sourceUrl": "documents/1980-lynn-english-division-2-defense.webp",
+      "sourceLabel": "Division 2 defensive honors · Lynn English upset (newspaper clipping)",
+      "sourceNote": "18 unassisted tackles and a forced fumble that set up Saugus’s first touchdown."
     }
   ],
   "alumni": [
@@ -5067,10 +5089,22 @@
           "label": "SHS Hall of Fame · induction class 2000",
           "url": "documents/shs-hall-of-fame-roster.pdf"
         },
-        {"label": "Newspaper roundup · 1988 win at Winthrop", "url": "documents/1988-fauci-lynch-winthrop.jpeg"},
-        {"label": "Northeastern Conference All-Stars · 1989 offense", "url": "documents/1989-marc-fauci-nec-offense.jpeg"},
-        {"label": "Division 2 All-Stars · 1989 defense", "url": "documents/1989-marc-fauci-division-2-defense.jpeg"},
-        {"label": "Boston Globe · Joe Burris on Fauci’s freshman year", "url": "photos/marc-fauci-bu-freshman.webp"},
+        {
+          "label": "Newspaper roundup · 1988 win at Winthrop",
+          "url": "documents/1988-fauci-lynch-winthrop.jpeg"
+        },
+        {
+          "label": "Northeastern Conference All-Stars · 1989 offense",
+          "url": "documents/1989-marc-fauci-nec-offense.jpeg"
+        },
+        {
+          "label": "Division 2 All-Stars · 1989 defense",
+          "url": "documents/1989-marc-fauci-division-2-defense.jpeg"
+        },
+        {
+          "label": "Boston Globe · Joe Burris on Fauci’s freshman year",
+          "url": "photos/marc-fauci-bu-freshman.webp"
+        },
         {
           "label": "Marc Fauci · 1988 Item All-Star",
           "url": "photos/honors-IMG_3394.webp"
@@ -8765,7 +8799,7 @@
       "name": "Arthur “Art” Polimeno",
       "schoolClass": "1981",
       "position": "Linebacker",
-      "bio": "Polimeno was among the leading tacklers on Mike Ginolfi’s 1980 team and earned Item and Northeastern Conference honors. Saugus recovered from a slow start to finish 5–5, closing with a 40–6 Thanksgiving win over Peabody.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 2005.",
+      "bio": "Polimeno was among the leading tacklers on Mike Ginolfi’s 1980 team and earned Item and Northeastern Conference honors. He earned Division 2 defensive recognition after making 18 unassisted tackles and forcing the fumble that set up Saugus’s first touchdown in a 15–8 upset of unbeaten Lynn English. Saugus recovered from a slow start to finish 5–5, closing with a 40–6 Thanksgiving win over Peabody.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 2005.",
       "source": "Daily Evening Item · 1980 football All-Stars; Saugus football season and game archive; Saugus High School Athletic Hall of Fame roster.",
       "sources": [
         {
@@ -8779,6 +8813,10 @@
         {
           "label": "Saugus High School Athletic Hall of Fame roster",
           "url": "documents/shs-hall-of-fame-roster.pdf"
+        },
+        {
+          "label": "Division 2 defensive honors · Lynn English upset (newspaper clipping)",
+          "url": "documents/1980-lynn-english-division-2-defense.webp"
         }
       ],
       "hallOfFameYear": 2005
@@ -9104,6 +9142,19 @@
         {
           "label": "1946 game reports · Saugus season notes",
           "url": "#seasons"
+        }
+      ]
+    },
+    {
+      "name": "Greg Nickolas",
+      "position": "Defensive End",
+      "schoolClass": "1981",
+      "sortYear": 1980,
+      "bio": "Nickolas was a senior defensive end on Mike Ginolfi’s 1980 Sachems. He earned Division 2 defensive recognition with 12 unassisted tackles, two sacks and a fumble recovery in Saugus’s 15–8 upset of unbeaten Lynn English.",
+      "sources": [
+        {
+          "label": "Division 2 defensive honors · Lynn English upset (newspaper clipping)",
+          "url": "documents/1980-lynn-english-division-2-defense.webp"
         }
       ]
     }
