@@ -885,7 +885,7 @@
   {
     "year": 1984,
     "opponent": "Peabody",
-    "result": "W 17–14 / 15–14",
+    "result": "W 17–14",
     "status": "Score conflict",
     "note": "1995 and 2002 historical tables give 17–14; Bob Sacco’s retrospective 1995 cartoon gives 15–14 and recalls Lynn Serino’s field goal with 13 seconds left. Contemporary report needed. The supplied 1999 Joyce Erekson preview repeats the historical-table score; this is corroboration, not necessarily an independently compiled table.",
     "sourceFile": "IMG_4048.jpg; IMG_3610.jpg; IMG_1229.heic",
@@ -921,12 +921,16 @@
   {
     "year": 1988,
     "opponent": "Peabody",
-    "result": "W 22–14",
-    "status": "Historical table, visually checked",
-    "note": "On November 24, Marc Fauci ran for two touchdowns in Saugus’s 22–14 win. Bob Sacco’s contemporary illustration and the 1995 Item series table agree on the final score.",
+    "result": "W 22–13",
+    "status": "Score conflict",
+    "note": "The newspaper roundup reports a 22–13 Saugus win on Nov. 24, with two Jay Migliore rushing touchdowns and one by Marc Fauci. Bob Sacco’s contemporary account and the 1995 Item series table give 22–14. Sacco credits Fauci with two rushing touchdowns.",
     "sourceFile": "Daily Evening Item, Nov. 21, 1995, p. 21; IMG_4048.jpg",
     "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/thanksgiving-IMG_4048.webp",
     "sources": [
+      {
+        "label": "Newspaper roundup · Saugus and Peabody",
+        "url": "documents/1988-fauci-migliore-peabody.jpeg"
+      },
       {
         "label": "Daily Evening Item, Nov. 21, 1995, p. 21; IMG_4048.jpg",
         "url": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/thanksgiving-IMG_4048.webp"

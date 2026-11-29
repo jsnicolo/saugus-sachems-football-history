@@ -339,7 +339,7 @@
           "label": "Cliftondale · Saugus vs. Needham Thursday · undated preview; season attribution uncertain"
         }
       ],
-      "seasonNote": "A contemporary newspaper column titled School Football Notes reported that Saugus High fielded a team in 1914 for the first time in several years. The report helps explain the gap in the surviving season records and announced an opening game at Swampscott High. On Oct. 21, Saugus lost 41–0 to Marblehead at Seaside Park. Marblehead halfback Cole scored four touchdowns. The Saugus lineup lists J. Flynn at center, C. Flynn at quarterback, Garofano at right halfback and Fox at fullback. On Nov. 9, Williams scored Saugus’s touchdown against Watertown. Saugus led 6–3 late in the fourth quarter when the referee blew the play dead during a long run by Watertown’s Kinchla, ruling that a player had moved before the snap. Watertown disputed the call and declined to continue. At Needham on Thanksgiving morning, Saugus lost 38–6. Michael Garofano scored Saugus’s touchdown, and the report describes both teams making frequent use of the forward pass.\n\nOn Oct. 28, Saugus beat Ipswich Manning High 14–0, with both touchdowns coming in the final period. George Sprague and Gordon Williams scored and Philip Hull kicked both extra points. The Oct. 29 Daily Evening Item called it Saugus High’s first win in six years and reported a torchlight parade. The team photo caption identifies Lupton Reddish as manager and says Carl Lundholm broke his collarbone against Marblehead. The Watertown report records that Watertown argued its player had been moving toward his own goal line, which it said was legal. An undated Cliftondale preview describes Bernard Boyle leading a two-hour practice at Stackpole’s Field and a silver cup offered to the winner. It names Charles X. Flynn at left end and John Flynn at quarterback in the practice lineup. The clipping itself does not establish the season.",
+      "seasonNote": "A contemporary newspaper column titled School Football Notes reported that Saugus High fielded a team in 1914 for the first time in several years. The report helps explain the gap in the surviving season records and announced an opening game at Swampscott High. On Oct. 21, Saugus lost 41–0 to Marblehead at Seaside Park. Marblehead halfback Cole scored four touchdowns. The Saugus lineup lists J. Flynn at center, C. Flynn at quarterback, Garofano at right halfback and Fox at fullback.\n\nOn Oct. 28, Saugus beat Ipswich Manning High 14–0, with both touchdowns coming in the final period. George Sprague and Gordon Williams scored and Philip Hull kicked both extra points. The Oct. 29 Daily Evening Item called it Saugus High’s first win in six years and reported a torchlight parade.\n\nOn Nov. 9, Williams scored Saugus’s touchdown against Watertown. Saugus led 6–3 late in the fourth quarter when the referee blew the play dead during a long run by Watertown’s Kinchla, ruling that a player had moved before the snap. Watertown disputed the call and declined to continue. The Watertown report records that Watertown argued its player had been moving toward his own goal line, which it said was legal. At Needham on Thanksgiving morning, Saugus lost 38–6. Michael Garofano scored Saugus’s touchdown, and the report describes both teams making frequent use of the forward pass.\n\nThe team photo caption identifies Lupton Reddish as manager and says Carl Lundholm broke his collarbone against Marblehead. An undated Cliftondale preview describes Bernard Boyle leading a two-hour practice at Stackpole’s Field and a silver cup offered to the winner. It names Charles X. Flynn at left end and John Flynn at quarterback in the practice lineup. The clipping itself does not establish the season.",
       "scheduleNote": "Partial game log. The Watertown score reflects the last reported score when play stopped. The official disposition remains unverified.",
       "games": [
         {
@@ -6662,7 +6662,7 @@
       "awards": "Tim January - Lynn Item and NEC",
       "nickname": "Sachems",
       "sourceRow": 89,
-      "seasonNote": "Saugus beat Winthrop 15–7 at Miller Field in Kevin Ward’s head coaching debut, ending the state’s longest unbeaten streak at 33 games. Steve Gallo threw a touchdown pass to Rich Salerno, and Jack Cottam scored the winning touchdown in the fourth quarter.\n\nOn Thanksgiving, Lynn Serino kicked the winning field goal with 13 seconds left against Peabody, according to a Daily Evening Item retrospective. Two newspaper series tables give the final as 17–14. Bob Sacco’s retrospective cartoon gives 15–14.",
+      "seasonNote": "Saugus beat Winthrop 15–7 at Miller Field in Kevin Ward’s head coaching debut, ending the state’s longest unbeaten streak at 33 games. Jack Cottam scored on a four-yard run, and Steve Gallo passed to Rich Salerno for the go-ahead two-point conversion. Gallo’s pass to Vin Serino helped set up Cottam’s seven-yard touchdown late in the third quarter.\n\nOn Thanksgiving, Lynn Serino kicked the winning field goal with 13 seconds left against Peabody, according to a Daily Evening Item retrospective. Two newspaper series tables give the final as 17–14. Bob Sacco’s retrospective cartoon gives 15–14.",
       "seasonSources": [
         {
           "label": "Thanksgiving collection · IMG_4048.jpg",
@@ -6683,7 +6683,23 @@
           "label": "Daily Evening Item · Thanksgiving rivalry retrospective",
           "url": "photos/thanksgiving-IMG_4048.webp"
         }
-      ]
+      ],
+      "games": [
+        {
+          "date": "—",
+          "opponent": "at Winthrop",
+          "result": "W 15–7",
+          "sourceUrl": "photos/1984-globe-saugus-ends-winthrop-streak.webp"
+        },
+        {
+          "date": "1984-11-22",
+          "opponent": "Peabody",
+          "result": "W 17–14",
+          "status": "Thanksgiving. Bob Sacco’s retrospective gives 15–14.",
+          "sourceUrl": "photos/thanksgiving-IMG_4048.webp"
+        }
+      ],
+      "scheduleNote": "Partial schedule. Additional results are being documented."
     },
     {
       "year": 1985,
@@ -6937,10 +6953,11 @@
           "sourceUrl": "documents/1988-fauci-lynch-winthrop.jpeg"
         },
         {
-          "date": "—",
+          "date": "1988-11-24",
           "opponent": "Peabody",
-          "result": "W 22–14",
-          "status": "Thanksgiving"
+          "result": "W 22–13",
+          "status": "Thanksgiving. The Saugus Advertiser and yearbook give 22–14.",
+          "sourceUrl": "documents/1988-fauci-migliore-peabody.jpeg"
         }
       ],
       "scheduleNote": "Partial schedule. Additional results are being documented.",
@@ -6962,7 +6979,7 @@
           "url": "documents/1988-sacco-saugus-peabody.webp"
         }
       ],
-      "seasonNote": "Saugus trailed 3–0 in the fourth quarter at Winthrop before Marc Fauci led a 74-yard drive in 13 plays. On fourth down, he found Ben Lynch for a two-yard touchdown. A fumble and an interception set up two more touchdowns by Lynch, on plays of six and 33 yards. The newspaper roundup gives the final as 20–3, while the school yearbook lists 20–6.\n\nSaugus beat Peabody 22–14 on Thanksgiving. Bob Sacco’s Saugus Advertiser illustration credits co-captain Marc Fauci with two four-yard quarterback keepers for touchdowns and 8-of-15 passing for 150 yards. Steve Worthley caught six passes for 92 yards and took Todd Leccese’s pass for a two-point conversion. Jay Migliore carried seven times for 101 yards, scored on a one-yard dive and made it 20–6. Leccese also kicked the first two extra points. A separate newspaper roundup gives the Thanksgiving score as 22–13 and credits Migliore with two rushing touchdowns and Fauci with a two-yard rushing score. The yearbook agrees with the Advertiser on 22–14."
+      "seasonNote": "Saugus trailed 3–0 in the fourth quarter at Winthrop before Marc Fauci led a 74-yard drive in 13 plays. On fourth down, he found Ben Lynch for a two-yard touchdown. A fumble and an interception set up two more touchdowns by Lynch, on plays of six and 33 yards. The newspaper roundup gives the final as 20–3, while the school yearbook lists 20–6.\n\nA newspaper roundup reported a 22–13 Thanksgiving win over Peabody, crediting Jay Migliore with two rushing touchdowns and Marc Fauci with a two-yard touchdown run. The Saugus Advertiser and the school yearbook give 22–14. In his Advertiser account, Bob Sacco credits co-captain Marc Fauci with two four-yard quarterback keepers for touchdowns and 8-of-15 passing for 150 yards. Steve Worthley caught six passes for 92 yards and took Todd Leccese’s pass for a two-point conversion. Jay Migliore carried seven times for 101 yards, scored on a one-yard dive and made it 20–6. Leccese also kicked the first two extra points."
     },
     {
       "year": 1989,
@@ -10440,7 +10457,7 @@
     "The season archive’s earliest listed Saugus High team is the 1901 squad, coached by J. W. Stanley and featuring Charles “Chas” Bennett. A separate 1896 gallery clipping reports a Saugus football team without explicitly identifying it as Saugus High School. Surviving 1906 reports document a partial schedule and identify John Thomas Brady as captain. Contemporary newspaper coverage says the school resumed football in 1914 after several years without a team.",
     "The surviving 1906 results give a partial 1–3–1 record. Captain John Thomas Brady appears at both left end and left halfback, while Charles Edward Parker appears at fullback and halfback. The Thanksgiving meeting with Stoneham ended 0–0.",
     "Arthur L. William (1914)",
-    "Arthur L. William coached the returning 1914 team to a 2–7 record. John Fox and George Sprague were among its leading players, and Watertown was the Thanksgiving opponent.",
+    "Arthur L. William coached the returning 1914 team to a 2–7 record. John Fox and George Sprague were among its leading players, and Michael Garofano scored at Needham on Thanksgiving in a 38–6 loss. The separate Nov. 9 game against Watertown stopped with Saugus ahead 6–3 after a disputed ruling.",
     "Charles T. Senay (1915)",
     "Senay coached Saugus in 1915. Surviving results include six wins, one by reported forfeit, and an 18–0 loss at Winchester.",
     "Edward Collier (1916–1917)",
@@ -10500,14 +10517,14 @@
     "Saugus High’s inaugural 1987 Athletic Hall of Fame class included eight football alumni: Art Spinney, Christie Serino, Doug Mackie, George Laskey, John “Iron Mike” Harrington, John Nicolo, Salvatore “Sardi” Nicolo and Stan Green. The school roster recognizes Dr. John Mangini as an original committee member.",
     "The Sachems followed a 2–8 season in 1976 with a 9–1 Northeastern Conference championship in 1977. The yearbook identifies co-captains Dan Hashem and Frank Doyle and senior contributors including George Nicolo, Frank Serino, Paul Serino, John Coffey and Tim Fawcett. A 12–10 Thanksgiving win over Peabody closed the season. The gallery also preserves Mike Ginolfi’s 1977 Item Coach of the Year recognition.",
     "Championship spotlight — 1977: A 7–6 loss to Salem was the only defeat. George Nicolo threw four touchdown passes at Beverly, two each to John Coffey and Frank Serino. Coffey caught all three Saugus touchdowns in an 18–12 win at Marblehead. The Sachems won their final five, outscored their opponents 204–88 over the season and finished third in Division 2 behind Super Bowl qualifiers Dartmouth and Boston College High.",
-    "Four starters returned from the champions in 1978: Paul Nigro, Don Trainor, Bill Peach and Mike Allan. In a 46–14 win over Lynn English, Saugus scored 40 points in the first quarter. Nigro ran for 271 yards on eight carries and caught an 83-yard touchdown pass. Sophomore Steve Peach completed all five of his passes for 241 yards and four touchdowns. The Sachems finished 6–3–1, then went 5–5 in both 1979 and 1980. The 1980 team closed with a 40–6 Thanksgiving win over Peabody.",
+    "Four starters returned from the champions in 1978: Paul Nigro, Don Trainor, Bill Peach and Mike Allan. In a 46–14 win over Lynn English, the Boston Globe credited Saugus with 40 first-quarter points and Nigro with 271 rushing yards on eight carries and an 83-yard touchdown catch. The Daily Evening Item reported 34 first-quarter points and 234 rushing yards on seven carries. Sophomore Steve Peach completed all five of his passes for 241 yards and four touchdowns. The Sachems finished 6–3–1, then went 5–5 in both 1979 and 1980. The 1980 team closed with a 40–6 Thanksgiving win over Peabody.",
     "After going 1–9 in 1981, Mike Ginolfi’s Sachems rebounded to 5–4–1 in 1982. Co-captains Mark Strangie and Anthony Guthro led a team that also featured quarterback Steve Fauci and Anthony Cogliano. Saugus won five straight conference games, finished third in the NEC and outscored its opponents 93–89. The 1983 Sachems went 4–6, led by Tom Trainor, Kevin Pelley and Bob Cinelli.",
     "The 1982 yearbook says the Sachems had been picked to finish last. They shut out Marblehead and Swampscott during the five-game winning streak. Steve Fauci threw eight touchdown passes, including two apiece in victories over Lynn English and Danvers.",
     "Ginolfi would step down after the 1983 season and moved into athletic administration. His coaching tree shaped Saugus football for decades through assistants and former players who followed him into the head coaching role.",
     "1984–1993: Inconsistency and Brief Success",
     "Kevin Ward (1984-1990)",
     "Kevin Ward took over in 1984, and the program went through several down years, though the 1987 team rebounded to go 7-3. Marc Fauci emerged as one of the Sachems greatest players. He was named Boston Globe All Scholastic in 1989.",
-    "The 1987 team edged Peabody 21–20 on Thanksgiving. Co-captain Joe Barressi caught nine touchdown passes, ran for two scores and returned two punts for touchdowns. He also kicked and punted, and the Item selected him to its All-Star team at defensive back. Fellow captain Larry Furey earned Item recognition on the offensive line. On Thanksgiving in 1988, Marc Fauci ran for two touchdowns and Steve Worthley caught six passes for 92 yards in a 22–14 win over Peabody, as recorded in Bob Sacco’s Saugus Advertiser illustration. Peabody edged Saugus 14–13 the following Thanksgiving. In Ward’s final season, 1990, the Sachems went 8–2 behind tri-captains Ryan Magnasco, Dan Schena and Chris Mikulski. Justin Barrett scored five touchdowns against Gloucester. The ten final scores give Saugus 284 points and its opponents 128. The Globe called 284 a school scoring record, while the yearbook reported 288.",
+    "The 1987 team edged Peabody 21–20 on Thanksgiving. Co-captain Joe Barressi caught nine touchdown passes, ran for two scores and returned two punts for touchdowns. He also kicked and punted, and the Item selected him to its All-Star team at defensive back. Fellow captain Larry Furey earned Item recognition on the offensive line. Saugus beat Peabody 22–13 on Thanksgiving in 1988 according to a newspaper roundup. The Saugus Advertiser gave the score as 22–14 and credited Marc Fauci with two rushing touchdowns and Steve Worthley with six catches for 92 yards. Peabody edged Saugus 14–13 the following Thanksgiving. In Ward’s final season, 1990, the Sachems went 8–2 behind tri-captains Ryan Magnasco, Dan Schena and Chris Mikulski. Justin Barrett scored five touchdowns against Gloucester. The ten final scores give Saugus 284 points and its opponents 128. The Globe called 284 a school scoring record, while the yearbook reported 288.",
     "Mike “Bonty” Bontempo (1991-1993)",
     "Mike “Bonty” Bontempo succeeded Ward and coached from 1991 through 1993. Saugus went 1–29 over those three seasons. Sean Publicover and Joe Attubato earned All-Star recognition during his tenure.",
     "1994–2004: Rebuilding and Setbacks",
@@ -10522,12 +10539,12 @@
     "Dean Sacca (1999-2000)",
     "Dean Sacca’s first team opened 1999 with a 6–0 win over Methuen on sophomore quarterback Kyle Sucharewicz’s fourth-quarter run. George Lowe scored three times in a 30–14 win over Marblehead. Against Swampscott he scored on a five-yard run and a 65-yard pass from Sucharewicz. The Sachems reached 3–2 before finishing 3–8. Sacca’s 2000 team, which featured All-Star Ryan Gould, finished 2–8.",
     "John Nicolo (2001-2004)",
-    "John Nicolo returned as head coach in 2001. The Sachems went 2–9, but erased a 14–0 deficit at Salem to win 30–14. Kyle Sucharewicz threw three touchdown passes, Dan Landry returned an interception 55 yards for a score, and Saugus put up 24 points in the fourth quarter. On Thanksgiving, Sal Nicolo returned an interception 33 yards for a touchdown and recovered a fumble against Peabody. In 2002 the Sachems finished 1–10. In their 31–16 win over Marblehead, Sal’s 35-yard fumble return set up the first Saugus touchdown.",
+    "John Nicolo took over as head coach in 2001. In a 2–9 season, the Sachems erased a 14–0 deficit at Salem and won 30–14 for Nicolo’s first victory. Kyle Sucharewicz threw three touchdown passes, including the go-ahead score to Mark Pizzotti with 1:18 left. Dan Landry sealed it with a 58-yard interception return for a touchdown. On Thanksgiving, Sal Nicolo returned an interception 33 yards for a touchdown and recovered a fumble against Peabody. In 2002 the Sachems finished 1–10. In their 31–16 win over Marblehead, Sal’s 35-yard fumble return set up the first Saugus touchdown.",
     "The 2003 Sachems finished 3–8. Junior running back Mike Nicolo rushed for 1,462 yards and 11 touchdowns and set the then Saugus single-game rushing record with 306 yards against Salem, as documented in the gallery and alumni profile. Anthony “Beave” Barbanti’s senior profile records 75 tackles, 11 tackles for loss and three sacks, alongside his work on the offensive line. Mark Spadafora and Chris Benson also feature in the season entry.",
     "At Beverly the next week, Nicolo carried 37 times for 241 yards and all four Saugus touchdowns in a 29–14 comeback. Rob Gannon threw for one two-point conversion and ran in another.",
     "The 2004 Sachems were plagued with injuries to their core players and the promising rebuild came to a stop as they finished the season 0-11. Nicolo missed part of the season and played most of the season with an injured knee and shoulder. Despite the injuries Nicolo was still named an All-Star along with teammate Brian Bianchi.",
     "The surviving senior-season reports document 429 rushing yards for Nicolo across six games and seven rushing touchdowns across the scoring summaries. The yardage is a partial tally. His longest documented scoring run was 61 yards against Revere in the opener.",
-    "After the 2004 season, Coach Nicolo stepped down as Head Coach and took on the role of Athletic Director.",
+    "Nicolo’s head coaching tenure ended with the 2004 season. He also served as interim athletic director around the 2004–05 transition.",
     "2005–2016: (The Broderick Era)",
     "Mike Broderick (2005-2016)",
     "Mike Broderick took over in 2005 and brought stability back to the program. Coach Broderick was the first Sachems Head Coach to have not been under the Ginolfi Coaching Tree since the Paul Maguire days.",
@@ -10539,9 +10556,9 @@
     "Saugus finished 3–9–1 in 2015 and 1–10 in 2016, as listed in the season archive. Brendan Grocki and Cam Williamson appear among the notable players for those teams. Mike Broderick’s tenure ended after the 2016 season, concluding twelve seasons as head coach.",
     "2017 onward: Nalen, Mabee, Cummings and Bluestein",
     "Anthony Nalen (2017)",
-    "Anthony Nalen was hired in 2017, and Saugus improved from the previous season. Ricky Martinez helped lead the Sachems. Unfortunately, due to a controversy during the 2018 off-season, Nalen was removed as head coach.",
+    "Anthony Nalen was hired in 2017, and Saugus improved from the previous season. Ricky Martinez helped lead the Sachems.",
     "Mike Mabee (2018)",
-    "After Nalen’s departure, former Sachems great and former player under Coach Ginolfi, Mike Mabee, was hired to serve as interim Head Coach. Coach Mabee was able to guide a competitive team to a 4-7 record. The team was led by All-Star Dante McGrane.",
+    "Mike Mabee, who played for Mike Ginolfi at Saugus, took over as interim head coach before the 2018 opener. Coach Mabee was able to guide a competitive team to a 4-7 record. The team was led by All-Star Dante McGrane.",
     "Steve Cummings (2019–2025)",
     "The Sachems under Coach Cummings have seen their ups and downs. The Sachems took a step back during the 2019 season when they went 3-8. The team was led by All Star Marvens Jean as well as Kyle Surette, Sal Franco, Christian Correa, and Javier Martinez.",
     "The 2020 Season was interrupted by the Covid-19 Pandemic, but Saugus was still able to play a 7 game schedule during the season, going 2-5.",
