@@ -1348,6 +1348,14 @@
     },
     {
       "year": 1928,
+      "seasonPhotos": [
+        {
+          "file": "photos/1928-saugus-team.webp",
+          "alt": "Saugus High football team",
+          "width": 1249,
+          "height": 792
+        }
+      ],
       "coach": "Fred Beresford",
       "record": "0 - 9",
       "league": "North Shore League",
@@ -1435,6 +1443,14 @@
     },
     {
       "year": 1929,
+      "seasonPhotos": [
+        {
+          "file": "photos/1929-saugus-team.webp",
+          "alt": "Saugus High football team",
+          "width": 1261,
+          "height": 779
+        }
+      ],
       "coach": "Albion Rice",
       "record": "3 - 5 - 1",
       "league": "North Shore League",
@@ -1523,6 +1539,14 @@
     },
     {
       "year": 1930,
+      "seasonPhotos": [
+        {
+          "file": "photos/1930-saugus-team.webp",
+          "alt": "Saugus High football team",
+          "width": 1281,
+          "height": 804
+        }
+      ],
       "coach": "Albion Rice",
       "record": "4 - 4 - 1",
       "league": "Northeastern Conference",
@@ -1837,6 +1861,14 @@
     },
     {
       "year": 1935,
+      "seasonPhotos": [
+        {
+          "file": "photos/1935-saugus-team.webp",
+          "alt": "Saugus High football team",
+          "width": 1148,
+          "height": 684
+        }
+      ],
       "coach": "Jack Leahy",
       "record": "7 - 3",
       "league": "Northeastern Conference",
@@ -1937,6 +1969,14 @@
     },
     {
       "year": 1936,
+      "seasonPhotos": [
+        {
+          "file": "photos/1936-saugus-team.webp",
+          "alt": "Saugus High football team",
+          "width": 1206,
+          "height": 767
+        }
+      ],
       "coach": "Jack Leahy",
       "record": "2 - 7 - 1",
       "league": "Northeastern Conference",
@@ -2028,6 +2068,14 @@
     },
     {
       "year": 1937,
+      "seasonPhotos": [
+        {
+          "file": "photos/1937-saugus-team.webp",
+          "alt": "Saugus High football team",
+          "width": 1206,
+          "height": 732
+        }
+      ],
       "coach": "Charles \"Buzz\" Harvey",
       "record": "7 - 2 - 1",
       "league": "Northeastern Conference",
@@ -2128,6 +2176,14 @@
     },
     {
       "year": 1938,
+      "seasonPhotos": [
+        {
+          "file": "photos/1938-saugus-team.webp",
+          "alt": "Saugus High football team and printed roster",
+          "width": 1206,
+          "height": 967
+        }
+      ],
       "coach": "Charles \"Buzz\" Harvey",
       "record": "6 - 4",
       "league": "Independent ",
@@ -2691,6 +2747,14 @@
     },
     {
       "year": 1942,
+      "seasonPhotos": [
+        {
+          "file": "photos/1942-saugus-team.webp",
+          "alt": "Saugus High football team and printed roster",
+          "width": 1206,
+          "height": 855
+        }
+      ],
       "coach": "Henry \"Hammering Hank\" Toczylowski",
       "record": "7 - 3 - 1",
       "league": "Independent ",
@@ -2808,6 +2872,15 @@
     },
     {
       "year": 1943,
+      "seasonPhotos": [
+        {
+          "file": "photos/1943-saugus-team.webp",
+          "alt": "Yearbook football team portrait and printed roster",
+          "width": 1206,
+          "height": 786,
+          "caption": "This scan shows the same portrait as the 1944 season entry. The season it depicts is uncertain."
+        }
+      ],
       "coach": "Dave Lucey",
       "record": "5 -4 - 1",
       "league": "Independent ",
@@ -3103,6 +3176,14 @@
     },
     {
       "year": 1945,
+      "seasonPhotos": [
+        {
+          "file": "photos/1945-saugus-team.webp",
+          "alt": "Saugus High football team and printed roster",
+          "width": 1206,
+          "height": 748
+        }
+      ],
       "coach": "Dave Lucey",
       "record": "6 - 3 - 1",
       "league": "Independent ",
