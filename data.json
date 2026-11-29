@@ -2228,6 +2228,14 @@
     },
     {
       "year": 1939,
+      "seasonPhotos": [
+        {
+          "file": "photos/1939-saugus-team.webp",
+          "alt": "Saugus High football team and yearbook roster",
+          "width": 1206,
+          "height": 919
+        }
+      ],
       "coach": "Charles \"Buzz\" Harvey",
       "record": "9 - 1 - 1",
       "league": "Independent ",
@@ -2474,6 +2482,26 @@
     },
     {
       "year": 1941,
+      "seasonPhotos": [
+        {
+          "file": "photos/1941-saugus-game-day.webp",
+          "alt": "Yearbook collage of football action, the marching band and spectators",
+          "width": 892,
+          "height": 1208
+        },
+        {
+          "file": "photos/1941-saugus-yearbook-players.webp",
+          "alt": "Yearbook collage of player portraits and football action",
+          "width": 906,
+          "height": 1241
+        },
+        {
+          "file": "photos/1941-saugus-yearbook-action.webp",
+          "alt": "Yearbook collage of football action and player portraits",
+          "width": 896,
+          "height": 1219
+        }
+      ],
       "coach": "Henry \"Hammering Hank\" Toczylowski",
       "record": "10 - 0 - 1",
       "league": "Independent ",
@@ -2901,6 +2929,14 @@
     },
     {
       "year": 1944,
+      "seasonPhotos": [
+        {
+          "file": "photos/1944-saugus-team.webp",
+          "alt": "Saugus High football team and yearbook roster",
+          "width": 1206,
+          "height": 788
+        }
+      ],
       "coach": "Dave Lucey",
       "record": "10 - 0",
       "league": "Independent ",
@@ -3622,6 +3658,14 @@
     },
     {
       "year": 1949,
+      "seasonPhotos": [
+        {
+          "file": "photos/1949-saugus-team.webp",
+          "alt": "Saugus High football team and yearbook roster",
+          "width": 1360,
+          "height": 682
+        }
+      ],
       "coach": "John Janusas",
       "record": "10 - 1",
       "league": "North Shore",
@@ -3835,6 +3879,14 @@
     },
     {
       "year": 1950,
+      "seasonPhotos": [
+        {
+          "file": "photos/1950-saugus-team.webp",
+          "alt": "Saugus High football team and yearbook roster",
+          "width": 1369,
+          "height": 692
+        }
+      ],
       "coach": "John Janusas",
       "record": "8 - 2",
       "league": "North Shore",
@@ -5846,7 +5898,14 @@
     },
     {
       "year": 1975,
-      "teamPhoto": "photos/1975-saugus-team.webp",
+      "seasonPhotos": [
+        {
+          "file": "photos/1975-saugus-team.webp",
+          "alt": "Saugus High football team and yearbook roster",
+          "width": 1176,
+          "height": 393
+        }
+      ],
       "coach": "Mike Ginolfi",
       "record": "9 - 1",
       "league": "Northeastern Conference",
@@ -6108,6 +6167,14 @@
     },
     {
       "year": 1977,
+      "seasonPhotos": [
+        {
+          "file": "photos/1977-saugus-team.webp",
+          "alt": "Saugus High football team",
+          "width": 1072,
+          "height": 505
+        }
+      ],
       "coach": "Mike Ginolfi",
       "record": "9 - 1",
       "league": "Northeastern Conference",
