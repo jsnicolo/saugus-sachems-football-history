@@ -1,6 +1,26 @@
 {
   "honors": [
     {
+      "name": "Marc Fauci",
+      "position": "LB",
+      "schoolClass": "Sr",
+      "year": 1989,
+      "publisher": "Division 2",
+      "award": "Division 2 All-Star · Defense",
+      "sourceUrl": "documents/1989-marc-fauci-division-2-defense.jpeg",
+      "sourceLabel": "1989 Division 2 defensive selections"
+    },
+    {
+      "name": "Marc Fauci",
+      "position": "QB",
+      "schoolClass": "Sr",
+      "year": 1989,
+      "publisher": "Northeastern Conference",
+      "award": "Northeastern Conference All-Star · Offense",
+      "sourceUrl": "documents/1989-marc-fauci-nec-offense.jpeg",
+      "sourceLabel": "1989 Northeastern Conference offense"
+    },
+    {
       "name": "Raphael Zammit",
       "year": 1999,
       "seasonYear": 1998,
@@ -4988,7 +5008,7 @@
       "name": "Marc Fauci",
       "position": "QB/LB",
       "schoolClass": "1990",
-      "bio": "Marc Fauci was a two-time Lynn Item All-Scholastic and a Boston Globe All-Scholastic as a senior, when he also won the NEC football Most Valuable Player award.\n\nAs a sophomore in 1987, Fauci threw 12 touchdown passes, ran for four scores and earned Northeastern Conference All-Star honors at defensive back. His passing helped Saugus take a 21–14 lead in the 21–20 Thanksgiving win over Peabody. The Sachems finished 7–3.\n\nAs a junior in 1988, Fauci scored on two four-yard quarterback keepers in Saugus’s 22–14 Thanksgiving win over Peabody. Bob Sacco’s Saugus Advertiser illustration credits him with eight completions in 15 attempts for 150 yards.\n\nHis senior Item capsule provides a detailed measure of that impact: 440 career tackles and 19 interceptions, with the team tackle lead in three consecutive seasons. In 1989 he averaged 14 tackles per game, recovered four fumbles and contributed 757 rushing yards and 743 passing yards on offense. The capsule also credits him with four career Gold Helmet awards, honor-roll standing and three terms as class president.\n\nFauci was also chosen for the 1990 Shriners Football Classic and the 1990 Agganis All-Star game. In the Agganis game, he earned East MVP honors as the East rallied for a 21–20 victory.\n\nMarc Fauci earned the North’s Outstanding Defensive Player award in its 27–21 overtime win in the 1990 Shriners Football Classic at Boston University.\n\nAt Boston University he began at strong safety, becoming a freshman starter and earning Yankee Conference Rookie of the Week after an 11-tackle, one-interception, two-pass-breakup performance against Rhode Island. He led the team in tackles as a junior with 90 and was selected as a team tri-captain, then moved to middle linebacker for his senior season. He served as a college captain in both his junior and senior seasons. He helped lead the Terriers to a 12–1 finish in 1993, including an 11–0 regular season—the program’s first unbeaten and untied regular season. A first-team All-Yankee Conference and second-team All-ECAC selection in 1993, as well as a second-team All-America selection by The Sports Network and National Weekly Football Gazette and a third-team All-America selection by the Associated Press, Fauci played linebacker and was credited by his Hall of Fame biography with top-five career totals in primary, assisted and total tackles. He entered the Boston University Athletic Hall of Fame in 2010.\n\nEddie Koschei gave Fauci honorable mention at quarterback in Bob Walsh’s Item retrospective. The article lists 1988, and the archive also documents his 1989 senior season and conference MVP award.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 2000.",
+      "bio": "Marc Fauci was a two-time Lynn Item All-Scholastic and a Boston Globe All-Scholastic as a senior, when he also won the NEC football Most Valuable Player award. The conference selected him at quarterback, and a Division 2 All-Star list selected him at linebacker.\n\nAs a sophomore in 1987, Fauci threw 12 touchdown passes, ran for four scores and earned Northeastern Conference All-Star honors at defensive back. His passing helped Saugus take a 21–14 lead in the 21–20 Thanksgiving win over Peabody. The Sachems finished 7–3.\n\nAs a junior in 1988, Fauci led a 74-yard fourth-quarter drive at Winthrop and threw the go-ahead touchdown pass to Ben Lynch on fourth down. On Thanksgiving, Fauci scored on two four-yard quarterback keepers in Saugus’s 22–14 Thanksgiving win over Peabody. Bob Sacco’s Saugus Advertiser illustration credits him with eight completions in 15 attempts for 150 yards.\n\nHis senior Item capsule provides a detailed measure of that impact: 440 career tackles and 19 interceptions, with the team tackle lead in three consecutive seasons. In 1989 he averaged 14 tackles per game, recovered four fumbles and contributed 757 rushing yards and 743 passing yards on offense. The capsule also credits him with four career Gold Helmet awards, honor-roll standing and three terms as class president.\n\nFauci was also chosen for the 1990 Shriners Football Classic and the 1990 Agganis All-Star game. In the Agganis game, he earned East MVP honors as the East rallied for a 21–20 victory.\n\nMarc Fauci earned the North’s Outstanding Defensive Player award in its 27–21 overtime win in the 1990 Shriners Football Classic at Boston University.\n\nAt Boston University he began at strong safety, making his first start at safety against Delaware. His emergence allowed BU to move senior Robert Talley to outside linebacker. Fauci earned Yankee Conference Rookie of the Week after an 11-tackle, one-interception, two-pass-breakup performance against Rhode Island. He led the team in tackles as a junior with 90 and was selected as a team tri-captain, then moved to middle linebacker for his senior season. He served as a college captain in both his junior and senior seasons. He helped lead the Terriers to a 12–1 finish in 1993, including an 11–0 regular season—the program’s first unbeaten and untied regular season. A first-team All-Yankee Conference and second-team All-ECAC selection in 1993, as well as a second-team All-America selection by The Sports Network and National Weekly Football Gazette and a third-team All-America selection by the Associated Press, Fauci played linebacker and was credited by his Hall of Fame biography with top-five career totals in primary, assisted and total tackles. He entered the Boston University Athletic Hall of Fame in 2010.\n\nEddie Koschei gave Fauci honorable mention at quarterback in Bob Walsh’s Item retrospective. The article lists 1988, and the archive also documents his 1989 senior season and conference MVP award.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 2000.",
       "row": 18,
       "hallOfFameYear": 2000,
       "sources": [
@@ -4996,6 +5016,10 @@
           "label": "SHS Hall of Fame · induction class 2000",
           "url": "documents/shs-hall-of-fame-roster.pdf"
         },
+        {"label": "Newspaper roundup · 1988 win at Winthrop", "url": "documents/1988-fauci-lynch-winthrop.jpeg"},
+        {"label": "Northeastern Conference All-Stars · 1989 offense", "url": "documents/1989-marc-fauci-nec-offense.jpeg"},
+        {"label": "Division 2 All-Stars · 1989 defense", "url": "documents/1989-marc-fauci-division-2-defense.jpeg"},
+        {"label": "Boston Globe · Joe Burris on Fauci’s freshman year", "url": "photos/marc-fauci-bu-freshman.webp"},
         {
           "label": "Marc Fauci · 1988 Item All-Star",
           "url": "photos/honors-IMG_3394.webp"

@@ -6896,6 +6896,13 @@
       "games": [
         {
           "date": "—",
+          "opponent": "at Winthrop",
+          "result": "W 20–3",
+          "status": "Newspaper roundup; yearbook gives 20–6",
+          "sourceUrl": "documents/1988-fauci-lynch-winthrop.jpeg"
+        },
+        {
+          "date": "—",
           "opponent": "Peabody",
           "result": "W 22–14",
           "status": "Thanksgiving"
@@ -6903,6 +6910,10 @@
       ],
       "scheduleNote": "Partial schedule. Additional results are being documented.",
       "seasonSources": [
+        {"label": "Newspaper roundup · Winthrop game", "url": "documents/1988-fauci-lynch-winthrop.jpeg"},
+        {"label": "Newspaper roundup · alternate Thanksgiving account", "url": "documents/1988-fauci-migliore-peabody.jpeg"},
+        {"label": "1989 Tontoquonian · 1988 football review", "url": "https://archive.org/details/tontoquonian1989saug"},
+
         {
           "label": "Thanksgiving result · Daily Evening Item, Nov. 21, 1995, p. 21; IMG_4048.jpg",
           "url": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/thanksgiving-IMG_4048.webp"
@@ -6916,7 +6927,7 @@
           "url": "documents/1988-sacco-saugus-peabody.webp"
         }
       ],
-      "seasonNote": "Saugus beat Peabody 22–14 on Thanksgiving. Bob Sacco’s Saugus Advertiser illustration credits co-captain Marc Fauci with two four-yard quarterback keepers for touchdowns and 8-of-15 passing for 150 yards. Steve Worthley caught six passes for 92 yards and took Todd Leccese’s pass for a two-point conversion. Jay Migliore carried seven times for 101 yards, scored on a one-yard dive and made it 20–6. Leccese also kicked the first two extra points."
+      "seasonNote": "Saugus trailed 3–0 in the fourth quarter at Winthrop before Marc Fauci led a 74-yard drive in 13 plays. On fourth down, he found Ben Lynch for a two-yard touchdown. A fumble and an interception set up two more touchdowns by Lynch, on plays of six and 33 yards. The newspaper roundup gives the final as 20–3, while the school yearbook lists 20–6.\n\nSaugus beat Peabody 22–14 on Thanksgiving. Bob Sacco’s Saugus Advertiser illustration credits co-captain Marc Fauci with two four-yard quarterback keepers for touchdowns and 8-of-15 passing for 150 yards. Steve Worthley caught six passes for 92 yards and took Todd Leccese’s pass for a two-point conversion. Jay Migliore carried seven times for 101 yards, scored on a one-yard dive and made it 20–6. Leccese also kicked the first two extra points. A separate newspaper roundup gives the Thanksgiving score as 22–13 and credits Migliore with two rushing touchdowns and Fauci with a two-yard rushing score. The yearbook agrees with the Advertiser on 22–14."
     },
     {
       "year": 1989,
