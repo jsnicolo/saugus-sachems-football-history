@@ -7532,6 +7532,14 @@
     },
     {
       "year": 1988,
+      "seasonPhotos": [
+        {
+          "file": "photos/1988-saugus-team.webp",
+          "alt": "Saugus High football team and printed roster",
+          "width": 1046,
+          "height": 659
+        }
+      ],
       "coach": "Kevin Ward",
       "record": "5 - 5",
       "league": "Northeastern Conference",
@@ -7581,6 +7589,10 @@
         {
           "label": "Saugus Advertiser · Bob Sacco’s illustration of the Nov. 24, 1988 Thanksgiving win",
           "url": "documents/1988-sacco-saugus-peabody.webp"
+        },
+        {
+          "label": "Yearbook spread · team photo and season review",
+          "url": "photos/upload-season-IMG_2629-2.webp"
         }
       ],
       "seasonNote": "Saugus trailed 3–0 in the fourth quarter at Winthrop before Marc Fauci led a 74-yard drive in 13 plays. On fourth down, he found Ben Lynch for a two-yard touchdown. A fumble and an interception set up two more touchdowns by Lynch, on plays of six and 33 yards. The newspaper roundup gives the final as 20–3, while the school yearbook lists 20–6.\n\nA newspaper roundup reported a 22–13 Thanksgiving win over Peabody, crediting Jay Migliore with two rushing touchdowns and Marc Fauci with a two-yard touchdown run. The Saugus Advertiser and the school yearbook give 22–14. In his Advertiser account, Bob Sacco credits co-captain Marc Fauci with two four-yard quarterback keepers for touchdowns and 8-of-15 passing for 150 yards. Steve Worthley caught six passes for 92 yards and took Todd Leccese’s pass for a two-point conversion. Jay Migliore carried seven times for 101 yards, scored on a one-yard dive and made it 20–6. Leccese also kicked the first two extra points."
@@ -7826,6 +7838,14 @@
     },
     {
       "year": 1994,
+      "seasonPhotos": [
+        {
+          "file": "photos/1994-saugus-team.webp",
+          "alt": "Saugus High football team and printed roster",
+          "width": 1130,
+          "height": 676
+        }
+      ],
       "coach": "Mike Ginolfi",
       "record": "0 - 10",
       "league": "Northeastern Conference",
@@ -7998,6 +8018,14 @@
     },
     {
       "year": 1996,
+      "seasonPhotos": [
+        {
+          "file": "photos/1996-saugus-team.webp",
+          "alt": "Saugus High football team",
+          "width": 1056,
+          "height": 500
+        }
+      ],
       "coach": "John Fauci",
       "record": "4 - 7",
       "league": "Northeastern Conference",
@@ -8327,6 +8355,14 @@
     },
     {
       "year": 1999,
+      "seasonPhotos": [
+        {
+          "file": "photos/1999-saugus-team.webp",
+          "alt": "Saugus High football team and printed roster",
+          "width": 1216,
+          "height": 757
+        }
+      ],
       "coach": "Dean Sacca",
       "record": "3 - 8",
       "league": "Northeastern Conference",
@@ -8442,6 +8478,14 @@
     },
     {
       "year": 2000,
+      "seasonPhotos": [
+        {
+          "file": "photos/2000-saugus-team.webp",
+          "alt": "Saugus High football team and printed roster",
+          "width": 1116,
+          "height": 750
+        }
+      ],
       "coach": "Dean Sacca",
       "record": "2 - 8",
       "league": "Northeastern Conference",
@@ -8531,6 +8575,14 @@
     },
     {
       "year": 2001,
+      "seasonPhotos": [
+        {
+          "file": "photos/2001-saugus-team.webp",
+          "alt": "Saugus High football team and printed roster",
+          "width": 1052,
+          "height": 734
+        }
+      ],
       "coach": "John Nicolo",
       "record": "2 - 9",
       "league": "Northeastern Conference",
@@ -8666,6 +8718,14 @@
     },
     {
       "year": 2002,
+      "seasonPhotos": [
+        {
+          "file": "photos/2002-saugus-team.webp",
+          "alt": "Saugus High football team and printed roster",
+          "width": 1193,
+          "height": 1069
+        }
+      ],
       "coach": "John Nicolo",
       "record": "1 - 10",
       "league": "Northeastern Conference",
@@ -8785,11 +8845,23 @@
         },
         {
           "label": "The Daily Item · Mike DePlacido, They’re brothers in arms (contributed clipping)"
+        },
+        {
+          "label": "Original color photograph · 2002 varsity team",
+          "url": "photos/zip-IMG_1226.webp"
         }
       ]
     },
     {
       "year": 2003,
+      "seasonPhotos": [
+        {
+          "file": "photos/2003-saugus-team.webp",
+          "alt": "Saugus High football team and printed roster",
+          "width": 1051,
+          "height": 623
+        }
+      ],
       "coach": "John Nicolo",
       "record": "3 - 8",
       "league": "Northeastern Conference",
@@ -8832,6 +8904,10 @@
         },
         {
           "label": "2004 Shriners Football Classic program · p. 106 · Anthony Barbanti"
+        },
+        {
+          "label": "Full yearbook page · team photo, roster and game action",
+          "url": "photos/zip-team-8988.webp"
         }
       ],
       "captainsNote": "Captain names supplied by Sal Nicolo.",
@@ -9175,6 +9251,14 @@
     },
     {
       "year": 2007,
+      "seasonPhotos": [
+        {
+          "file": "photos/2007-saugus-team.webp",
+          "alt": "Saugus High football team and printed roster",
+          "width": 784,
+          "height": 553
+        }
+      ],
       "coach": "Michael Broderick",
       "record": "7 - 3",
       "league": "Northeastern Conference - Small",
