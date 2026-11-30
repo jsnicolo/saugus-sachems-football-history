@@ -8382,8 +8382,8 @@
       "name": "Vito Russo",
       "schoolClass": "1961",
       "position": "Center",
-      "bio": "Russo earned Northeastern Conference recognition and made the Item’s 1960 football All-Star second team at center. He and back John Matrona represented Saugus on that newspaper team.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 1995.",
-      "source": "Daily Evening Item · 1960 football All-Stars; Saugus football season and game archive; Saugus High School Athletic Hall of Fame roster.",
+      "bio": "Russo earned Northeastern Conference recognition and made the Item’s 1960 football All-Star second team at center. He and back John Matrona represented Saugus on that newspaper team. The Boston Globe’s preseason preview also listed Russo as a returning two-way tackle. He appeared at tackle in the New Bedford, Gloucester, Salem and Peabody lineups.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 1995.",
+      "source": "Daily Evening Item · 1960 football All-Stars; Saugus football season and game archive; Saugus High School Athletic Hall of Fame roster. Boston Globe · Neil Singelais’s North Shore League preview, Sept. 14, 1960, p. 64.",
       "sources": [
         {
           "label": "Daily Evening Item · 1960 football All-Stars",
@@ -8404,8 +8404,8 @@
       "name": "John Matrona",
       "schoolClass": "1961",
       "position": "Back",
-      "bio": "Matrona earned Northeastern Conference honors and made the Item’s second team at back in 1960. The Boston Globe listed him among its football All-Scholastic honorable mentions.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 2000.",
-      "source": "Daily Evening Item · 1960 football All-Stars; Saugus football honors archive; Saugus High School Athletic Hall of Fame roster.",
+      "bio": "Matrona earned Northeastern Conference honors and made the Item’s second team at back in 1960. The Boston Globe listed him among its football All-Scholastic honorable mentions. Matrona played quarterback in the New Bedford, Salem and Peabody game reports. In the 22–6 comeback over Peabody, he ran for a two-point conversion and scored the final touchdown.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 2000.",
+      "source": "Daily Evening Item · 1960 football All-Stars; Saugus football honors archive; Saugus High School Athletic Hall of Fame roster. “Carr’s 2 TDs Lead Saugus Over Peabody” (Nov. 25 dateline, 1960).",
       "sources": [
         {
           "label": "Daily Evening Item · 1960 football All-Stars",
@@ -8418,6 +8418,10 @@
         {
           "label": "Saugus High School Athletic Hall of Fame roster",
           "url": "documents/shs-hall-of-fame-roster.pdf"
+        },
+        {
+          "label": "Saugus football season archive · 1960 game reports",
+          "url": "#seasons"
         }
       ],
       "hallOfFameYear": 2000
@@ -8426,8 +8430,8 @@
       "name": "Tom Carr",
       "schoolClass": "1962",
       "position": "Back / fullback",
-      "bio": "Carr earned Item and Northeastern Conference football honors for Saugus in 1961. At Bates he scored 10 touchdowns as a freshman and helped turn around the program under Bob Hatch. He earned first-team All-State honors in 1963 and 1964. From 1962 through 1965, Carr scored 30 rushing touchdowns and 213 points at Bates. The Bates record book lists 213 as the program’s career scoring record and 30 as a share of the career rushing touchdown record. Bates retired his No. 42.\n\nThe Boston Patriots selected Carr in the 13th round of the 1966 AFL draft. He played in exhibitions and spent 1966 on Boston’s taxi squad while playing for the semipro Lowell Giants. He returned to Patriots camp in 1967 and broke his jaw in an exhibition game.\n\nEddie Koschei singled out Carr alongside Ed Maguire among the hardest-running backs he had watched, behind Ed Shipulski. Carr’s 1961 Saugus team was led by captains Eric Wormstead and Dick Allen.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 1993.",
-      "source": "Daily Evening Item · 1961 football All-Stars; Bates Athletics · Carr’s college career and AFL draft; Saugus High School Athletic Hall of Fame roster.",
+      "bio": "Carr earned Item and Northeastern Conference football honors for Saugus in 1961. The Globe’s 1960 preseason preview listed Carr as a returning two-way tackle. He also played in the backfield, returning a punt 38 yards against New Bedford and running for two third-quarter touchdowns in the 22–6 comeback over Peabody.\n\nAt Bates he scored 10 touchdowns as a freshman and helped turn around the program under Bob Hatch. He earned first-team All-State honors in 1963 and 1964. From 1962 through 1965, Carr scored 30 rushing touchdowns and 213 points at Bates. The Bates record book lists 213 as the program’s career scoring record and 30 as a share of the career rushing touchdown record. Bates retired his No. 42.\n\nThe Boston Patriots selected Carr in the 13th round of the 1966 AFL draft. He played in exhibitions and spent 1966 on Boston’s taxi squad while playing for the semipro Lowell Giants. He returned to Patriots camp in 1967 and broke his jaw in an exhibition game.\n\nEddie Koschei singled out Carr alongside Ed Maguire among the hardest-running backs he had watched, behind Ed Shipulski. Carr’s 1961 Saugus team was led by captains Eric Wormstead and Dick Allen.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 1993.",
+      "source": "Daily Evening Item · 1961 football All-Stars; Bates Athletics · Carr’s college career and AFL draft; Saugus High School Athletic Hall of Fame roster. “Carr’s 2 TDs Lead Saugus Over Peabody” (Nov. 25 dateline, 1960).",
       "sources": [
         {
           "label": "Daily Evening Item · 1961 football All-Stars",
@@ -8444,6 +8448,10 @@
         {
           "label": "Bates Athletics · football record book",
           "url": "https://gobatesbobcats.com/sports/2020/8/4/bates-football-record-book"
+        },
+        {
+          "label": "Saugus football season archive · 1960 game reports",
+          "url": "#seasons"
         }
       ],
       "hallOfFameYear": 1993
@@ -28716,6 +28724,150 @@
           "clipping": "Boston Globe · Peabody game report",
           "note": "Eight-yard completion from Sheehan to Ayers against Peabody.",
           "sourceUrl": "photos/1946-saugus-peabody-upset.jpeg"
+        }
+      }
+    },
+    {
+      "category": "Rushing",
+      "year": 1960,
+      "name": "Tom Carr",
+      "schoolClass": "Jr.",
+      "values": {
+        "Rushing Touchdowns": 2
+      },
+      "statSources": {
+        "Rushing Touchdowns": {
+          "partial": true,
+          "clipping": "“Carr’s 2 TDs Lead Saugus Over Peabody” (Nov. 25 dateline, 1960)",
+          "note": "Two third-quarter touchdown runs against Peabody."
+        }
+      }
+    },
+    {
+      "category": "Scoring",
+      "year": 1960,
+      "name": "Tom Carr",
+      "schoolClass": "Jr.",
+      "values": {
+        "Points": 12
+      },
+      "statSources": {
+        "Points": {
+          "partial": true,
+          "clipping": "“Carr’s 2 TDs Lead Saugus Over Peabody” (Nov. 25 dateline, 1960)",
+          "note": "Two third-quarter touchdown runs against Peabody."
+        }
+      }
+    },
+    {
+      "category": "Rushing",
+      "year": 1960,
+      "name": "Ed Shipulski",
+      "values": {
+        "Rushing Touchdowns": 2
+      },
+      "statSources": {
+        "Rushing Touchdowns": {
+          "partial": true,
+          "clipping": "“Salem’s Passing Wrecks Saugus” (Nov. 12, 1960 game)",
+          "note": "Touchdown runs of one and nine yards against Salem."
+        }
+      }
+    },
+    {
+      "category": "Scoring",
+      "year": 1960,
+      "name": "Ed Shipulski",
+      "values": {
+        "Points": 12
+      },
+      "statSources": {
+        "Points": {
+          "partial": true,
+          "clipping": "“Salem’s Passing Wrecks Saugus” (Nov. 12, 1960 game)",
+          "note": "Touchdown runs of one and nine yards against Salem."
+        }
+      }
+    },
+    {
+      "category": "Returns",
+      "year": 1960,
+      "name": "Tom Carr",
+      "schoolClass": "Jr.",
+      "values": {
+        "Punt Return Yards": 38
+      },
+      "statSources": {
+        "Punt Return Yards": {
+          "partial": true,
+          "clipping": "Ernest Dalton, “New Bedford Triumphs” (Oct. 8, 1960 game)",
+          "note": "38-yard punt return against New Bedford."
+        }
+      }
+    },
+    {
+      "category": "Defensive",
+      "year": 1960,
+      "name": "Buzz Maxwell",
+      "schoolClass": "Sr.",
+      "values": {
+        "Fumble Recoveries": 1
+      },
+      "statSources": {
+        "Fumble Recoveries": {
+          "partial": true,
+          "clipping": "Ernest Dalton, “New Bedford Triumphs” (Oct. 8, 1960 game)",
+          "note": "Recovered an early fumble at the New Bedford 21."
+        }
+      }
+    },
+    {
+      "category": "Scoring",
+      "year": 1960,
+      "name": "John Matrona",
+      "schoolClass": "Sr.",
+      "values": {
+        "Touchdowns (type unspecified)": 1,
+        "Two-Point Conversions": 1,
+        "Points": 8
+      },
+      "statSources": {
+        "Touchdowns (type unspecified)": {
+          "partial": true,
+          "clipping": "“Carr’s 2 TDs Lead Saugus Over Peabody” (Nov. 25 dateline, 1960)",
+          "note": "Fourth-quarter touchdown and a two-point conversion run against Peabody."
+        },
+        "Two-Point Conversions": {
+          "partial": true,
+          "clipping": "“Carr’s 2 TDs Lead Saugus Over Peabody” (Nov. 25 dateline, 1960)",
+          "note": "Fourth-quarter touchdown and a two-point conversion run against Peabody."
+        },
+        "Points": {
+          "partial": true,
+          "clipping": "“Carr’s 2 TDs Lead Saugus Over Peabody” (Nov. 25 dateline, 1960)",
+          "note": "Fourth-quarter touchdown and a two-point conversion run against Peabody."
+        }
+      }
+    },
+    {
+      "category": "Scoring",
+      "year": 1960,
+      "name": "Tim Churchard",
+      "schoolClass": "Sr.",
+      "values": {
+        "Two-Point Conversions": 2,
+        "Points": 4
+      },
+      "statSources": {
+        "Two-Point Conversions": {
+          "partial": true,
+          "clipping": "“Salem’s Passing Wrecks Saugus” (Nov. 12, 1960 game) and “Carr’s 2 TDs Lead Saugus Over Peabody” (Nov. 25 dateline, 1960)",
+          "note": "Caught one two-point conversion pass in each game."
+        },
+        "Points": {
+          "partial": true,
+          "clipping": "“Salem’s Passing Wrecks Saugus” (Nov. 12, 1960 game) and “Carr’s 2 TDs Lead Saugus Over Peabody” (Nov. 25 dateline, 1960)",
+          "note": "Caught one two-point conversion pass in each game."
         }
       }
     }
