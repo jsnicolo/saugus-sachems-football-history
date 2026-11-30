@@ -6178,5 +6178,60 @@
     "original": "329AA939-4030-4C39-AFF7-EB73B5B30032.jpeg",
     "category": "Clippings",
     "dateSource": "The game and score match Thanksgiving 1977."
+  },
+  {
+    "file": "photos/gates-dartmouth-return.webp",
+    "thumb": "photos/thumb-gates-dartmouth-return.webp",
+    "title": "Harrington “Harry” Gates at Dartmouth",
+    "caption": "Harrington Kenneth “Harry” Gates was a Saugus High halfback and Class of 1932 graduate. He scored four touchdowns against Hamilton in 1931. Dartmouth lists him as a varsity letter winner in 1936 and 1937. These three 1938 scans follow the 1937 starting blocking quarterback’s return to the team, appearance against Yale and subsequent withdrawal from college.",
+    "year": 1937,
+    "yearEnd": 1938,
+    "dateLabel": "1937 Dartmouth season · 1938 coverage",
+    "category": "College & pro",
+    "golden": false,
+    "dateSource": "Filed under his featured 1937 Dartmouth season. The three newspaper scans cover events in fall 1938.",
+    "sources": [
+      {
+        "label": "Saugus High School Athletic Hall of Fame · Class of 1932 (p. 5)",
+        "url": "documents/shs-hall-of-fame-roster.pdf#page=5"
+      },
+      {
+        "label": "Lynn Item · returning Saugus halfback in 1930",
+        "url": "photos/contributed-2737.webp"
+      },
+      {
+        "label": "Dartmouth Athletics · official football letter winners",
+        "url": "https://dartmouthsports.com/sports/2018/6/21/football-letter-winners-e-g"
+      }
+    ],
+    "images": [
+      {
+        "file": "photos/gates-dartmouth-return.webp",
+        "thumb": "photos/thumb-gates-dartmouth-return.webp",
+        "title": "Harry Gates returns to Dartmouth football",
+        "caption": "The October 26, 1938 dispatch reports that Gates rejoined the squad after starring at blocking quarterback in 1937.",
+        "year": 1938,
+        "original": "A8CFC7BD-0160-4B2E-878E-9EAD7EAF3B9A.jpeg",
+        "category": "College & pro"
+      },
+      {
+        "file": "photos/gates-dartmouth-resignation.webp",
+        "thumb": "photos/thumb-gates-dartmouth-resignation.webp",
+        "title": "Harry Gates leaves Dartmouth after the Yale game",
+        "caption": "Victor O. Jones reports that Gates played against Yale after returning to practice in 1938, then withdrew from college.",
+        "year": 1938,
+        "original": "E53BC469-951E-4A11-A35E-5AEA4DD9039D.jpeg",
+        "category": "College & pro"
+      },
+      {
+        "file": "photos/gates-dartmouth-resignation-continuation.webp",
+        "thumb": "photos/thumb-gates-dartmouth-resignation-continuation.webp",
+        "title": "Harry Gates · continuation of the Dartmouth report",
+        "caption": "The continuation describes Gates receiving a Dartmouth scholarship and spending two years at Clark School in Hanover before college.",
+        "year": 1938,
+        "original": "483D7F6C-1F0D-4B31-82CB-147169AD4385.png",
+        "category": "College & pro"
+      }
+    ]
   }
 ]

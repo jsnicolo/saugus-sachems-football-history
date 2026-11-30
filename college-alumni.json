@@ -1,9 +1,43 @@
 {
   "title": "Sachems Who Played in College & Beyond",
-  "updated": "2026-11-28",
+  "updated": "2026-11-30",
   "status": "Research in progress; additions require verified college or professional football roster evidence. Saugus, Massachusetts, not Saugus, California.",
   "eligibility": "A documented college or professional roster spot qualifies even without game appearances; redshirts, reserves, and practice squads count. Being drafted or invited to a tryout does not alone establish a professional roster spot.",
   "entries": [
+    {
+      "name": "Harrington “Harry” Gates",
+      "gradYear": 1932,
+      "college": "Dartmouth College",
+      "position": "Blocking quarterback",
+      "rosterYears": "1936–1938",
+      "professional": "",
+      "footballAccolades": [
+        "Dartmouth varsity football letter winner (1936, 1937)"
+      ],
+      "notes": "Listed as a returning Saugus halfback in 1930 and scored four touchdowns in the 52–0 victory over Hamilton on November 11, 1931. The Saugus High Athletic Hall of Fame lists him as a 1932 graduate and 1991 inductee. Gates attended Clark School in Hanover before Dartmouth. He was a regular blocking quarterback for Dartmouth in 1937 and returned to play against Yale in October 1938. Dartmouth’s Athletics record lists varsity letters in 1936 and 1937.",
+      "sources": [
+        {
+          "label": "Saugus High School Athletic Hall of Fame · Class of 1932 (p. 5)",
+          "url": "documents/shs-hall-of-fame-roster.pdf#page=5"
+        },
+        {
+          "label": "Lynn Item · returning Saugus halfback in 1930",
+          "url": "photos/contributed-2737.webp"
+        },
+        {
+          "label": "Dartmouth Athletics · official football letter winners",
+          "url": "https://dartmouthsports.com/sports/2018/6/21/football-letter-winners-e-g"
+        },
+        {
+          "label": "Contemporary newspaper · Gates returns to Dartmouth’s squad",
+          "url": "photos/gates-dartmouth-return.webp"
+        },
+        {
+          "label": "Contemporary newspaper · Dartmouth resignation and Yale appearance",
+          "url": "photos/gates-dartmouth-resignation.webp"
+        }
+      ]
+    },
     {
       "name": "Frank B. Ryder",
       "gradYear": null,
