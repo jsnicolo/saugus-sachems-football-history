@@ -63,8 +63,9 @@ dialog .close{position:sticky;top:0;z-index:20;min-width:64px;min-height:48px;fo
 .memorable-card h3{margin:.5rem 0 0}
 .memorable-card p{font-size:1rem;margin:.75rem 0 1rem}
 .memorable-photo{margin:0 0 1rem}
-.memorable-photo img{display:block;max-width:100%;height:auto}
-.memorable-photo figcaption{margin-top:.35rem;font-size:.875rem;line-height:1.4}
+.memorable-photo a{display:block;width:fit-content;max-width:100%;margin-inline:auto}
+.memorable-photo img{display:block;max-width:100%;height:auto;margin-inline:auto}
+.memorable-photo figcaption{margin-top:.35rem;font-size:.875rem;line-height:1.4;text-align:center}
 .memorable-links{margin-top:auto;display:flex;flex-wrap:wrap;gap:.25rem 1rem;align-items:center}
 .memorable-links a,.memorable-links button{display:inline-flex;align-items:center;min-height:44px;font-size:.875rem}
 .memorable-links a{color:var(--red)}
@@ -136,7 +137,7 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
     <div class="year">1914</div><h3>Saugus wins its first game in six years</h3>
     <p>Saugus and Ipswich Manning High were scoreless through three quarters on Oct. 28. George Sprague and Gordon Williams scored in the final period, and Philip Hull kicked both extra points in a 14–0 win. The Daily Evening Item called it Saugus High’s first football victory in six years and reported a torchlight parade through town. The school had brought football back that fall and has fielded a team every season since 1914 except 1918.</p>
     <figure class="memorable-photo">
-      <img src="photos/memorable-1914-ipswich.webp" alt="The 1914 Saugus High football team, pictured in the Daily Evening Item’s coverage of the Ipswich win." width="698" height="235" loading="lazy">
+      <a href="photos/memorable-1914-ipswich.webp"><img src="photos/memorable-1914-ipswich.webp" alt="The 1914 Saugus High football team, pictured in the Daily Evening Item’s coverage of the Ipswich win." width="865" height="302" loading="lazy"></a>
       <figcaption>The 1914 Saugus High football team, pictured in the Daily Evening Item’s coverage of the Ipswich win.</figcaption>
     </figure>
     <div class="memorable-links">
@@ -148,7 +149,7 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
     <div class="year">1922</div><h3>Amery’s 95-yard run sets up a last-minute win over Wellesley</h3>
     <p>Saugus and Wellesley were still scoreless with about a minute left on Oct. 21. Captain Edward “Googie” Amery broke a 95-yard run, and fullback Franklin “Ooze” Pike carried the ball over for the only touchdown. The 6–0 home win kept Fred Beresford’s team unbeaten.</p>
     <figure class="memorable-photo">
-      <img src="photos/memorable-1922-team.webp" alt="The undefeated 1922 Saugus High football team." width="782" height="467" loading="lazy">
+      <a href="photos/memorable-1922-team.webp"><img src="photos/memorable-1922-team.webp" alt="The undefeated 1922 Saugus High football team." width="782" height="467" loading="lazy"></a>
       <figcaption>The undefeated 1922 Saugus High football team.</figcaption>
     </figure>
     <div class="memorable-links">
@@ -159,10 +160,6 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
   <article class="card memorable-card">
     <div class="year">1922</div><h3>Saugus shuts out Somersworth, 32–0</h3>
     <p>Saugus routed Somersworth of New Hampshire for its sixth straight win. The Dec. 11 newspaper recap singled out Somersworth as one of the strongest opponents Saugus faced that fall. The 32–0 shutout took Beresford’s team to 6–0–1 and helped it toward the first unbeaten season in school history.</p>
-    <figure class="memorable-photo">
-      <img src="photos/memorable-1922-team.webp" alt="The undefeated 1922 Saugus High football team." width="782" height="467" loading="lazy">
-      <figcaption>The undefeated 1922 Saugus High football team.</figcaption>
-    </figure>
     <div class="memorable-links">
       <button class="link" type="button" onclick="showSeason(1922)" aria-label="Open 1922 season details">Season details</button>
       <a href="photos/IMG_4106.webp" data-source-title="Dec. 11 newspaper recap · 1922 results">Dec. 11 newspaper recap · 1922 results</a>
@@ -172,7 +169,7 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
     <div class="year">1922</div><h3>A win over Woburn seals an unbeaten season</h3>
     <p>Nearly 2,000 fans watched Saugus jump ahead at Stackpole Field on Dec. 2. John O’Neil recovered a punt touched by Woburn, and Edward “Googie” Amery finished the ensuing drive. Franklin “Ooze” Pike scored on fourth down for a 13–0 lead. Woburn closed to 13–9 before Pike scored again in the fourth quarter and Amery kicked his second extra point. The 20–9 win left Fred Beresford’s team at 9–0–2, the first unbeaten season in school history.</p>
     <figure class="memorable-photo">
-      <img src="photos/memorable-1922-woburn.webp" alt="Two plays from Saugus’s 1922 win over Woburn, photographed for the Boston Globe." width="870" height="743" loading="lazy">
+      <a href="photos/memorable-1922-woburn.webp"><img src="photos/memorable-1922-woburn.webp" alt="Two plays from Saugus’s 1922 win over Woburn, photographed for the Boston Globe." width="862" height="924" loading="lazy"></a>
       <figcaption>Two plays from Saugus’s 1922 win over Woburn, photographed for the Boston Globe.</figcaption>
     </figure>
     <div class="memorable-links">
@@ -247,7 +244,7 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
     <div class="year">1940</div><h3>Saugus shuts out Danvers in their Thanksgiving finale</h3>
     <p>Saugus came into Thanksgiving on a three-game winning streak, with shutouts of Revere, Swampscott and Marblehead. Bob Walsh’s preview singled out passer Mike Harrington, triple-threat back Eddie Shipulski and lineman George Flaherty. John “Iron Mike” Harrington broke a scoreless tie with a 10-yard end run in the second quarter. In the fourth, he threw a 15-yard touchdown pass to Moorehouse, and Connell kicked the extra point. The 13–0 win was Saugus’s fourth straight shutout and capped a Thanksgiving series in which Danvers never beat the Sachems.</p>
     <figure class="memorable-photo">
-      <img src="photos/memorable-1940-danvers.webp" alt="Newspaper illustration of the Saugus–Danvers Thanksgiving rivalry." width="937" height="1000" loading="lazy">
+      <a href="photos/memorable-1940-danvers.webp"><img src="photos/memorable-1940-danvers.webp" alt="Newspaper illustration of the Saugus–Danvers Thanksgiving rivalry." width="937" height="1000" loading="lazy"></a>
       <figcaption>Newspaper illustration of the Saugus–Danvers Thanksgiving rivalry.</figcaption>
     </figure>
     <div class="memorable-links">
@@ -303,7 +300,7 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
     <div class="year">1944</div><h3>A Thanksgiving shutout clinches the state title</h3>
     <p>On a muddy Thanksgiving morning at Walton Field, Frank Pyszko and Al Mason led Saugus’s first scoring drive, and Pyszko went in from the 3 in the second quarter. Bob Kane scored from the 2 after an interception. Captain Art Spinney returned another interception 20 yards to the Wakefield 10, then caught a touchdown pass from Pyszko. Spinney also caught two extra-point passes, and Bruce Waybright scored from the 1. The 26–0 win was Saugus’s eighth shutout, clinching the Class B state title and a 10–0 regular season.</p>
     <figure class="memorable-photo">
-      <img src="photos/memorable-1944-spinney.webp" alt="Saugus captain Art Spinney with his coaches in the 1944 football folio." width="550" height="534" loading="lazy">
+      <a href="photos/memorable-1944-spinney.webp"><img src="photos/memorable-1944-spinney.webp" alt="Saugus captain Art Spinney with his coaches in the 1944 football folio." width="550" height="534" loading="lazy"></a>
       <figcaption>Saugus captain Art Spinney with his coaches in the 1944 football folio.</figcaption>
     </figure>
     <div class="memorable-links">
@@ -387,7 +384,9 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
   <article class="card memorable-card" id="exchange-bowl-1949">
     <div class="year">1949</div><h3>A last-minute Exchange Bowl comeback</h3>
     <p>Saugus lost six fumbles at Manning Bowl, and previously unbeaten Weymouth turned one recovery into a one-yard Bill Ahlstedt touchdown for a 6–0 fourth-quarter lead. With about 20 seconds left, Richie Nicolo escaped the rush and found his brother Sardi near the 2 for a 50-yard touchdown. Sardi played most of the game with a dislocated thumb, according to a postgame report. Frank Dudman held and Leo Kane kicked the winning extra point to give Saugus a 7–6 Exchange Bowl win before a reported 10,000.</p>
-    <img src="photos/1949-exchange-bowl-action.jpeg" alt="Two football players in gold helmets, one reaching for the ball, with spectators in the stands" width="1536" height="1340" loading="lazy" style="display:block;width:100%;height:auto;margin:0 0 1rem">
+    <figure class="memorable-photo">
+      <a href="photos/1949-exchange-bowl-action.jpeg"><img src="photos/1949-exchange-bowl-action.jpeg" alt="Two football players in gold helmets, one reaching for the ball, with spectators in the stands" width="1536" height="1340" loading="lazy"></a>
+    </figure>
     <div class="memorable-links">
       <button class="link" type="button" onclick="showSeason(1949)" aria-label="Open 1949 season details">Season details</button>
       <a href="photos/nicolo-brothers-1949-exchange-bowl.webp" data-source-title="Newspaper clipping · the Nicolo brothers">Newspaper clipping · the Nicolo brothers</a>
@@ -496,7 +495,7 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
     <div class="year">1969</div><h3>Bob Osgood throws for 259 yards to edge Newburyport</h3>
     <p>Bob Osgood threw for 259 yards and three touchdowns on just six completions against Newburyport on Oct. 25. John Richard caught scoring passes of 76 and 43 yards, ran in from the 2 after an 11-yard fake field goal run by Heaney, and caught a two-point conversion. Steve Nelson made two key tackles to turn back a Newburyport drive, and a 50-yard touchdown pass provided the decisive score in a 28–26 win that moved Saugus to 5–0.</p>
     <figure class="memorable-photo">
-      <img src="photos/memorable-1969-players.webp" alt="Saugus players pictured in the 1969 yearbook season review." width="694" height="411" loading="lazy">
+      <a href="photos/memorable-1969-players.webp"><img src="photos/memorable-1969-players.webp" alt="Saugus players pictured in the 1969 yearbook season review." width="694" height="411" loading="lazy"></a>
       <figcaption>Saugus players pictured in the 1969 yearbook season review.</figcaption>
     </figure>
     <div class="memorable-links">
@@ -508,7 +507,7 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
     <div class="year">1973</div><h3>A two-win Saugus team shuts out unbeaten Peabody</h3>
     <p>In Mike Ginolfi’s first season, the Sachems entered Thanksgiving 2–6 against a 7–0–1 Peabody team bound for the Super Bowl. Rich Serino threw a 12-yard touchdown pass to Dennis Hartigan in the second quarter and found him again from 20 yards out in the fourth. Both conversion runs failed. Saugus shut out the Tanners 12–0 to finish 3–6. John Nicolo, a sophomore on the 1973 team, recalled the upset before coaching Saugus against Peabody on Thanksgiving in 2002.</p>
     <figure class="memorable-photo">
-      <img src="photos/memorable-1973-saugus-squad.webp" alt="The Saugus squad pictured in the Daily Evening Item’s preview of the 1973 Thanksgiving game." width="1000" height="456" loading="lazy">
+      <a href="photos/memorable-1973-saugus-squad.webp"><img src="photos/memorable-1973-saugus-squad.webp" alt="The Saugus squad pictured in the Daily Evening Item’s preview of the 1973 Thanksgiving game." width="1000" height="456" loading="lazy"></a>
       <figcaption>The Saugus squad pictured in the Daily Evening Item’s preview of the 1973 Thanksgiving game.</figcaption>
     </figure>
     <div class="memorable-links">
@@ -523,7 +522,7 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
     <div class="year">1975</div><h3>Saugus rallies from 14 down at Salem</h3>
     <p>Down 14–0 at halftime, Saugus got back in the game on John Nicolo’s one-yard touchdown and Jay LeBranti’s two-point pass to Tom Heaney. Neil Connaughton’s fourth-down sack stopped Salem at the Saugus 20. The Sachems then drove 80 yards in 18 plays, with LeBranti finding Frank Scuzzarella for a 25-yard touchdown on third-and-19 with 47 seconds left. Nicolo, who ran for 134 yards on 29 carries, kicked the extra point to win it 15–14.</p>
     <figure class="memorable-photo">
-      <img src="photos/memorable-1975-salem.webp" alt="Game action from Saugus’s comeback win at Salem in 1975." width="577" height="451" loading="lazy">
+      <a href="photos/memorable-1975-salem.webp"><img src="photos/memorable-1975-salem.webp" alt="Game action from Saugus’s comeback win at Salem in 1975." width="577" height="451" loading="lazy"></a>
       <figcaption>Game action from Saugus’s comeback win at Salem in 1975.</figcaption>
     </figure>
     <div class="memorable-links">
@@ -535,7 +534,7 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
     <div class="year">1975</div><h3>A blocked field goal decides Thanksgiving</h3>
     <p>In the second quarter of a muddy Thanksgiving game, Peabody lined up for a 31-yard field goal. The Daily Evening Item credited Steve Gannon with the block and Neil Connaughton with a block on John Nicolo’s 82-yard return. That touchdown was the only score in the 6–0 win, Saugus’s sixth shutout of the season. The Sachems finished 9–1 and shared the NEC title with Salem.</p>
     <figure class="memorable-photo">
-      <img src="photos/memorable-1975-peabody.webp" alt="Saugus and Peabody in the mud during their 1975 Thanksgiving game." width="560" height="324" loading="lazy">
+      <a href="photos/memorable-1975-peabody.webp"><img src="photos/memorable-1975-peabody.webp" alt="Saugus and Peabody in the mud during their 1975 Thanksgiving game." width="560" height="324" loading="lazy"></a>
       <figcaption>Saugus and Peabody in the mud during their 1975 Thanksgiving game.</figcaption>
     </figure>
     <div class="memorable-links">
@@ -561,6 +560,10 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
   <article class="card memorable-card">
     <div class="year">1978</div><h3>Paul Nigro racks up 354 yards in one quarter</h3>
     <p>The Boston Globe credited Saugus with 40 points in the opening quarter against Lynn English. Paul Nigro ran for 271 yards on eight carries, with touchdown runs of 85 and 86 yards, and caught a touchdown pass. The Boston Globe measured the catch at 83 yards, giving Nigro 354 yards from scrimmage for the quarter. Sophomore Steve Peach went 5-for-5 for 241 yards and four touchdowns and kicked four extra points. Mike Ginolfi began substituting in the second quarter of the 46–14 win. The Daily Evening Item reported 34 first-quarter points and 234 rushing yards on seven carries for Nigro.</p>
+    <figure class="memorable-photo">
+      <a href="photos/memorable-1978-paul-nigro.webp"><img src="photos/memorable-1978-paul-nigro.webp" alt="Paul Nigro in an earlier game. The newspaper caption describes his 354-yard first quarter against Lynn English." width="717" height="1241" loading="lazy"></a>
+      <figcaption>Paul Nigro in an earlier game. The newspaper caption describes his 354-yard first quarter against Lynn English.</figcaption>
+    </figure>
     <div class="memorable-links">
       <button class="link" type="button" onclick="showSeason(1978)" aria-label="Open 1978 season details">Season details</button>
       <a href="photos/1978-globe-nigro-peach-lynn-english.webp" data-source-title="Boston Globe · Nigro and Peach against Lynn English">Boston Globe · Nigro and Peach against Lynn English</a>
@@ -569,10 +572,6 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
   <article class="card memorable-card">
     <div class="year">1978</div><h3>Paul Nigro scores three in his Thanksgiving finale</h3>
     <p>Paul Nigro ran for 165 yards and scored three touchdowns in his final game, including a 66-yard run in the third quarter. Steve Peach threw a touchdown pass to John Rouleau and kicked a 30-yard field goal and three extra points. Saugus outgained Peabody 188–11 in the second half and won 30–14, its first victory on the Tanners’ field in a decade according to the yearbook.</p>
-    <figure class="memorable-photo">
-      <img src="photos/memorable-1978-team.webp" alt="Saugus players pictured in the 1978 yearbook season review." width="560" height="208" loading="lazy">
-      <figcaption>Saugus players pictured in the 1978 yearbook season review.</figcaption>
-    </figure>
     <div class="memorable-links">
       <button class="link" type="button" onclick="showSeason(1978)" aria-label="Open 1978 season details">Season details</button>
       <a href="photos/thanksgiving-IMG_3288.webp" data-source-title="Daily Evening Item · Dave Rattigan’s rivalry retrospective">Daily Evening Item · Dave Rattigan’s rivalry retrospective</a>
@@ -631,10 +630,6 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
   <article class="card memorable-card">
     <div class="year">1986</div><h3>Darren McCullough scores all four Saugus touchdowns against Danvers</h3>
     <p>On Oct. 4, Darren McCullough carried 36 times for 229 yards and scored all four Sachems touchdowns in a 24–14 win over Danvers. He also made 16 unassisted tackles and recorded two sacks. The win put Saugus at 2–1, and McCullough earned the Item/Coca-Cola Gold Helmet for his performance. The game report and Division 2 capsule give him 229 yards. The Item’s season-end profile gives him 225.</p>
-    <figure class="memorable-photo">
-      <img src="photos/memorable-1986-mccullough.webp" alt="Darren McCullough in the Daily Evening Item’s 1986 football All-Star feature." width="111" height="122" loading="lazy">
-      <figcaption>Darren McCullough in the Daily Evening Item’s 1986 football All-Star feature.</figcaption>
-    </figure>
     <div class="memorable-links">
       <button class="link" type="button" onclick="showSeason(1986)" aria-label="Open 1986 season details">Season details</button>
       <a href="documents/1986-10-04-saugus-danvers-game-report.png" data-source-title="Newspaper game report · Saugus 24, Danvers 14">Newspaper game report</a>
@@ -664,7 +659,7 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
     <p>In the Saugus Advertiser account, Fauci scored on two four-yard quarterback keepers and completed eight of 15 passes for 150 yards. Steve Worthley caught six passes for 92 yards, Ben Lynch hauled in a 52-yard pass, and Jay Migliore gained 101 yards on seven carries and scored on a one-yard dive. Todd Leccese kicked the first two extra points and threw to Worthley for the two-point conversion that put Saugus ahead 22–6. Bob Sacco credited co-captain Steve Donahue with leading the defense in the 22–14 win.</p>
     <p>The school yearbook also gives the final as 22–14.</p>
     <figure class="memorable-photo">
-      <img src="photos/memorable-1988-peabody.webp" alt="Bob Sacco’s Saugus Advertiser illustration of the 1988 Thanksgiving win over Peabody." width="1000" height="771" loading="lazy">
+      <a href="photos/memorable-1988-peabody.webp"><img src="photos/memorable-1988-peabody.webp" alt="Bob Sacco’s Saugus Advertiser illustration of the 1988 Thanksgiving win over Peabody." width="1060" height="822" loading="lazy"></a>
       <figcaption>Bob Sacco’s Saugus Advertiser illustration of the 1988 Thanksgiving win over Peabody.</figcaption>
     </figure>
     <div class="memorable-links">
@@ -678,7 +673,7 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
     <div class="year">1990</div><h3>Ryan Magnasco scores four times against Beverly</h3>
     <p>Ryan Magnasco carried 32 times for 182 yards in the 29–6 Hall of Fame Game win over Beverly. He scored on runs of 4, 4, 14 and 6 yards and recovered a fumble at linebacker as the defense forced turnovers. The two-way performance earned him a Gold Helmet and helped Saugus to the fifth of five straight wins.</p>
     <figure class="memorable-photo">
-      <img src="photos/memorable-1990-beverly.webp" alt="Bob Sacco’s Saugus Advertiser illustration of Saugus’s 1990 win over Beverly." width="1000" height="729" loading="lazy">
+      <a href="photos/memorable-1990-beverly.webp"><img src="photos/memorable-1990-beverly.webp" alt="Bob Sacco’s Saugus Advertiser illustration of Saugus’s 1990 win over Beverly." width="1000" height="729" loading="lazy"></a>
       <figcaption>Bob Sacco’s Saugus Advertiser illustration of Saugus’s 1990 win over Beverly.</figcaption>
     </figure>
     <div class="memorable-links">
@@ -690,7 +685,7 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
     <div class="year">1995</div><h3>A shutout ends the 34-game losing streak</h3>
     <p>Mike Mabee opened the scoring with a six-yard pass to Derek Bilton, who later ran for a touchdown. L.J. McKanas carried 29 times for 178 yards and two scores and intercepted a pass. Carlo Abate and Dan Wass combined for 30 tackles as the defense twice stopped Winthrop inside the Saugus 10. The 25–0 season-opening win at Stackpole Field on Sept. 16 ended a 34-game losing streak and started a run of four straight Saugus victories. In July, co-captains Matt Nazzaro and Mabee had already singled out the Winthrop opener in a letter calling teammates to captains’ practices at Stackpole.</p>
     <figure class="memorable-photo">
-      <img src="photos/memorable-1995-winthrop.webp" alt="Saugus’s L.J. McKanas tries to break a tackle by Winthrop’s Daniel Walsh at Stackpole Field." width="587" height="682" loading="lazy">
+      <a href="photos/memorable-1995-winthrop.webp"><img src="photos/memorable-1995-winthrop.webp" alt="Saugus’s L.J. McKanas tries to break a tackle by Winthrop’s Daniel Walsh at Stackpole Field." width="587" height="682" loading="lazy"></a>
       <figcaption>Saugus’s L.J. McKanas tries to break a tackle by Winthrop’s Daniel Walsh at Stackpole Field.</figcaption>
     </figure>
     <div class="memorable-links">
@@ -727,7 +722,7 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
     <p>On Oct. 12 at Salem, the Sachems fell behind 14–0 and scored 30 unanswered points to win 30–14. Kyle Sucharewicz passed for 129 yards and three touchdowns, two to Mark Pizzotti and one to Pat Eaton. Pizzotti caught the go-ahead touchdown with 1:18 left, and Dan Landry sealed the win with a 58-yard interception return for a touchdown. Eaton ran in three two-point conversions.</p>
     <p>It was John Nicolo’s first win as Saugus head coach and one of just two victories for the Sachems that season.</p>
     <figure class="memorable-photo">
-      <img src="photos/memorable-2001-pat-eaton.webp" alt="Saugus’s Pat Eaton pictured in the 2001 Thanksgiving preview." width="334" height="420" loading="lazy">
+      <a href="photos/memorable-2001-pat-eaton.webp"><img src="photos/memorable-2001-pat-eaton.webp" alt="Saugus’s Pat Eaton pictured in the 2001 Thanksgiving preview." width="334" height="420" loading="lazy"></a>
       <figcaption>Saugus’s Pat Eaton pictured in the 2001 Thanksgiving preview.</figcaption>
     </figure>
     <div class="memorable-links">
@@ -747,6 +742,10 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
   <article class="card memorable-card">
     <div class="year">2003</div><h3>Mike Nicolo’s 306-yard game</h3>
     <p>Junior Mike Nicolo ran for 306 yards and three touchdowns in a 34–0 win over Salem, setting the Saugus single-game rushing record at the time. The Daily Item reported that Saugus rushed for about 400 yards as a team. On the other side of the ball, the Sachems held Salem to 68 total yards and limited standout back Kyle Harrington to 16 rushing yards.</p>
+    <figure class="memorable-photo">
+      <a href="photos/memorable-mike-nicolo-306.webp"><img src="photos/memorable-mike-nicolo-306.webp" alt="Mike Nicolo carrying the ball for Saugus." width="774" height="554" loading="lazy"></a>
+      <figcaption>Mike Nicolo carrying the ball for Saugus.</figcaption>
+    </figure>
     <div class="memorable-links">
       <button class="link" type="button" onclick="showSeason(2003)" aria-label="Open 2003 season details">Season details</button>
       <a href="photos/item-2003-good-week-for-offense.webp" data-source-title="Lynn Item · It’s a good week for offense">Lynn Item · It’s a good week for offense</a>
@@ -772,7 +771,7 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
     <div class="year">2014</div><h3>Dan Cacciola’s 375-yard game</h3>
     <p>Backed up at his own 1-yard line in the Sept. 6 opener at Winthrop, Dan Cacciola broke three tackles and ran 99 yards for a touchdown. All four of his scores came on runs longer than 60 yards, and his 375 rushing yards set a school record. Justin Winn added two rushing touchdowns as Saugus piled up 542 yards on the ground in a 44–41 loss.</p>
     <figure class="memorable-photo">
-      <img src="photos/memorable-2014-cacciola.webp" alt="Dan Cacciola carrying the ball in a photo from his 2014 Boston Globe profile." width="766" height="351" loading="lazy">
+      <a href="photos/memorable-2014-cacciola.webp"><img src="photos/memorable-2014-cacciola.webp" alt="Dan Cacciola carrying the ball in a photo from his 2014 Boston Globe profile." width="766" height="351" loading="lazy"></a>
       <figcaption>Dan Cacciola carrying the ball in a photo from his 2014 Boston Globe profile.</figcaption>
     </figure>
     <div class="memorable-links">
