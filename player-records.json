@@ -3861,6 +3861,36 @@
   ],
   "alumni": [
     {
+      "name": "John Fox",
+      "schoolClass": "",
+      "sortYear": 1914,
+      "position": "Fullback / Halfback / Guard",
+      "bio": "John Fox was part of the Saugus High team that brought football back in 1914 after several years without a team. The October 21 Marblehead lineup lists him at fullback. At Needham on Thanksgiving, he played right halfback, and the newspaper singled him out for his play. The report pictured Fox alongside captain Michael Garofano, who scored Saugus’s only touchdown.\n\nA 1915 box score lists Fox at fullback and credits him and quarterback John Flynn with the touchdowns in a 12–10 win over East Boston. Saugus held on as East Boston ended the game at the Saugus five-yard line. By 1916, Fox appeared on the line. The Brighton box score lists him at left guard in Saugus’s 19–0 win on October 12. On December 9, Brackett’s All-Stars listed Fox at right guard in a 14–6 loss to Harry Dame’s All-Stars at Ocean Park in Lynn. The postseason game brought together players from several schools, and Saugus teammates Garofano and Wilson also appeared in Brackett’s lineup. The 1915 and 1916 accounts identify Fox by surname. Sal Nicolo identifies him as a member of the 1917 squad as well.\n\nThe 1911 town report lists a John Fox among Saugus’s ninth-grade graduates alongside future football teammate George Sprague and team manager Lupton Reddish. Sprague and Reddish appear in the 1915 high school commencement program. Fox’s high school graduation year remains unverified.",
+      "source": "Contemporary newspaper coverage of the 1914 Needham game, the 1915 East Boston game, the 1916 Brighton game and the 1916 postseason All-Star game. Sal Nicolo supplied the Needham clipping and the 1917 team identification.",
+      "sources": [
+        {
+          "label": "1914 Thanksgiving game report · Needham",
+          "url": "documents/1914-needham-thanksgiving-report.webp"
+        },
+        {
+          "label": "1914–1917 season records and newspaper accounts",
+          "url": "#seasons"
+        },
+        {
+          "label": "1916 postseason All-Star game · Honors",
+          "url": "#honors"
+        },
+        {
+          "label": "Town of Saugus · 1911 ninth-grade graduation roster",
+          "url": "https://ldsgenealogy.com/MA/books/Town-annual-report-of-Saugus-1911-part-18.htm"
+        },
+        {
+          "label": "Town of Saugus · 1915 high school commencement program",
+          "url": "https://ldsgenealogy.com/MA/books/Town-annual-report-of-Saugus-1915-part-15.htm"
+        }
+      ]
+    },
+    {
       "name": "Scott Marcy",
       "schoolClass": "1973",
       "position": "Defensive Back",
