@@ -2464,6 +2464,9 @@
       "sourceRow": 37,
       "seasonSources": [
         {
+          "label": "Newspaper game report and box score · Saugus 28, Revere 0 · Nov. 4, 1940"
+        },
+        {
           "label": "1940 Pawtucket game program and Stackpole Field practice photo"
         },
         {
@@ -2482,7 +2485,7 @@
           "url": "documents/1940-danvers-thanksgiving-box-score.webp"
         }
       ],
-      "seasonNote": "Boston Globe Thanksgiving preview: season-to-date results (Saugus score first): Chelsea 7–13; Pawtucket 20–7; Melrose 13–13; Amesbury 0–6; Woburn 7–7; Wakefield 0–6; Revere 28–0; Swampscott 20–0; Marblehead 9–0. Thanksgiving opponent: Danvers. The preview does not give the Thanksgiving final score.\n\nSaugus beat Pawtucket High of Rhode Island 20–7 in the first night football game under the lights at Stackpole Field. The program lists co-captains George Flaherty at guard and Mike Harrington in the backfield, along with Art Statuto at center and Ed Shipulski in the backfield. A preseason practice photo shows Shipulski kicking, Harrington passing and Eddie Koschei carrying the ball.\n\nThanksgiving at Saugus · Danvers, W 13–0. John “Iron Mike” Harrington broke a scoreless tie with a 10-yard end run in the second quarter. In the fourth, he threw a 15-yard touchdown pass to Moorehouse, and Connell kicked the extra point. It was Saugus’s fourth straight shutout.\n\nSeason scoring totals (from the 10 listed games): Saugus scored 117 points and allowed 52.\n\nThe 1940 yearbook (p. 87) confirms elected co-captains Mike Harrington and George Flaherty. Its preliminary fall schedule listed Chelsea away Sept. 13 (night), Sept. 20 open, Pawtucket Sept. 28 (night), Melrose Oct. 5, Amesbury away Oct. 12, Woburn Oct. 19, Wakefield away Oct. 26, Revere Nov. 2, Swampscott Nov. 9, Marblehead away Nov. 16, Nov. 23 open, and Danvers on Thanksgiving. These are planned fixtures, not confirmation that games occurred.",
+      "seasonNote": "Boston Globe Thanksgiving preview: season-to-date results (Saugus score first): Chelsea 7–13; Pawtucket 20–7; Melrose 13–13; Amesbury 0–6; Woburn 7–7; Wakefield 0–6; Revere 28–0; Swampscott 20–0; Marblehead 9–0. Thanksgiving opponent: Danvers. The preview does not give the Thanksgiving final score.\n\nSaugus beat Pawtucket High of Rhode Island 20–7 in the first night football game under the lights at Stackpole Field. The program lists co-captains George Flaherty at guard and Mike Harrington in the backfield, along with Art Statuto at center and Ed Shipulski in the backfield. A preseason practice photo shows Shipulski kicking, Harrington passing and Eddie Koschei carrying the ball.\n\nOn Nov. 4, Saugus beat Revere 28–0 under the lights before a reported 8,000 fans. Ed Shipulski threw all four touchdowns, three to Mike Harrington and one to Al Wilson, on passes of 25, 28, 30 and 33 yards. Wilson kicked all four extra points. Saugus scored 14 points in the fourth quarter, and the win began a run of four straight shutouts.\n\nThanksgiving at Saugus · Danvers, W 13–0. John “Iron Mike” Harrington broke a scoreless tie with a 10-yard end run in the second quarter. In the fourth, he threw a 15-yard touchdown pass to Moorehouse, and Connell kicked the extra point. It was Saugus’s fourth straight shutout.\n\nSeason scoring totals (from the 10 listed games): Saugus scored 117 points and allowed 52.\n\nThe 1940 yearbook (p. 87) confirms elected co-captains Mike Harrington and George Flaherty. Its preliminary fall schedule listed Chelsea away Sept. 13 (night), Sept. 20 open, Pawtucket Sept. 28 (night), Melrose Oct. 5, Amesbury away Oct. 12, Woburn Oct. 19, Wakefield away Oct. 26, Revere Nov. 2, Swampscott Nov. 9, Marblehead away Nov. 16, Nov. 23 open, and Danvers on Thanksgiving. These are planned fixtures, not confirmation that games occurred.",
       "games": [
         {
           "date": "—",
@@ -2527,7 +2530,7 @@
           "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/1940-globe-thanksgiving-preview.webp"
         },
         {
-          "date": "—",
+          "date": "1940-11-04",
           "opponent": "Revere",
           "result": "W 28–0",
           "status": "Played",
