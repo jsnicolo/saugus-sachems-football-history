@@ -1269,6 +1269,24 @@
     "dateSource": "Year and publication supplied by Sal Nicolo; dates follow the clipping’s dateline or article context."
   },
   {
+    "file": "photos/1947-saugus-lynn-classical-halloween-cartoon.webp",
+    "thumb": "photos/thumb-1947-saugus-lynn-classical-halloween-cartoon.webp",
+    "title": "Halloween preview · Saugus vs. Lynn Classical",
+    "caption": "This cartoon previews the November 1, 1947 game at Manning Bowl. It pairs Saugus backs Ernie Anganis and George Laskey with Lynn Classical’s Harry Agganis and George Bullard. The Boston Globe’s October 29 preview confirms the matchup of cousins Ernie and Harry on the following Saturday. Lynn Classical won 20–7.",
+    "year": 1947,
+    "dateLabel": "November 1, 1947",
+    "original": "CB5C8A4C-5038-42E7-B3D7-C994D9B89B6A.jpeg",
+    "category": "Clippings",
+    "golden": true,
+    "dateSource": "The folio labels the cartoon 1948. The Halloween reference and the Boston Globe’s October 29, 1947 preview identify the November 1, 1947 game.",
+    "sources": [
+      {
+        "label": "Boston Globe · October 29, 1947 matchup preview",
+        "url": "photos/1947-boston-globe-anganis-cousins.webp"
+      }
+    ]
+  },
+  {
     "file": "photos/1947-boston-globe-swampscott.webp",
     "thumb": "photos/thumb-1947-boston-globe-swampscott.webp",
     "title": "Saugus beats Swampscott, 20–0, but loses captain Anganis",
