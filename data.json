@@ -10773,12 +10773,12 @@
       "record": "1 - 10",
       "league": "Northeastern Conference - South",
       "title": null,
-      "players": "Paxton Ferraro (Captain), Pharoah Brandenburg (Captain)",
-      "awards": "2026 postseason All-Star / All-Scholastic selections not yet announced as of Nov. 2, 2026.",
+      "players": "Paxton Ferraro (Captain), Pharoah Brandenburg (Captain announced before season), Pablo Dejesus (midseason Captain), Eli Fialho (junior Captain)",
+      "awards": "Pablo Dejesus — Saugus Lions Eugene F. Decareau Inspirational Player Award (Nov. 18, 2026). 2026 league All-Star and All-Scholastic selections not verified as of Nov. 30.",
       "nickname": "Sachems",
       "recordAsOf": "2026-11-26",
       "recordNote": "Final record: 1–10 overall and 0–4 in league play. Saugus went 1–8 in nine games played, with two additional losses by forfeit against Gloucester (October 23) and Swampscott (October 30). Score sites may display each forfeit as 0–14.",
-      "seasonNote": "After two forfeits prompted by roster availability and safety concerns, the Sachems returned to the field against Arlington Catholic. MaxPreps lists Arlington Catholic’s win as 30–6, while the November 12 Saugus Advocate report gives 30–8. On November 13, the Sachems earned their only win, beating O’Bryant 24–20 on the road. Saugus did not qualify for the MIAA state tournament.\n\nSaugus lost its Thanksgiving finale 35–8 to Peabody at the Christie Serino Jr. Athletic Sports Complex on November 26. Peabody led 28–0 at halftime. Paxton Ferraro ran for 103 yards and scored on a 59-yard run, then ran in the two-point conversion. Saugus finished 1–10. Using the MaxPreps score for Arlington Catholic, Saugus scored 64 points and allowed 298 in nine games played. Counting the two 14–0 forfeit scores brings the points allowed to 326.",
+      "seasonNote": "After two forfeits prompted by roster availability and safety concerns, the Sachems returned to the field against Arlington Catholic. MaxPreps lists Arlington Catholic’s win as 30–6, while the November 12 Saugus Advocate report gives 30–8. On November 13, the Sachems earned their only win, beating O’Bryant 24–20 on the road. Ferraro scored twice on the ground and once on a reception, adding a two-point conversion. Freshman Dicky Nuzzo III threw his first varsity touchdown pass; Leo Exantus and Isaiah Santiago added conversions. Dawin Camilo Grullon converted a crucial late fourth down, and Pablo Dejesus and Jacob Hunt contributed key defensive stops. By November, senior captains Ferraro and Dejesus were joined by junior quarterback Eli Fialho. On November 18, Dejesus became the first recipient of the newly renamed Saugus Lions Eugene F. Decareau Inspirational Player Award. Saugus did not qualify for the MIAA state tournament.\n\nSaugus lost its Thanksgiving finale 35–8 to Peabody at the Christie Serino Jr. Athletic Sports Complex on November 26. Peabody led 28–0 at halftime. Paxton Ferraro ran for 103 yards and scored on a 59-yard run, then ran in the two-point conversion. Saugus finished 1–10. Using the MaxPreps score for Arlington Catholic, Saugus scored 64 points and allowed 298 in nine games played. Counting the two 14–0 forfeit scores brings the points allowed to 326.",
       "games": [
         {
           "date": "2026-09-10",
@@ -10904,6 +10904,22 @@
         {
           "label": "MaxPreps · final 2026 schedule and season record",
           "url": "https://www.maxpreps.com/ma/saugus/saugus-sachems/football/schedule/"
+        },
+        {
+          "label": "Saugus Advocate · Nov. 19 O’Bryant game and late-season captains",
+          "url": "https://advocatenews.net/saugus/sports/saugus-football-breaks-through-with-24-20-win-over-obryant-after-challenging-season/"
+        },
+        {
+          "label": "Saugus Advocate · Nov. 24 Thanksgiving preview and captains",
+          "url": "https://advocatenews.net/saugus/sports/2026-thanksgiving-football-preview-saugus-seeks-to-end-peabodys-holiday-streak-give-seniors-a-memorable-finish/"
+        },
+        {
+          "label": "Saugus Advocate · Nov. 24 Decareau award and midseason captaincy",
+          "url": "https://advocatenews.net/saugus/sports/a-saugus-high-inspiration-3/"
+        },
+        {
+          "label": "CBS Boston · Nov. 27 Thanksgiving scoreboard",
+          "url": "https://www.cbsnews.com/boston/news/massachusetts-thanksgiving-high-school-football-scores-2026/"
         }
       ]
     }
