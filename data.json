@@ -5084,13 +5084,61 @@
       ],
       "coach": "John Janusas",
       "record": "4 - 5",
-      "league": "Northeastern Conference",
+      "league": "North Shore League",
       "title": null,
-      "players": "Doc Williams (Captain), Vito Russo, John Matrona, Tim Churchard (Captain)",
+      "players": "Doc Williams (Captain), Vito Russo, John Matrona, Tim Churchard (Captain), Buzz Maxwell, John Laird, Tom Carr, Ed Shipulski",
       "awards": "Vito Russo - Lynn Item and NEC\nJohn Matrona - Lynn Item and NEC\nJohn Matrona — Boston Globe All-Scholastic honorable mention, back (printed as Matrone).",
       "nickname": "Sachems",
       "sourceRow": 61,
       "games": [
+        {
+          "date": "—",
+          "opponent": "Revere",
+          "result": "W 28–14",
+          "status": "Season opener"
+        },
+        {
+          "date": "—",
+          "opponent": "Lynn Classical",
+          "result": "W 22–0",
+          "status": "Played"
+        },
+        {
+          "date": "1960-10-08",
+          "opponent": "New Bedford",
+          "result": "L 0–12",
+          "status": "Played"
+        },
+        {
+          "date": "1960-10-15",
+          "opponent": "Beverly",
+          "result": "L 0–14",
+          "status": "Played"
+        },
+        {
+          "date": "—",
+          "opponent": "Lynn English",
+          "result": "L 0–12",
+          "status": "Played"
+        },
+        {
+          "date": "—",
+          "opponent": "Swampscott",
+          "result": "W 14–6",
+          "status": "Played"
+        },
+        {
+          "date": "1960-11-05",
+          "opponent": "Gloucester",
+          "result": "L 0–14",
+          "status": "Played"
+        },
+        {
+          "date": "1960-11-12",
+          "opponent": "Salem",
+          "result": "L 14–30",
+          "status": "Played"
+        },
         {
           "date": "—",
           "opponent": "Peabody",
@@ -5098,7 +5146,7 @@
           "status": "Thanksgiving"
         }
       ],
-      "scheduleNote": "Partial schedule. Additional results are being documented.",
+      "scheduleNote": "The Peabody preview lists the first eight results in schedule order. Four games have dates from contemporary reports. The Peabody game report carries a Nov. 25 dateline, while Thanksgiving fell on Nov. 24, so the exact game date remains open.",
       "seasonSources": [
         {
           "label": "Thanksgiving result · Daily Evening Item, Nov. 21, 1995, p. 21; IMG_4048.jpg",
@@ -5107,9 +5155,34 @@
         {
           "label": "Contributed Saugus High football captains list",
           "url": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/contributed-1238.webp"
+        },
+        {
+          "label": "Boston Globe · Neil Singelais’s North Shore League preview, Sept. 14, 1960, p. 64"
+        },
+        {
+          "label": "Ernest Dalton, “New Bedford Triumphs” (Oct. 8, 1960 game)"
+        },
+        {
+          "label": "“Late Drives Give Beverly 4th Win” (Oct. 15, 1960 game)"
+        },
+        {
+          "label": "“Long Marches Win, 14 to 0, For Gloucester” (Nov. 5, 1960 game)"
+        },
+        {
+          "label": "“Salem’s Passing Wrecks Saugus” (Nov. 12, 1960 game)"
+        },
+        {
+          "label": "Peabody–Saugus Thanksgiving preview · starting lineups and first eight results"
+        },
+        {
+          "label": "“Carr’s 2 TDs Lead Saugus Over Peabody” (Nov. 25 dateline, 1960)"
+        },
+        {
+          "label": "Ernest Dalton’s and Will McDonough’s post-season reports on John Janusas’s contract"
         }
       ],
-      "honorsSourceNote": "Boston Globe 1960 All-Scholastic honorable mentions, backs: Matrone, Saugus. Correct name John Matrona cross-referenced to 1960 Item All-Star clipping and team records. Source-only image 5313CFA9-2450-4C18-80BD-D626B9B4AC01.jpeg."
+      "honorsSourceNote": "Boston Globe 1960 All-Scholastic honorable mentions, backs: Matrone, Saugus. Correct name John Matrona cross-referenced to 1960 Item All-Star clipping and team records. Source-only image 5313CFA9-2450-4C18-80BD-D626B9B4AC01.jpeg.",
+      "seasonNote": "Coming off a share of the 1959 North Shore League title with Salem, Saugus entered John Janusas’s 14th season as one of three contenders in the Boston Globe’s preseason preview, along with Salem and Beverly. Janusas returned end Buzz Maxwell, tackles Vito Russo and Tom Carr, guards Dick Williams and John Laird, and back Tim Churchard. The preview listed the split-T and single wing as Saugus’s formations.\n\nSaugus opened with a 28–14 win over Revere and a 22–0 shutout of Lynn Classical. At unbeaten New Bedford on Oct. 8, Maxwell recovered an early fumble at the Whalers’ 21 and Carr broke a 38-yard punt return. A second-half scoring chance ended with a fumble at the New Bedford 18 in the 12–0 loss.\n\nThe Sachems held unbeaten Beverly scoreless until the final five minutes on Oct. 15 and had first down at the Beverly 3 on three separate drives. Beverly held each time and scored twice late to win 14–0. After a 12–0 loss to Lynn English, Saugus broke its three-game skid with a 14–6 win over Swampscott.\n\nAt Gloucester on Nov. 5, Saugus held the Fishermen to one touchdown until the fourth quarter in a 14–0 loss. At Salem on Nov. 12, Ed Shipulski ran for touchdowns of one and nine yards. His first capped a 13-play, 64-yard opening drive, and Tim Churchard caught the conversion pass for an 8–0 lead. Salem rallied to win 30–14 before about 5,000 at Bertram Field.\n\nSaugus closed the season with a 22–6 Thanksgiving comeback at Buckley Stadium before about 7,000. Down 6–0 at halftime, the Sachems took the lead on two third-quarter touchdown runs by Tom Carr. John Matrona ran for a two-point conversion, added a fourth-quarter touchdown, and Tim Churchard caught a conversion pass.\n\nThe 4–5 season was Janusas’s last as head coach. The School Committee declined to renew his football contract after 14 seasons, and contemporary coverage reported that he would continue as director of physical education at the time of the decision."
     },
     {
       "year": 1961,
@@ -7329,10 +7402,18 @@
       ],
       "scheduleNote": "Partial schedule. Additional results are being documented.",
       "seasonSources": [
-        {"label": "Newspaper roundup · Winthrop game", "url": "documents/1988-fauci-lynch-winthrop.jpeg"},
-        {"label": "Newspaper roundup · alternate Thanksgiving account", "url": "documents/1988-fauci-migliore-peabody.jpeg"},
-        {"label": "1989 Tontoquonian · 1988 football review", "url": "https://archive.org/details/tontoquonian1989saug"},
-
+        {
+          "label": "Newspaper roundup · Winthrop game",
+          "url": "documents/1988-fauci-lynch-winthrop.jpeg"
+        },
+        {
+          "label": "Newspaper roundup · alternate Thanksgiving account",
+          "url": "documents/1988-fauci-migliore-peabody.jpeg"
+        },
+        {
+          "label": "1989 Tontoquonian · 1988 football review",
+          "url": "https://archive.org/details/tontoquonian1989saug"
+        },
         {
           "label": "Thanksgiving result · Daily Evening Item, Nov. 21, 1995, p. 21; IMG_4048.jpg",
           "url": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/thanksgiving-IMG_4048.webp"

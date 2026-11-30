@@ -544,10 +544,18 @@
     "year": 1960,
     "opponent": "Peabody",
     "result": "W 22–6",
-    "status": "Historical table, visually checked",
-    "note": "1995 newspaper historical series table; individual game date not independently checked.",
-    "sourceFile": "Daily Evening Item, Nov. 21, 1995, p. 21; IMG_4048.jpg",
-    "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/thanksgiving-IMG_4048.webp"
+    "status": "Contemporary game report",
+    "note": "Before about 7,000 at Buckley Stadium, Saugus rallied from a 6–0 halftime deficit. Tom Carr ran for two third-quarter touchdowns. John Matrona ran for a conversion and added a fourth-quarter touchdown, and Tim Churchard caught a conversion pass. The report carries a Nov. 25 dateline. The exact game date remains open.",
+    "sourceFile": "“Carr’s 2 TDs Lead Saugus Over Peabody” (Nov. 25 dateline, 1960)",
+    "sources": [
+      {
+        "label": "“Carr’s 2 TDs Lead Saugus Over Peabody” (Nov. 25 dateline, 1960)"
+      },
+      {
+        "label": "Daily Evening Item, Nov. 21, 1995, p. 21; IMG_4048.jpg",
+        "url": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/thanksgiving-IMG_4048.webp"
+      }
+    ]
   },
   {
     "year": 1961,
