@@ -2100,7 +2100,7 @@
       "record": "7 - 2 - 1",
       "league": "Northeastern Conference",
       "title": null,
-      "players": "Jim Fauci (Captain), Russ Collomore, Bud McKay, Wendall Brooks",
+      "players": "Jim Fauci (Captain), Russell “Russ” Collamore, George “Bud” McKay, Wendell Brooks",
       "awards": "Russ Collomore - North Shore\nBud McKay - North Shore\nWendall Brooks - North Shore",
       "nickname": "Sachems",
       "sourceRow": 32,
@@ -2122,9 +2122,29 @@
         {
           "label": "Yearbook team photo, season review and results",
           "url": "photos/zip-team-2725.webp"
+        },
+        {
+          "label": "Boston Globe · Tom Fitzgerald’s October 5, 1937 feature and player portraits",
+          "url": "photos/1937-globe-three-props.webp"
+        },
+        {
+          "label": "Boston Globe · October 4 Eastern Massachusetts standings"
+        },
+        {
+          "label": "Boston Globe · October 15–16 Woburn previews and lineups"
+        },
+        {
+          "label": "Boston Globe · October 25 Newburyport game dispatch"
+        },
+        {
+          "label": "Boston Globe · November 25 Thanksgiving lineup and game dispatch"
+        },
+        {
+          "label": "Boston Globe · 1937 All-Scholastic honorable mentions",
+          "url": "documents/1937-globe-honorable-mentions.webp"
         }
       ],
-      "seasonNote": "Before the Marblehead game, a newspaper reported that Northbridge coach Smith planned an early practice so his players could travel to Saugus to watch Buzz Harvey’s first Sachems team. Harvey had coached Northbridge to a title the previous fall. Saugus beat Marblehead 13–6.\n\nBoston Globe Thanksgiving preview: season-to-date results (Saugus score first): Marblehead 13–6; Barnstable 32–0; Gloucester 13–7; Amesbury 13–0; Woburn 13–0; Newburyport 0–7; St. John's (Danvers) 21–0; Swampscott 0–19; Plymouth 33–7. Thanksgiving opponent: Danvers (listed as Holton in the clipping). The preview does not give the Thanksgiving final score.\n\nSeason scoring totals (from the 10 listed games): Saugus scored 144 points and allowed 52.\n\nThe 1938 yearbook (p. 52) confirms the 7–2–1 record, first-ever Marblehead victory, five opening wins, and 6–6 Thanksgiving tie. Harvey opened practice in mid-August. Jim Fauci captained the team; Earl Hanson was named 1938 captain. Senior roster members: Herald, Collamore, Fauci, Walter Dill, Krzywicki, Evans, McKay, Brooks, Mueller, Reiniger and Parrish. Other roster members: Bucherie, Hanson, Derderian, Burns, Woodrow Dill, Coffill, Duffy, Small, Pitman, Merrithew, Riley, Demaso, Harrington, Fairchild, Hooper and Popp. Manager Stewart.",
+      "seasonNote": "Buzz Harvey took over after coaching Northbridge to a title the previous fall. Northbridge’s new coach, Smith, planned an early practice so his players could watch Harvey’s Saugus debut against Marblehead. Saugus beat Marblehead for the first time, 13–6, followed with a 32–0 shutout of Barnstable and edged Gloucester 13–7 on October 2. Bill Herald caught a key pass from George “Bud” McKay against Gloucester.\n\nThe first Eastern Massachusetts ratings, published October 4, put the 3–0 Sachems atop Class C with 10 points and a 3.33 rating. The Globe’s October 5 feature singled out left-footed kicker and runner Wendell Brooks, veteran center Russell “Russ” Collamore and pass-catching end Bill Herald. The paper also praised Walter Dill’s versatility, young tackles Ernie Derderian and Joe Bucchiere, and senior captain Jim Fauci at guard. Bob Burns was playing fullback.\n\nSaugus shut out Amesbury 13–0 and took a 4–0 record into the October 16 game at Woburn. The Globe reported that guard Ray Hansen had a dislocated shoulder and that regular back McKay had been ill, leaving Brooks to carry more of the offense. The Sachems won 13–0 for their fifth straight victory.\n\nNewburyport ended the unbeaten run 7–0 at Stackpole Field on October 25. Fred Page returned the opening kickoff 80 yards for the game’s only touchdown. Fumbles kept Saugus outside the Newburyport 20. The Sachems rebounded with a 21–0 win over St. John’s of Danvers, lost 19–0 to Swampscott and beat Plymouth 33–7.\n\nOn Thanksgiving morning at Stackpole Field, Danvers took a second-quarter lead on Jack Hutchinson’s 20-yard touchdown pass to Al Cassesse. Saugus blocked the extra point and tied the game early in the third quarter on a 45-yard touchdown pass from Tony DiMasso to Walter Dill. The 6–6 tie closed a 7–2–1 season in which Saugus scored 144 points and allowed 52. The Globe’s pregame lineup lists Mike Harrington at quarterback and Burns at fullback.\n\nThe Boston Globe gave All-Scholastic honorable mention to Collamore at center and to McKay and Brooks as backs. The 1938 yearbook credits Harvey with opening practice in mid-August and names Earl Hanson as the next captain. Senior roster members included Herald, Collamore, Fauci, Walter Dill, Krzywicki, Evans, McKay, Brooks, Mueller, Reiniger and Parrish. Manager Stewart worked with a roster that also included Bucherie, Hanson, Derderian, Burns, Woodrow Dill, Coffill, Duffy, Small, Pitman, Merrithew, Riley, Demaso, Harrington, Fairchild, Hooper and Popp.",
       "games": [
         {
           "date": "—",
@@ -2141,7 +2161,7 @@
           "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/1937-globe-thanksgiving-preview.webp"
         },
         {
-          "date": "—",
+          "date": "1937-10-02",
           "opponent": "Gloucester",
           "result": "W 13–7",
           "status": "Played",
@@ -2155,14 +2175,14 @@
           "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/1937-globe-thanksgiving-preview.webp"
         },
         {
-          "date": "—",
+          "date": "1937-10-16",
           "opponent": "Woburn",
           "result": "W 13–0",
           "status": "Played",
           "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/1937-globe-thanksgiving-preview.webp"
         },
         {
-          "date": "—",
+          "date": "1937-10-25",
           "opponent": "Newburyport",
           "result": "L 0–7",
           "status": "Played",
@@ -2190,13 +2210,13 @@
           "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/1937-globe-thanksgiving-preview.webp"
         },
         {
-          "date": "—",
+          "date": "1937-11-25",
           "opponent": "Danvers",
           "result": "T 6–6",
           "status": "Thanksgiving"
         }
       ],
-      "scheduleNote": "Season-to-date results transcribed from the Boston Globe preview; dates are not printed. Thanksgiving result comes from the existing separately cited source."
+      "scheduleNote": "Scores come from the Boston Globe’s Thanksgiving preview, its Danvers game report and the 1938 yearbook. Dates are shown where the contributed Globe articles and game reports establish them. The Thanksgiving preview uses Holton for Danvers."
     },
     {
       "year": 1938,
@@ -2216,7 +2236,7 @@
       "awards": "Bob Burns - North Shore\nFrank DeMaso - North Shore",
       "nickname": "Sachems",
       "sourceRow": 33,
-      "seasonNote": "A contemporary “With the Schoolboys” report documents Saugus’s withdrawal from the Northeastern Conference effective June 30, 1938, approved by the athletic council and school committee. No official reason was stated.\n\nBoston Globe Thanksgiving preview: season-to-date results (Saugus score first): Medford 0–13; Amesbury 0–12; Melrose 12–8; Marblehead 0–20; Woburn 26–0; Newburyport 26–0; Gloucester 8–20; Swampscott 8–0. Thanksgiving opponent: Danvers. The preview does not give the Thanksgiving final score.\n\nThe 1939 yearbook (pp. 83–86) records the September 16, 1938 dedication of Saugus Memorial Stadium at Stackpole Field, attended by over 5,000, with Governor Charles F. Hurley raising the flag and Congressman Lawrence J. Connery present. About 6,000 watched Class C Saugus upset previously unbeaten Class A Melrose 12–8: Bob Burns scored the stadium's first touchdown; sophomore Mike Harrington returned a kickoff 78 yards and scored on a 24-yard interception return. Burns scored twice against Woburn and three times on runs of at least 50 yards against Newburyport. Ray Mansfield recovered two fumbles against Woburn. Burns returned a kickoff 80 yards for a touchdown against Gloucester, and Earl Hanson kicked the extra point. Popp scored against Swampscott; Burns scored twice and ran in a conversion against Plymouth. Demaso scored the only touchdown against Danvers on Thanksgiving. The yearbook gives Gloucester as 9–26, differing from the newspaper preview's 8–20, and confirms Plymouth 13–7. Assistant coach Nicholas Morris; captain Earl Hanson; manager Stewart.",
+      "seasonNote": "Entering Harvey’s second season, a preview of the opener at Medford identified three returning veterans: 180-pound left tackle Ernie Derderian, 145-pound right end Ken Hooker and 175-pound fullback Bob Burns. Medford introduced a new coaching staff led by Tom O’Connor and new uniforms for the game at its Fulton Street field.\n\nA contemporary “With the Schoolboys” report documents Saugus’s withdrawal from the Northeastern Conference effective June 30, 1938, approved by the athletic council and school committee. No official reason was stated.\n\nBoston Globe Thanksgiving preview: season-to-date results (Saugus score first): Medford 0–13; Amesbury 0–12; Melrose 12–8; Marblehead 0–20; Woburn 26–0; Newburyport 26–0; Gloucester 8–20; Swampscott 8–0. Thanksgiving opponent: Danvers. The preview does not give the Thanksgiving final score.\n\nThe 1939 yearbook (pp. 83–86) records the September 16, 1938 dedication of Saugus Memorial Stadium at Stackpole Field, attended by over 5,000, with Governor Charles F. Hurley raising the flag and Congressman Lawrence J. Connery present. About 6,000 watched Class C Saugus upset previously unbeaten Class A Melrose 12–8: Bob Burns scored the stadium's first touchdown; sophomore Mike Harrington returned a kickoff 78 yards and scored on a 24-yard interception return. Burns scored twice against Woburn and three times on runs of at least 50 yards against Newburyport. Ray Mansfield recovered two fumbles against Woburn. Burns returned a kickoff 80 yards for a touchdown against Gloucester, and Earl Hanson kicked the extra point. Popp scored against Swampscott; Burns scored twice and ran in a conversion against Plymouth. Demaso scored the only touchdown against Danvers on Thanksgiving. The yearbook gives Gloucester as 9–26, differing from the newspaper preview's 8–20, and confirms Plymouth 13–7. Assistant coach Nicholas Morris; captain Earl Hanson; manager Stewart.",
       "seasonSources": [
         {
           "label": "Contemporary column · NEC withdrawal effective June 30, 1938",
@@ -2236,6 +2256,9 @@
         {
           "label": "Yearbook team photo and season review",
           "url": "photos/zip-team-2728.webp"
+        },
+        {
+          "label": "Contributed 1938 opening-week newspaper preview · Medford at Fulton Street"
         }
       ],
       "games": [
