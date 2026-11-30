@@ -215,16 +215,6 @@
     "dateSource": "Boston Globe clipping supplied by Sal Nicolo, who identified the season."
   },
   {
-    "file": "photos/IMG_4106.webp",
-    "thumb": "photos/thumb-IMG_4106.webp",
-    "title": "An undefeated early Saugus team",
-    "caption": "The clipping reports nine victories and two ties. Its headline says 12 games; that difference needs reconciliation.",
-    "year": 1922,
-    "original": "IMG_4106.jpeg",
-    "category": "Teams",
-    "golden": true
-  },
-  {
     "file": "photos/IMG_4113.webp",
     "thumb": "photos/thumb-IMG_4113.webp",
     "title": "Beresford’s boys, in cartoon form",
@@ -278,17 +268,6 @@
     "category": "Clippings",
     "golden": true,
     "dateSource": "Lynn Item clipping supplied by Sal Nicolo; caption based on visible text. Publication year supplied by contributor unless printed; any date conflict is noted in the caption."
-  },
-  {
-    "file": "photos/1922-boston-globe-saugus-woburn.jpeg",
-    "thumb": "photos/thumb-1922-boston-globe-saugus-woburn.webp",
-    "title": "Saugus closes the 1922 season with a 20–9 win over Woburn",
-    "caption": "The Boston Globe reports that Saugus High closed its 1922 season with a 20–9 win over Woburn at Stackpole’s Field. Saugus scored twice in the first quarter. Woburn answered with nine points across the second and third quarters, and Saugus added a fourth-quarter touchdown. The top photo shows Franklin Pike crossing the goal line in the first quarter. The bottom photo shows Lester Pool gaining five yards in the same quarter.",
-    "year": 1922,
-    "original": "CA91C09D-5A43-4F5E-AE4F-F2C79C64F072.jpeg",
-    "category": "Clippings",
-    "golden": true,
-    "dateSource": "The Boston Globe report identifies the game as the 1922 season finale."
   },
   {
     "file": "photos/era-IMG_4007.webp",
@@ -369,8 +348,8 @@
     "dateSource": "Lynn Item clipping; year supplied by Sal Nicolo and checked against visible article text where available."
   },
   {
-    "file": "photos/zip-IMG_2712.webp",
-    "thumb": "photos/thumb-zip-IMG_2712.webp",
+    "file": "photos/yearbook-1928-2767.webp",
+    "thumb": "photos/thumb-yearbook-1928-2767.webp",
     "title": "The 1928 football team",
     "caption": "Fred Beresford’s 1928 team brought a new generation onto Stackpole’s Field. The yearbook recalls forty-five candidates but only two returning varsity men, captain Reggie Goss and Gilman Cann, and describes a squad whose oldest player was seventeen. Carroll Freeman, Red Hunnewell, Stuart Kidder and Jim Foley emerge as central figures in its account of hard work and determined play. Kidder, a first-year player who became the leading ground-gainer, provided a memorable Thanksgiving highlight with a pass to Goss that gained more than sixty yards. Saugus lost that muddy finale to Mission High of Roxbury, 6–0, but the yearbook honored the seniors’ effort and the resolve of a team that kept fighting against heavier opposition. The original portrait and two newly added review pages preserve the players, their positions, the Thanksgiving game and the hopes placed in the next generation. The seven wins in eleven games mentioned in the opening historical passage belong to 1927, not the 1928 season.",
     "year": 1928,
@@ -379,17 +358,6 @@
     "golden": true,
     "dateSource": "1928 is written on the photograph; correction confirmed by Sal Nicolo, October 2026.",
     "images": [
-      {
-        "file": "photos/zip-IMG_2712.webp",
-        "thumb": "photos/thumb-zip-IMG_2712.webp",
-        "title": "The 1928 football team",
-        "caption": "The Saugus High School football team poses outside the school in this portrait labeled 1928.",
-        "year": 1928,
-        "original": "IMG_2712.jpg",
-        "category": "Teams",
-        "golden": true,
-        "dateSource": "1928 is written on the photograph; correction confirmed by Sal Nicolo, October 2026."
-      },
       {
         "file": "photos/yearbook-1928-2767.webp",
         "thumb": "photos/thumb-yearbook-1928-2767.webp",
@@ -415,25 +383,14 @@
     ]
   },
   {
-    "file": "photos/yearbook-1929-2769.webp",
-    "thumb": "photos/thumb-yearbook-1929-2769.webp",
+    "file": "photos/yearbook-1929-2770.webp",
+    "thumb": "photos/thumb-yearbook-1929-2770.webp",
     "title": "The 1929 football team",
     "caption": "Coach Rice’s 1929 Sachems began with consecutive shutout victories over Manchester and Swampscott. The 12–0 Swampscott result was especially significant: the yearbook described it as Saugus’s first victory over that rival. Templeman supplied the finishing runs, while Roveto’s passing and the receiving of Gates and Quint helped move the offense. Injuries and a demanding schedule tested the team, including captain Quint’s knee injury against Milton and tackle Ed Newbury’s broken wrist at Chelsea. A 27–6 victory over Rockport showcased Templeman’s big-play running, with touchdown runs of 70, 44 and 35 yards. The squad portrait and companion game account, published in the 1930 Tontoquonian, offer a detailed view of the preceding fall’s players and performances. The supplied results page ends with Chelsea and does not document the complete season record.",
     "year": 1929,
     "category": "Teams",
     "golden": true,
     "images": [
-      {
-        "file": "photos/yearbook-1929-2769.webp",
-        "thumb": "photos/thumb-yearbook-1929-2769.webp",
-        "title": "1929 Sachems · team portrait",
-        "caption": "The 1929 Saugus High football squad poses on the school steps in this yearbook portrait. The photograph preserves the team as a group, but carries no individual identification key; names discussed in the companion season account should not be treated as confirmed identifications of particular faces.",
-        "year": 1929,
-        "original": "IMG_2769(1).jpeg",
-        "category": "Teams",
-        "golden": true,
-        "dateSource": "Yearbook scan supplied and season identified by Sal Nicolo; publication-year differences noted in the caption."
-      },
       {
         "file": "photos/yearbook-1929-2770.webp",
         "thumb": "photos/thumb-yearbook-1929-2770.webp",
@@ -472,25 +429,14 @@
     "dateLabel": "1930 · captain elected for 1931"
   },
   {
-    "file": "photos/yearbook-1930-2771.webp",
-    "thumb": "photos/thumb-yearbook-1930-2771.webp",
+    "file": "photos/yearbook-1930-2772.webp",
+    "thumb": "photos/thumb-yearbook-1930-2772.webp",
     "title": "The 1930 football team",
     "caption": "Led by captain Jim Muzzy and Coach Rice, the 1930 Sachems were celebrated in their yearbook as Saugus’s best football team since the undefeated 1922 squad. A 30–0 opening victory over Manchester set the tone, while Laurie Templeman’s speed and scoring and Muzzy’s passing, tackling and steady leadership gave the backfield its character. Rice’s tribute also recognized Jimmie Glinski, Albie Day, Harry Raddin, Eddie Newbury, Stewart Quint, Foster and Gordon Baker, emphasizing the line play, blocking and persistence behind the team’s success. The squad photograph commemorates a 14–0 victory over Danvers with a handwritten 1930 notation. Its printed “Football Squad of 1931” caption reflects a dating difference retained in the image and explained here; the gallery follows the 1930 season identification supplied by Sal Nicolo. Beyond the games, the review honors the cheerleaders and recalls a Parent Teachers’ Association banquet at which nine seniors received sweaters and returning players received letters. Together, the portrait and written tribute preserve a season remembered for strong play, shared effort and community pride. The supplied page does not establish an exact final season record.",
     "year": 1930,
     "category": "Teams",
     "golden": true,
     "images": [
-      {
-        "file": "photos/yearbook-1930-2771.webp",
-        "thumb": "photos/thumb-yearbook-1930-2771.webp",
-        "title": "1930 Sachems · squad portrait & Danvers victory",
-        "caption": "The team photograph bears the handwritten notation “Saugus 14, Danvers 0 — 1930.” Although the printed caption calls it the football squad of 1931, it is grouped here with the 1930 season as identified by Sal Nicolo and the handwritten game notation. The image preserves the squad in numbered jerseys; without a printed identification key, individual players cannot be securely matched to positions in the portrait.",
-        "year": 1930,
-        "original": "IMG_2771(1).jpeg",
-        "category": "Teams",
-        "golden": true,
-        "dateSource": "Yearbook scan supplied and season identified by Sal Nicolo; publication-year differences noted in the caption."
-      },
       {
         "file": "photos/yearbook-1930-2772.webp",
         "thumb": "photos/thumb-yearbook-1930-2772.webp",
@@ -506,8 +452,8 @@
     "dateSource": "Yearbook scan supplied and season identified by Sal Nicolo; publication-year differences noted in the caption."
   },
   {
-    "file": "photos/1935-yearbook-team.webp",
-    "thumb": "photos/thumb-1935-yearbook-team.webp",
+    "file": "photos/1935-yearbook-roster.webp",
+    "thumb": "photos/thumb-1935-yearbook-roster.webp",
     "title": "1935 Saugus football squad and roster",
     "caption": "Two yearbook pages show the squad, the season results, and the football roster. Saugus closed the fall season with an 18–12 Thanksgiving victory over Danvers.",
     "year": 1935,
@@ -517,18 +463,6 @@
     "source": "Tontoquonian",
     "dateSource": "1936 Saugus High School yearbook, covering fall 1935.",
     "images": [
-      {
-        "file": "photos/1935-yearbook-team.webp",
-        "thumb": "photos/thumb-1935-yearbook-team.webp",
-        "title": "1935 Saugus football squad",
-        "caption": "The squad portrait and yearbook season summary include the 18–12 Thanksgiving win over Danvers.",
-        "year": 1935,
-        "original": "IMG_3728.jpeg",
-        "category": "Teams",
-        "golden": true,
-        "source": "Tontoquonian",
-        "dateSource": "1936 Saugus High School yearbook, covering fall 1935."
-      },
       {
         "file": "photos/1935-yearbook-roster.webp",
         "thumb": "photos/thumb-1935-yearbook-roster.webp",
@@ -577,18 +511,6 @@
     ]
   },
   {
-    "file": "photos/1936-yearbook-team-roster.webp",
-    "thumb": "photos/thumb-1936-yearbook-team-roster.webp",
-    "title": "1936 Saugus football squad and roster",
-    "caption": "The yearbook pairs the team photo with its roster and season recap, including the 20–0 win over Amesbury and the 6–6 Thanksgiving tie with Danvers.",
-    "year": 1936,
-    "original": "IMG_3730.jpeg",
-    "category": "Teams",
-    "golden": true,
-    "source": "Tontoquonian",
-    "dateSource": "1937 Saugus High School yearbook, covering fall 1936."
-  },
-  {
     "file": "photos/contributed-2749.webp",
     "thumb": "photos/thumb-contributed-2749.webp",
     "title": "Saugus and Danvers · Thanksgiving rivalry preview",
@@ -599,17 +521,6 @@
     "golden": true,
     "dateSource": "Lynn Item clipping; year supplied by Sal Nicolo and checked against visible article text where available.",
     "dateLabel": "November 25, 1936"
-  },
-  {
-    "file": "photos/zip-team-2725.webp",
-    "thumb": "photos/thumb-zip-team-2725.webp",
-    "title": "The 1937 Sachems · team & season review",
-    "caption": "The 1937 squad poses outside the school in a yearbook page that names the season explicitly. Coach Charles “Buzz” Harvey’s first Saugus team opened with five consecutive victories. Captain Jim Fauci and teammates appear above a season review and roster, while the closing note looks ahead to Earl Hanson’s captaincy in 1938.",
-    "year": 1937,
-    "original": "IMG_2725.jpg",
-    "category": "Teams",
-    "golden": true,
-    "dateSource": "The page explicitly identifies the 1937 football season and looks ahead to the 1938 team."
   },
   {
     "file": "photos/contributed-1238.webp",
@@ -634,8 +545,8 @@
     "golden": true
   },
   {
-    "file": "photos/zip-team-2728.webp",
-    "thumb": "photos/thumb-zip-team-2728.webp",
+    "file": "photos/zip-team-2730.webp",
+    "thumb": "photos/thumb-zip-team-2730.webp",
     "title": "The 1938 Sachems · squad, roster & results",
     "caption": "Buzz Harvey’s 1938 Sachems finished 6–4 and ended the season with a 6–0 Thanksgiving victory over Danvers. The team portrait and named roster preserve captain Earl Hanson and his teammates, while a companion page provides the 1938 results, a stadium photograph and the schedule for the following fall.",
     "year": 1938,
@@ -644,17 +555,6 @@
     "golden": true,
     "dateSource": "Matched to the same yearbook review explicitly headed “Football Folio of the 1938–1939 Season” (IMG_2727), and the printed 1938 record and 1939 schedule (IMG_2730).",
     "images": [
-      {
-        "file": "photos/zip-team-2728.webp",
-        "thumb": "photos/thumb-zip-team-2728.webp",
-        "title": "1938 Sachems · squad & named roster",
-        "caption": "Coach Buzz Harvey’s squad poses in front of the school. The accompanying roster identifies captain Earl Hanson, coaches Harvey and Harrington, and teammates including Ray Mansfield and Del Pitman.",
-        "year": 1938,
-        "original": "IMG_2728.jpg",
-        "category": "Teams",
-        "golden": true,
-        "dateSource": "Matched to the same yearbook review explicitly headed “Football Folio of the 1938–1939 Season” (IMG_2727), and the printed 1938 record and 1939 schedule (IMG_2730)."
-      },
       {
         "file": "photos/zip-team-2730.webp",
         "thumb": "photos/thumb-zip-team-2730.webp",
@@ -721,17 +621,6 @@
         "caption": "The yearbook recalls modest preseason expectations, the 12–0 opening loss at Medford, and the team’s determined response. Game accounts cover the 12–0 win over Cambridge Latin, the 6–6 tie with Melrose and the 21–0 victory over Amesbury.",
         "year": 1939,
         "original": "IMG_2752.jpeg",
-        "category": "Yearbooks",
-        "golden": true,
-        "dateSource": "Contributed yearbook pages explicitly review the 1939 football season; the 1940 schedule and subsequent celebrations are retained as context."
-      },
-      {
-        "file": "photos/tribute-2753.webp",
-        "thumb": "photos/thumb-tribute-2753.webp",
-        "title": "The 1939 squad · named roster, Woburn & Wakefield",
-        "caption": "The team portrait preserves the named roster, including Art Statuto, John “Iron Mike” Harrington, Eddie Shipulski, George Flaherty, Ray Mansfield and co-captain Stan Green. The original caption notes that co-captain Jim Duffy was receiving treatment for injuries when the photograph was taken. The accompanying accounts record victories over Woburn, 6–0, and Wakefield, 13–7.",
-        "year": 1939,
-        "original": "IMG_2753.jpeg",
         "category": "Yearbooks",
         "golden": true,
         "dateSource": "Contributed yearbook pages explicitly review the 1939 football season; the 1940 schedule and subsequent celebrations are retained as context."
@@ -812,17 +701,6 @@
     "dateSource": "Contributed clipping; printed date where visible. Undated crops remain unassigned."
   },
   {
-    "file": "photos/review-danvers1940.webp",
-    "thumb": "photos/thumb-review-danvers1940.webp",
-    "title": "Saugus and Danvers · Thanksgiving 1940",
-    "caption": "Bob Walsh’s “Danvers to Try Again” cartoon previews the final Saugus–Danvers Thanksgiving meeting in 1940. It identifies John “Iron Mike” Harrington as an ace passer, George Flaherty as a lineman and Eddie Shipulski as an all-around triple threat. The caption reports that Danvers had not beaten Saugus during the preceding seven Thanksgiving meetings, although some ended in ties. The cartoon is a preview, not a final-score report.",
-    "year": 1940,
-    "original": "493D9CB0-4DBC-4BCD-96A9-C07794E0E36C.jpeg",
-    "category": "Clippings",
-    "golden": false,
-    "dateSource": "Season and context supplied by Sal Nicolo."
-  },
-  {
     "file": "photos/1940-boston-globe-saugus-preps-for-chelsea.svg",
     "thumb": "photos/thumb-1940-boston-globe-saugus-preps-for-chelsea.webp",
     "title": "Saugus Preps for Chelsea · Buzz Harvey’s 1940 outlook",
@@ -857,17 +735,6 @@
     "category": "Clippings",
     "golden": true,
     "dateSource": "1941 Boston Globe clipping supplied by Sal Nicolo."
-  },
-  {
-    "file": "photos/contributed-IMG_2472.webp",
-    "thumb": "photos/thumb-contributed-IMG_2472.webp",
-    "title": "John “Iron Mike” Harrington — A catch in 1941",
-    "caption": "John “Iron Mike” Harrington catches the ball in a white jersey and striped helmet during Saugus’ 1941 season.",
-    "year": 1941,
-    "original": "IMG_2472.jpeg",
-    "category": "Players",
-    "golden": true,
-    "dateSource": "Player and season identification supplied by Sal Nicolo, October 2026"
   },
   {
     "file": "photos/contributed-IMG_2480.webp",
@@ -970,17 +837,6 @@
     ]
   },
   {
-    "file": "photos/contributed-2531.webp",
-    "thumb": "photos/thumb-contributed-2531.webp",
-    "title": "Ed Shipulski breaks free · 1941",
-    "caption": "Co-captain Ed Shipulski carries the ball against Melrose in 1941. The original clipping celebrates his running in undefeated Saugus’ 13–0 victory over previously unbeaten Melrose, during the Sachems’ Class C State Championship season.",
-    "year": 1941,
-    "original": "IMG_2531.jpeg",
-    "category": "Clippings",
-    "golden": true,
-    "dateSource": "Identification and season supplied by Sal Nicolo, October 2026."
-  },
-  {
     "file": "photos/contributed-2586.webp",
     "thumb": "photos/thumb-contributed-2586.webp",
     "title": "The 1941 champions · roster & schedule",
@@ -1050,17 +906,6 @@
     "dateSource": "Robert Holbrook’s article is datelined Saugus, November 24. The newspaper name is outside the crop."
   },
   {
-    "file": "photos/contributed-2589.webp",
-    "thumb": "photos/thumb-contributed-2589.webp",
-    "title": "The 1942 Sachems · team & schedule",
-    "caption": "The 1942 Saugus football team is pictured with coach Henry Toczylowski, a named roster and the season’s game results, from the opening victory over Chelsea through the Thanksgiving win over Wakefield.",
-    "year": 1942,
-    "original": "IMG_2589.jpeg",
-    "category": "Yearbooks",
-    "golden": true,
-    "dateSource": "Season identified by Sal Nicolo; school-year and schedule headings retained in the caption."
-  },
-  {
     "file": "photos/1943-toczylowski-turns-down-washington-offer.webp",
     "thumb": "photos/thumb-1943-toczylowski-turns-down-washington-offer.webp",
     "title": "Henry Toczylowski turns down Washington offer · 1943",
@@ -1103,17 +948,6 @@
     "golden": false,
     "dateSource": "Identification and context supplied by Sal Nicolo.",
     "dateLabel": "1943–1946"
-  },
-  {
-    "file": "photos/contributed-2590.webp",
-    "thumb": "photos/thumb-contributed-2590.webp",
-    "title": "The 1943 Sachems · results & 1944 schedule",
-    "caption": "A team portrait and named roster accompany Saugus’ 1943 season results. The same yearbook page looks ahead to the 1944 schedule, preserving the transition to the Sachems’ Class B championship season.",
-    "year": 1943,
-    "original": "IMG_2590.jpeg",
-    "category": "Yearbooks",
-    "golden": true,
-    "dateSource": "Season identified by Sal Nicolo; school-year and schedule headings retained in the caption."
   },
   {
     "file": "photos/1943-boston-globe-saugus-newburyport-waybright.webp",
@@ -1170,8 +1004,8 @@
     "dateSource": "Season / year confirmed by Sal Nicolo, October 2026"
   },
   {
-    "file": "photos/folio-IMG_2761-copy.webp",
-    "thumb": "photos/thumb-folio-IMG_2761-copy.webp",
+    "file": "photos/folio-IMG_2763.webp",
+    "thumb": "photos/thumb-folio-IMG_2763.webp",
     "title": "The 1944 Class B champions · squad & Football Folio",
     "caption": "Five yearbook pages preserve Saugus’ undefeated 1944 Class B State Championship season: the coaches and captain, game recaps, team portrait, roster, and schedule. The recap also includes photographs labeled spring practice in 1945.",
     "year": 1944,
@@ -1179,26 +1013,6 @@
     "golden": true,
     "original": "IMG_2761(1).jpeg",
     "images": [
-      {
-        "file": "photos/folio-IMG_2761-copy.webp",
-        "thumb": "photos/thumb-folio-IMG_2761-copy.webp",
-        "title": "1944 Football Folio · squad and schedule",
-        "caption": "The 1944 championship team portrait, player roster, and schedule appear together on this yearbook page, labeled for the 1944–1945 school year.",
-        "year": 1944,
-        "category": "Teams",
-        "original": "IMG_2761(1).jpeg",
-        "golden": true
-      },
-      {
-        "file": "photos/folio-IMG_2762.webp",
-        "thumb": "photos/thumb-folio-IMG_2762.webp",
-        "title": "1944 Football Folio · Class B champions",
-        "caption": "Coach Dave Lucey, captain Art Spinney, and coach Leo Reardon are pictured above the yearbook account of Saugus’ undefeated 1944 Class B State Championship season.",
-        "year": 1944,
-        "category": "Yearbooks",
-        "original": "IMG_2762.jpeg",
-        "golden": true
-      },
       {
         "file": "photos/folio-IMG_2763.webp",
         "thumb": "photos/thumb-folio-IMG_2763.webp",
@@ -1243,17 +1057,6 @@
     "dateSource": "Boston Globe photograph and caption. Year identified as 1944 by Sal Nicolo."
   },
   {
-    "file": "photos/contributed-2591.webp",
-    "thumb": "photos/thumb-contributed-2591.webp",
-    "title": "The 1945 Sachems · squad, roster & results",
-    "caption": "The 1945 Sachems pose for their yearbook team portrait above a player roster and game results. The page is headed “1945–1946 Schedule,” referring to the school year; the games shown belong to the fall 1945 football season.",
-    "year": 1945,
-    "original": "IMG_2591.jpeg",
-    "category": "Yearbooks",
-    "golden": true,
-    "dateSource": "Season identified by Sal Nicolo; school-year and schedule headings retained in the caption."
-  },
-  {
     "file": "photos/contributed-2660-hall.webp",
     "thumb": "photos/thumb-contributed-2660-hall.webp",
     "title": "Jim Blundell · 1945 Boston Globe All-Scholastic",
@@ -1263,17 +1066,6 @@
     "category": "All-Star & All-Scholastic",
     "golden": false,
     "dateSource": "Identification and context supplied by Sal Nicolo."
-  },
-  {
-    "file": "photos/zip-IMG_8916.webp",
-    "thumb": "photos/thumb-zip-IMG_8916.webp",
-    "title": "The 1946 Team and Schedule",
-    "caption": "A yearbook team portrait and schedule from the 1946 Saugus football season.",
-    "year": 1946,
-    "original": "IMG_8916.JPG",
-    "category": "Yearbooks",
-    "dateSource": "Season / year confirmed by Sal Nicolo, October 2026",
-    "golden": true
   },
   {
     "file": "photos/era-IMG_3338.webp",
@@ -1512,17 +1304,6 @@
     "dateSource": "Year and publication supplied by Sal Nicolo; dates follow the clipping’s dateline or article context."
   },
   {
-    "file": "photos/zip-IMG_8933.webp",
-    "thumb": "photos/thumb-zip-IMG_8933.webp",
-    "title": "1947 Squad",
-    "caption": "The 1947 Saugus football squad, pictured with its yearbook schedule.",
-    "year": 1947,
-    "original": "IMG_8933.JPG",
-    "category": "Yearbooks",
-    "dateSource": "Season / year confirmed by Sal Nicolo, October 2026",
-    "golden": true
-  },
-  {
     "file": "photos/era-IMG_3339.webp",
     "thumb": "photos/thumb-era-IMG_3339.webp",
     "title": "Decereau and Laskey · 1947 Item selections",
@@ -1655,28 +1436,6 @@
     "dateSource": "Season / year confirmed by Sal Nicolo, October 2026"
   },
   {
-    "file": "photos/era-IMG_3027.webp",
-    "thumb": "photos/thumb-era-IMG_3027.webp",
-    "title": "The Nicolo brothers against Swampscott",
-    "caption": "Richie Nicolo blocks for his brother Sardi in Saugus’ 28–0 victory over Swampscott during the 1949 season.",
-    "year": 1949,
-    "category": "Action",
-    "golden": true,
-    "original": "IMG_3027.jpg",
-    "dateSource": "Season / year confirmed by Sal Nicolo, October 2026"
-  },
-  {
-    "file": "photos/era-IMG_3024.webp",
-    "thumb": "photos/thumb-era-IMG_3024.webp",
-    "title": "A touchdown above the defenders",
-    "caption": "A Saugus touchdown above the defenders, pictured on a Thanksgiving newspaper page from 1949.",
-    "year": 1949,
-    "category": "Action",
-    "golden": true,
-    "original": "IMG_3024.jpg",
-    "dateSource": "Season / year confirmed by Sal Nicolo, October 2026"
-  },
-  {
     "file": "photos/era-IMG_3334.webp",
     "thumb": "photos/thumb-era-IMG_3334.webp",
     "title": "The 1949 Item All-Scholastic team",
@@ -1794,17 +1553,6 @@
     "category": "Clippings",
     "golden": true,
     "dateSource": "Season and context supplied by Sal Nicolo; caption based on the contributed newspaper clipping."
-  },
-  {
-    "file": "photos/contributed-IMG_2471.webp",
-    "thumb": "photos/thumb-contributed-IMG_2471.webp",
-    "title": "Sardi Nicolo — The Exchange Bowl catch",
-    "caption": "Sardi Nicolo makes an over-the-shoulder catch on a 50-yard touchdown pass from his brother Richie in the 1949 Exchange Bowl. The play helped Saugus defeat Weymouth, 7–6.",
-    "year": 1949,
-    "original": "IMG_2471.jpeg",
-    "category": "Championships",
-    "golden": true,
-    "dateSource": "Player and season identification supplied by Sal Nicolo, October 2026"
   },
   {
     "file": "photos/IMG_4310.webp",
@@ -1925,8 +1673,8 @@
     "dateSource": "Season and subject supplied by Sal Nicolo, October 2026."
   },
   {
-    "file": "photos/contributed-2608.webp",
-    "thumb": "photos/thumb-contributed-2608.webp",
+    "file": "photos/contributed-2610.webp",
+    "thumb": "photos/thumb-contributed-2610.webp",
     "title": "The 1949 Exchange Bowl champions · squad & Football Folio",
     "caption": "One of the defining teams of the Sachems’ golden era, John Janusas’s 1949 squad finished 10–1 and won the Exchange Bowl. Co-captains Sardi Nicolo and Dan Murphy led a team featuring Richie Nicolo and Fred Quinlan. The championship ended in dramatic fashion: Richie’s 50-yard touchdown pass to Sardi tied Weymouth, and Jimmy Kane’s extra point secured the 7–6 victory. This seven-image collection preserves the full squad, named roster, season results and detailed game accounts, alongside a labeled Exchange Bowl photograph, a player-and-headline montage and two pages of game action.",
     "year": 1949,
@@ -1935,17 +1683,6 @@
     "golden": true,
     "dateSource": "Season supplied by Sal Nicolo and checked against the yearbook pages and archive season records.",
     "images": [
-      {
-        "file": "photos/contributed-2608.webp",
-        "thumb": "photos/thumb-contributed-2608.webp",
-        "title": "1949 champions · squad, roster & results",
-        "caption": "The full squad portrait identifies co-captains Salvatore “Sardi” Nicolo and Dan Murphy, coach John Janusas and their teammates. The schedule records a 10–1 season, ending with a 7–6 postseason victory over Weymouth.",
-        "year": 1949,
-        "original": "IMG_2608.jpeg",
-        "category": "Teams",
-        "golden": true,
-        "dateSource": "Season supplied by Sal Nicolo and checked against the yearbook pages and archive season records."
-      },
       {
         "file": "photos/contributed-2610.webp",
         "thumb": "photos/thumb-contributed-2610.webp",
@@ -1986,17 +1723,6 @@
         "caption": "Individual player poses are arranged over a collage of newspaper headlines from the 1949 season. The montage celebrates the Sachems’ scoring, victories and Exchange Bowl appearance, preserving both the players and the local press coverage of their 10–1 championship campaign.",
         "year": 1949,
         "original": "IMG_2625(1).jpeg",
-        "category": "Yearbooks",
-        "golden": true,
-        "dateSource": "Added to the 1949 championship feature at Sal Nicolo’s direction; season context matches the yearbook and Exchange Bowl coverage."
-      },
-      {
-        "file": "photos/contributed-2626.webp",
-        "thumb": "photos/thumb-contributed-2626.webp",
-        "title": "1949 season · game-action collage, page 1",
-        "caption": "This yearbook page brings together ten game photographs from the 1949 championship season, showing running, passing, blocking and tackling in daylight and under the lights. Sardi Nicolo (#33) appears carrying the ball in the upper-right photograph.",
-        "year": 1949,
-        "original": "IMG_2626(1).jpeg",
         "category": "Yearbooks",
         "golden": true,
         "dateSource": "Added to the 1949 championship feature at Sal Nicolo’s direction; season context matches the yearbook and Exchange Bowl coverage."
@@ -2088,8 +1814,8 @@
     "dateSource": "Season and subject supplied by Sal Nicolo, October 2026."
   },
   {
-    "file": "photos/contributed-2612.webp",
-    "thumb": "photos/thumb-contributed-2612.webp",
+    "file": "photos/contributed-2613.webp",
+    "thumb": "photos/thumb-contributed-2613.webp",
     "title": "The 1950 Exchange Bowl champions · squad & Football Folio",
     "caption": "The Sachems followed their dramatic 1949 triumph with a second consecutive Exchange Bowl championship in 1950. John Janusas’s team finished 8–2, defeating Brockton 30–12 in the bowl game as Richie Nicolo earned Most Valuable Player honors. This collection brings together the squad and roster, two pages of game accounts and the existing player portrait montage. The original yearbook contains conflicting scores for some regular-season games; those differences are preserved in the scans.",
     "year": 1950,
@@ -2098,17 +1824,6 @@
     "golden": true,
     "dateSource": "Season supplied by Sal Nicolo and checked against the yearbook pages and archive season records.",
     "images": [
-      {
-        "file": "photos/contributed-2612.webp",
-        "thumb": "photos/thumb-contributed-2612.webp",
-        "title": "1950 champions · squad, roster & results",
-        "caption": "The squad portrait, named roster and schedule document the fall 1950 team beneath the school-year heading “1950–1951.” Richie Nicolo, Ted Fredericks, Charlie Woodell, Jim Driscoll and Leo Kane are among the familiar names on John Janusas’s returning Exchange Bowl champions.",
-        "year": 1950,
-        "original": "IMG_2612.jpeg",
-        "category": "Teams",
-        "golden": true,
-        "dateSource": "Season supplied by Sal Nicolo and checked against the yearbook pages and archive season records."
-      },
       {
         "file": "photos/contributed-2613.webp",
         "thumb": "photos/thumb-contributed-2613.webp",
@@ -2251,17 +1966,6 @@
         "dateSource": "1952 identified from the article’s account of LSU’s October 4, 1952 victory over Rice."
       }
     ]
-  },
-  {
-    "file": "photos/contributed-2592.webp",
-    "thumb": "photos/thumb-contributed-2592.webp",
-    "title": "The 1951 Sachems · team, roster & results",
-    "caption": "The 1951 Sachems are pictured with coach John Janusas and the coaching staff. A named roster and season results accompany the team portrait. The heading “Season of 1951–1952” refers to the school year; the football games shown were played in fall 1951.",
-    "year": 1951,
-    "original": "IMG_2592.jpeg",
-    "category": "Teams",
-    "golden": false,
-    "dateSource": "Fall season determined from the school-year heading and dated schedule on the yearbook page."
   },
   {
     "file": "photos/contributed-2677.webp",
@@ -2421,17 +2125,6 @@
     "dateSource": "Year printed in the clipping or matched to the supplied player workbook."
   },
   {
-    "file": "photos/contributed-2593.webp",
-    "thumb": "photos/thumb-contributed-2593.webp",
-    "title": "The 1952 Sachems · team, roster & results",
-    "caption": "The 1952 Saugus football squad poses with its coaches beneath the stadium bleachers. The yearbook page includes a named roster and game results under the school-year heading “Season of 1952–1953.” The games shown belong to the fall 1952 season.",
-    "year": 1952,
-    "original": "IMG_2593.jpeg",
-    "category": "Teams",
-    "golden": false,
-    "dateSource": "Fall season determined from the school-year heading and dated schedule on the yearbook page."
-  },
-  {
     "file": "photos/contributed-2676.webp",
     "thumb": "photos/thumb-contributed-2676.webp",
     "year": 1952,
@@ -2478,8 +2171,8 @@
     "dateSource": "Identification and context supplied by Sal Nicolo."
   },
   {
-    "file": "photos/team1953-2758.webp",
-    "thumb": "photos/thumb-team1953-2758.webp",
+    "file": "photos/team1953-2759.webp",
+    "thumb": "photos/thumb-team1953-2759.webp",
     "title": "The 1953 North Shore champions · team & season review",
     "caption": "The 1953 Sachems earned their place in Saugus football history as North Shore champions, led by co-captains John Leahy and Doug MacNeill under coach John Janusas. These seven yearbook pages bring together the full squad and named roster, player portraits set against newspaper headlines, detailed game accounts and three collections of photographs from the field and stands. The season demanded both resilience and teamwork. Saugus opened with shutouts of Revere and Lynn Classical, rallied for a 12–12 tie with Marblehead, and edged Beverly 14–13 in a game the yearbook remembered as a thriller. A 26–18 victory over Lynn English kept the Sachems moving forward before Chelsea delivered their only regular-season defeat. They answered with a 27–0 win over Salem, then finished decisively on Thanksgiving, defeating Peabody 33–6 to secure the North Shore League title. Billy MacNeill, Bill Whittredge, Bob Piwowarski, Mal Rice and Charlie and Jackie Lawrence feature throughout the accounts, alongside the linemen and teammates who made the scoring drives and defensive stops possible. The yearbook records a 6–1–1 season and lists the 18–6 Joyce Jamboree loss to Haverhill separately. Together, these pages honor the players, coaches, managers, band and supporters who shared in a memorable championship autumn.",
     "year": 1953,
@@ -2488,17 +2181,6 @@
     "golden": false,
     "dateSource": "Contributed yearbook pages explicitly describe the 1953 North Shore championship season.",
     "images": [
-      {
-        "file": "photos/team1953-2758.webp",
-        "thumb": "photos/thumb-team1953-2758.webp",
-        "title": "1953 North Shore champions · squad, roster & opening games",
-        "caption": "The full squad portrait and named roster preserve co-captains John Leahy and Doug MacNeill, coaches John Janusas and Scarborough, and the players and managers behind the North Shore championship. The page lists an 18–6 Joyce Jamboree loss to Haverhill separately from the regular-season opener, a 28–0 victory over Revere.",
-        "year": 1953,
-        "original": "IMG_2758.jpeg",
-        "category": "Yearbooks",
-        "golden": false,
-        "dateSource": "Contributed yearbook pages explicitly describe the 1953 North Shore championship season."
-      },
       {
         "file": "photos/team1953-2759.webp",
         "thumb": "photos/thumb-team1953-2759.webp",
@@ -2659,8 +2341,8 @@
     ]
   },
   {
-    "file": "photos/season-1954-2774.webp",
-    "thumb": "photos/thumb-season-1954-2774.webp",
+    "file": "photos/season-1954-2773.webp",
+    "thumb": "photos/thumb-season-1954-2773.webp",
     "title": "The 1954 Sachems · squad, co-captains & season review",
     "caption": "The 1954 Sachems finished 6–3 under head coach John Janusas, with co-captains Jack Lawrence and Malcolm “Mal” Rice leading a squad whose season combined strong running, determined line play and a winning Thanksgiving finish. Saugus opened by shutting out Revere, 20–0, and went on to beat Marblehead, Chelsea, Amesbury and Winthrop before closing with a 20–12 victory at Peabody. The nine printed results total 171 points for Saugus and 98 for its opponents. Rice and Bob Piwowarski feature prominently in the running accounts, while Charlie Lawrence’s passing, Fred Case’s long runs and Paul Downing’s receiving and timely fumble recovery appear throughout the review. The yearbook also celebrates the work of Billy Ellis, Bob Lancaster, Tommy Mullen, Ed Olley, Fred Bradley, Ted Dwyer, Ken Ballard and Fred MacDonald in the line. A 77-yard run by Case against Lynn English, Rice’s 71-yard score against Chelsea, and Fred Orlando’s 92-yard touchdown against Winthrop preserve some of the season’s most memorable individual plays. These six pages bring together the full schedule, a named team portrait, co-captain portraits, individual player studies and action photographs from the jamboree and regular season. They also preserve the community around the team and a Thanksgiving farewell to the graduating players. The printed 1954–1955 heading denotes the school year; this gallery group records the fall 1954 football season.",
     "year": 1954,
@@ -2677,17 +2359,6 @@
         "category": "Teams",
         "golden": false,
         "original": "IMG_2773(1).jpeg",
-        "dateSource": "Contributed yearbook pages; fall 1954 season identified by Sal Nicolo and the printed results."
-      },
-      {
-        "file": "photos/season-1954-2774.webp",
-        "thumb": "photos/thumb-season-1954-2774.webp",
-        "title": "1954 Sachems · squad, named roster & co-captains",
-        "caption": "Head coach Janusas and assistant coach Scarborough appear with the squad above portraits of co-captains Jack Lawrence and Malcolm “Mal” Rice. The printed first row lists Lancaster, Ellis, Dwyer, Ballard, Charles Lawrence, co-captains Malcolm Rice and Jack Lawrence, Case, Piwowarski, Downing, Mullen, MacDonald and Leahy. The second row lists assistant coach Scarborough, Cogliano, Barrows, Perillo, Nichols, Comeau, Olley, Little, Bradley, Swenson, Walsh, McKeever, Orlando, Grella and head coach Janusas. The third row lists senior manager Wade, Peter Orlando, Paoletta, Platt, D’Amico, McKay, David Rice, Pickering, Ryder, Gorham, Bird, junior manager Doucette and sophomore manager Gaudet. Names follow the printed roster; the page prominently records six wins and three losses.",
-        "year": 1954,
-        "category": "Teams",
-        "golden": false,
-        "original": "IMG_2774(1).jpeg",
         "dateSource": "Contributed yearbook pages; fall 1954 season identified by Sal Nicolo and the printed results."
       },
       {
@@ -2996,30 +2667,6 @@
     "dateSource": "Year printed in the clipping or matched to the supplied player workbook."
   },
   {
-    "file": "photos/replacement-1959-1-oct29.webp",
-    "thumb": "photos/thumb-replacement-1959-1-oct29.webp",
-    "title": "The 1959 Sachems · a recognized championship team",
-    "caption": "John Janusas’s Sachems finished 6–2–1 in a championship season led by co-captains Jim Kelleher and Dave Matthews. Matthews and Richie Burt earned regional recognition. These adjoining yearbook pages combine the team photograph with individual portraits and a football-field design, preserving the faces and positions of the 1959 squad. The school district's 2023 championship-banner announcement recognizes this team, but its exact title designation remains under review; the supplied workbook says North Shore League and an earlier gallery caption said Northeastern Conference.",
-    "year": 1959,
-    "original": "IMG_2701.jpeg",
-    "category": "Teams",
-    "golden": false,
-    "dateSource": "Season identified by Sal Nicolo and checked against the yearbook page and archive season records.",
-    "images": [
-      {
-        "file": "photos/replacement-1959-1-oct29.webp",
-        "thumb": "photos/thumb-replacement-1959-1-oct29.webp",
-        "title": "1959 Sachems · team & player portraits",
-        "caption": "Co-captains James Kelleher and David Mathews appear with portraits of Ralph DeFronzo, Richard Burt, David Mathews and Francis Buccheire, alongside the first half of the squad photograph. Names and positions are preserved as printed on the yearbook page. The second page completes the team photograph beneath a Sachems pennant and features Robert Preziozo, David Boynton, James Samms and Eugene deAcetis. Together, the adjoining pages preserve the championship squad and its individual player portraits.",
-        "year": 1959,
-        "original": "IMG_2701.jpeg",
-        "category": "Teams",
-        "golden": false,
-        "dateSource": "Season identified by Sal Nicolo and checked against the yearbook page and archive season records."
-      }
-    ]
-  },
-  {
     "file": "photos/honors-IMG_3353.webp",
     "thumb": "photos/thumb-honors-IMG_3353.webp",
     "title": "1960 Item All-Stars · Vito Russo & John Matrona",
@@ -3161,8 +2808,8 @@
     "dateSource": "Year printed in the clipping or matched to the supplied player workbook."
   },
   {
-    "file": "photos/season1966-2798.webp",
-    "thumb": "photos/thumb-season1966-2798.webp",
+    "file": "photos/season1966-2800.webp",
+    "thumb": "photos/thumb-season1966-2800.webp",
     "title": "The 1966 Sachems · squad & player portraits",
     "caption": "Walter Sheridan’s 1966 Sachems finished 7–2. These four pages from the 1967 yearbook bring together both halves of the squad portrait, named player studies and two pages of game action, with the pep squad, cheerleaders and spectators sharing in the season’s story. Co-captains Edward Maguire, John Dancewicz and Paul Uga appear among their teammates, alongside Christie Serino, James Mancuso, Donald Murray and Richard Lombardo. The printed portraits preserve players across the backfield, line and receiving positions, while the action photographs capture running, blocking, tackling and scoring in front of crowded sidelines. These pages document the team and its school spirit.",
     "year": 1966,
@@ -3171,28 +2818,6 @@
     "golden": false,
     "dateSource": "Season identified by Sal Nicolo and checked against the yearbook page and archive season records.",
     "images": [
-      {
-        "file": "photos/season1966-2798.webp",
-        "thumb": "photos/thumb-season1966-2798.webp",
-        "title": "1966 Sachems · squad portrait & player studies",
-        "caption": "The first half of the squad photograph appears with named portraits of James Mancuso, tackle; Michael Shell, guard; Michael Kimball, Vincent Paolini, Charles Bilton and Donald Murray, backs; and Stephen Malgeri, Charles Stack and Charles Shipulski, ends. Names and positions follow the printed yearbook captions.",
-        "year": 1966,
-        "original": "IMG_2798.jpeg",
-        "category": "Teams",
-        "golden": false,
-        "dateSource": "1967 Tontoquonian yearbook, fall 1966 football section; scans supplied by Sal Nicolo."
-      },
-      {
-        "file": "photos/season1966-2799.webp",
-        "thumb": "photos/thumb-season1966-2799.webp",
-        "title": "1966 Sachems · co-captains & teammates",
-        "caption": "The adjoining page completes the squad portrait and identifies co-captains Edward Maguire and John Dancewicz, backs, and Paul Uga, guard. Other named portraits show Joseph Meuse and Richard Jackman, guards; Arthur Grabowski and John Hansen, centers; Christie Serino, back; and Richard Lombardo, guard.",
-        "year": 1966,
-        "original": "IMG_2799.jpeg",
-        "category": "Teams",
-        "golden": false,
-        "dateSource": "1967 Tontoquonian yearbook, fall 1966 football section; scans supplied by Sal Nicolo."
-      },
       {
         "file": "photos/season1966-2800.webp",
         "thumb": "photos/thumb-season1966-2800.webp",
@@ -3216,17 +2841,6 @@
         "dateSource": "1967 Tontoquonian yearbook, fall 1966 football section; scans supplied by Sal Nicolo."
       }
     ]
-  },
-  {
-    "file": "photos/1966-chris-serino-vs-marblehead.webp",
-    "thumb": "photos/thumb-1966-chris-serino-vs-marblehead.webp",
-    "title": "Footsteps · Chris Serino’s 25-yard run against Marblehead",
-    "caption": "Saugus’ Chris Serino runs for 25 yards before Marblehead’s John Messinger brings him down. Photo by Edison Farrand.",
-    "year": 1966,
-    "original": "IMG_4053.jpeg",
-    "category": "Clippings",
-    "golden": false,
-    "dateSource": "Season supplied by Sal Nicolo."
   },
   {
     "file": "photos/1967-john-dancewicz-thom-mcan-scholarship.webp",
@@ -3315,17 +2929,6 @@
         "caption": "The yearbook records seven wins and two losses, describing this as only the second seven-win Saugus football season in nineteen years. Its only defeats came against Class A champion Peabody and Class B champion Swampscott. Bob Osgood and Bill Eichel made the first offensive Northeastern Conference All-Star team, while Steve Nelson earned first defensive-team honors. Honorable mentions went to Rich Desisto, Bill Babcock, Rich Conti and John Richard.",
         "year": 1969,
         "original": "IMG_2796.jpeg",
-        "category": "Teams",
-        "golden": false,
-        "dateSource": "1970 Tontoquonian yearbook pages supplied by Sal Nicolo; review explicitly records the preceding fall’s 7–2 season."
-      },
-      {
-        "file": "photos/season1969-2797.webp",
-        "thumb": "photos/thumb-season1969-2797.webp",
-        "title": "1969 Sachems · captains, sideline photographs & results",
-        "caption": "The results list victories over B.C. High (29–6), Beverly (28–20), Woburn (3–0), Marblehead (12–7), Newburyport (28–26), Winthrop (30–6) and Watertown (29–12), with losses to Swampscott (27–6) and Peabody (30–6). Photographs preserve the captains, coaches and players on the field and sideline.",
-        "year": 1969,
-        "original": "IMG_2797.jpeg",
         "category": "Teams",
         "golden": false,
         "dateSource": "1970 Tontoquonian yearbook pages supplied by Sal Nicolo; review explicitly records the preceding fall’s 7–2 season."
@@ -3421,15 +3024,6 @@
     "dateSource": "Season verified against the 1973 Lynn Item scorecard. The clipping shows no publication date."
   },
   {
-    "file": "photos/IMG_3890.webp",
-    "thumb": "photos/thumb-IMG_3890.webp",
-    "title": "John Nicolo on the run",
-    "caption": "Daily Evening Item, October 15, 1974. The caption reports 111 yards on 15 carries against English.",
-    "year": 1974,
-    "original": "IMG_3890.jpeg",
-    "category": "Clippings"
-  },
-  {
     "file": "photos/honors-IMG_3106.webp",
     "thumb": "photos/thumb-honors-IMG_3106.webp",
     "title": "The 1974 Item Football All-Stars",
@@ -3497,17 +3091,6 @@
     "category": "All-Star & All-Scholastic",
     "golden": false,
     "dateSource": "Year and context supplied by Sal Nicolo; caption checked against the contributed clipping."
-  },
-  {
-    "file": "photos/contributed-2594.webp",
-    "thumb": "photos/thumb-contributed-2594.webp",
-    "title": "The 1974 Sachems · building toward a championship",
-    "caption": "The Sachems finished 6–4 under Mike Ginolfi, with captain Steve Spinney leading a veteran group. The page combines the team portrait, roster, game scores and photographs of Ginolfi and his players. Juniors John Nicolo and Doug Mackie were among the returning players who would help lead Saugus to the 1975 Northeastern Conference championship.",
-    "year": 1974,
-    "original": "IMG_2594.jpeg",
-    "category": "Teams",
-    "golden": false,
-    "dateSource": "The printed 6–4 record, captain Steve Spinney and game scores match the 1974 season in the archive; this page was supplied with the 1975 materials."
   },
   {
     "file": "photos/gallery-2898.webp",
@@ -3629,17 +3212,6 @@
     ]
   },
   {
-    "file": "photos/highlights-IMG_3117.webp",
-    "thumb": "photos/thumb-highlights-IMG_3117.webp",
-    "title": "1975 · Saugus rallies past Salem",
-    "caption": "Saugus erased a 14–0 deficit to beat Salem 15–14. John Nicolo ran for 134 yards and kicked the deciding extra point after Jay LeBranti threw the winning 25-yard touchdown pass to Frank Scuzzarella with 47 seconds left. The photograph identifies Doug Mackie (#75) and Steve Gannon (#88) in pursuit of Salem’s Tim Mroz. Item photo: Hoey.",
-    "year": 1975,
-    "category": "Clippings",
-    "original": "IMG_3117.jpg",
-    "golden": false,
-    "dateSource": "Year from the clipping or the supplied player statistics and alumni workbook; dates refer to the season or achievement."
-  },
-  {
     "file": "photos/contributed-IMG_2476.webp",
     "thumb": "photos/thumb-contributed-IMG_2476.webp",
     "title": "1975 Herald All-Scholastic football team · Doug Mackie and John Nicolo",
@@ -3758,17 +3330,6 @@
     ]
   },
   {
-    "file": "photos/contributed-2552.webp",
-    "thumb": "photos/thumb-contributed-2552.webp",
-    "title": "The decisive touchdown · Thanksgiving 1975",
-    "caption": "John Nicolo returns a blocked field goal 80 yards for the only touchdown in Saugus’ muddy 6–0 Thanksgiving win over Peabody. The victory completed a 9–1 season. Saugus shared the Northeastern Conference title with Salem.",
-    "year": 1975,
-    "original": "IMG_2552.jpeg",
-    "category": "Clippings",
-    "golden": false,
-    "dateSource": "Season and identification supplied by Sal Nicolo, October 2026."
-  },
-  {
     "file": "photos/contributed-2553.webp",
     "thumb": "photos/thumb-contributed-2553.webp",
     "title": "Battle in the mud · Thanksgiving 1975",
@@ -3789,28 +3350,6 @@
     "category": "Teams",
     "golden": false,
     "dateSource": "Season and identification supplied by Sal Nicolo, October 2026."
-  },
-  {
-    "file": "photos/contributed-2595.webp",
-    "thumb": "photos/thumb-contributed-2595.webp",
-    "title": "The 1975 NEC champions · team, captains & season review",
-    "caption": "Coach Mike Ginolfi’s Sachems finished 9–1 and shared the Northeastern Conference title. Captains Tom Heaney, Doug Mackie, John Nicolo and Steve Gannon led a team that rallied past Salem 15–14 and closed with a 6–0 Thanksgiving victory over Peabody. This yearbook page brings together the squad portrait, named roster, season scores, a Red and White display and Ginolfi with his captains.",
-    "year": 1975,
-    "original": "IMG_2595.jpeg",
-    "category": "Teams",
-    "golden": false,
-    "dateSource": "Season identified by Sal Nicolo and checked against the yearbook page and archive season records."
-  },
-  {
-    "file": "photos/contributed-2656.webp",
-    "thumb": "photos/thumb-contributed-2656.webp",
-    "title": "Coach Ginolfi and the 1975 captains",
-    "caption": "A colorful cartoon brings Coach Mike Ginolfi and his 1975 captains together in a tribute to the Sachems’ Northeastern Conference championship season.",
-    "year": 1975,
-    "original": "IMG_2656.jpeg",
-    "category": "Action",
-    "golden": false,
-    "dateSource": "Season and context supplied by Sal Nicolo."
   },
   {
     "file": "photos/gallery-2899.webp",
@@ -4147,17 +3686,6 @@
         "category": "Teams",
         "golden": false,
         "dateSource": "Season identified by Sal Nicolo and checked against the yearbook page and archive season records."
-      },
-      {
-        "file": "photos/replacement-1977-2-oct29.webp",
-        "thumb": "photos/thumb-replacement-1977-2-oct29.webp",
-        "title": "1977 champions · the Sachems squad",
-        "caption": "The 1977 Saugus squad poses together during Mike Ginolfi’s 9–1 Northeastern Conference championship season.",
-        "year": 1977,
-        "original": "IMG_2710.jpeg",
-        "category": "Teams",
-        "golden": false,
-        "dateSource": "Season identified by Sal Nicolo and checked against the yearbook page and archive season records."
       }
     ]
   },
@@ -4454,30 +3982,6 @@
     "dateSource": "Year printed in the clipping or matched to the supplied player workbook."
   },
   {
-    "file": "photos/upload-season-IMG_2632-2.webp",
-    "thumb": "photos/thumb-upload-season-IMG_2632-2.webp",
-    "title": "The 1980 Sachems · squad & season highlights",
-    "caption": "The 1980 team recovered from a slow start with wins over Gloucester, Marblehead, Swampscott and Lynn English. The yearbook identifies the 40–6 Thanksgiving victory over Peabody as the season’s highlight.",
-    "year": 1980,
-    "original": "IMG_2632(2).jpeg",
-    "category": "Teams",
-    "golden": false,
-    "dateSource": "Season identified by Sal Nicolo and yearbook context.",
-    "images": [
-      {
-        "file": "photos/upload-season-IMG_2632-2.webp",
-        "thumb": "photos/thumb-upload-season-IMG_2632-2.webp",
-        "title": "1980 Sachems · team & game action",
-        "caption": "A team portrait and game photographs accompany the yearbook’s account of the 1980 season.",
-        "year": 1980,
-        "original": "IMG_2632(2).jpeg",
-        "category": "Teams",
-        "golden": false,
-        "dateSource": "Season identified by Sal Nicolo and yearbook context."
-      }
-    ]
-  },
-  {
     "file": "photos/honors-IMG_4165.webp",
     "thumb": "photos/thumb-honors-IMG_4165.webp",
     "title": "The 1981 Item Football All-Stars",
@@ -4697,17 +4201,6 @@
         "dateSource": "Identification and context supplied by Sal Nicolo."
       }
     ]
-  },
-  {
-    "file": "photos/contributed-IMG_2473.webp",
-    "thumb": "photos/thumb-contributed-IMG_2473.webp",
-    "title": "The 1988 Sachems — Fauci, Lynch & Donahue",
-    "caption": "A color newspaper cartoon of the 1988 Saugus Sachems, led by Marc Fauci and captains Ben Lynch and Steve Donahue.",
-    "year": 1988,
-    "original": "IMG_2473.jpeg",
-    "category": "Illustrations",
-    "golden": false,
-    "dateSource": "Player and season identification supplied by Sal Nicolo, October 2026"
   },
   {
     "file": "photos/honors-IMG_3393.webp",
@@ -4985,17 +4478,6 @@
     "category": "Illustrations",
     "dateSource": "Season / year confirmed by Sal Nicolo, October 2026",
     "golden": false
-  },
-  {
-    "file": "photos/highlights-IMG_4046.webp",
-    "thumb": "photos/thumb-highlights-IMG_4046.webp",
-    "title": "1995 · The losing streak ends",
-    "caption": "L.J. McKanas carries the ball against Winthrop as Saugus wins 25–0 to end its 34-game losing streak. The report credits Mike Mabee’s passing and a defense led by Carlo Abate and Dan Vass. Item photograph: Paula Muller.",
-    "year": 1995,
-    "category": "Clippings",
-    "original": "IMG_4046.jpg",
-    "golden": false,
-    "dateSource": "Year from the clipping or the supplied player statistics and alumni workbook; dates refer to the season or achievement."
   },
   {
     "file": "photos/highlights-IMG_3329.webp",
@@ -5297,17 +4779,6 @@
     "category": "All-Star & All-Scholastic",
     "golden": false,
     "original": "IMG_3355.jpeg"
-  },
-  {
-    "file": "photos/item-1999-kyle-sucharewicz-methuen.webp",
-    "thumb": "photos/thumb-item-1999-kyle-sucharewicz-methuen.webp",
-    "title": "Kyle Sucharewicz against Methuen",
-    "caption": "Sophomore quarterback Kyle Sucharewicz prepares to throw in the 1999 season opener at Stackpole Field. He threw for 68 yards and ran for the only touchdown in the 6–0 win. Daily Evening Item photo by Paula Muller, published September 13, 1999.",
-    "year": 1999,
-    "original": "IMG_3645.jpg",
-    "category": "Players",
-    "golden": false,
-    "dateSource": "Daily Evening Item, September 13, 1999, p. 16."
   },
   {
     "file": "photos/honors-IMG_3325.webp",
@@ -6132,16 +5603,6 @@
     "dateSource": "Year printed in the clipping or matched to the supplied player workbook."
   },
   {
-    "file": "photos/2014-boston-globe-cacciola-off-and-running.webp",
-    "thumb": "photos/thumb-2014-boston-globe-cacciola-off-and-running.webp",
-    "year": 2014,
-    "title": "Saugus is off and running · Dan Cacciola, 2014",
-    "caption": "Isaac Chipps’s Boston Globe feature profiles senior captain Dan Cacciola and his push to reach the playoffs. Cacciola rushed for 183 yards and three touchdowns in a 36–16 victory over Northeast Metro Tech, following his school-record 375-yard, four-touchdown performance against Winthrop. The article also highlights quarterback Justin Winn and Cacciola’s leadership as a three-sport captain. Photo: Jay Connor for The Boston Globe. Source: Boston Globe.",
-    "original": "87ED0854-8633-4AB5-A826-AF031086E585.jpeg",
-    "category": "Clippings",
-    "source": "Boston Globe"
-  },
-  {
     "file": "photos/zip-IMG_4150.webp",
     "thumb": "photos/thumb-zip-IMG_4150.webp",
     "title": "Dan Cacciola · rushing performance",
@@ -6577,8 +6038,8 @@
     "dateSource": "Publication and date printed on the Boston Globe page."
   },
   {
-    "file": "photos/1966-sachems-complete-squad-player-portraits.webp",
-    "thumb": "photos/thumb-1966-sachems-complete-squad-player-portraits.webp",
+    "file": "photos/season1966-2800.webp",
+    "thumb": "photos/thumb-season1966-2800.webp",
     "title": "The 1966 Sachems · squad & player portraits",
     "caption": "Walter Sheridan’s 1966 Sachems finished 7–2. This collection from the 1967 yearbook brings together a combined two-page squad portrait and named player studies, followed by two pages of game action, with the pep squad, cheerleaders and spectators sharing in the season’s story. Co-captains Edward Maguire, John Dancewicz and Paul Uga appear among their teammates, alongside Christie Serino, James Mancuso, Donald Murray and Richard Lombardo. The printed portraits preserve players across the backfield, line and receiving positions, while the action photographs capture running, blocking, tackling and scoring in front of crowded sidelines. These pages document the team and its school spirit.",
     "year": 1966,
@@ -6587,17 +6048,6 @@
     "golden": false,
     "dateSource": "Season identified by Sal Nicolo and checked against the yearbook page and archive season records.",
     "images": [
-      {
-        "file": "photos/1966-sachems-complete-squad-player-portraits.webp",
-        "thumb": "photos/thumb-1966-sachems-complete-squad-player-portraits.webp",
-        "title": "1966 Sachems · complete squad portrait & player studies",
-        "caption": "This combined yearbook spread brings together the complete squad photograph and named player portraits, including co-captains Edward Maguire, John Dancewicz and Paul Uga.",
-        "year": 1966,
-        "original": "F3023920-3EA4-4893-8533-39B9C2213C2C.png",
-        "category": "Teams",
-        "golden": false,
-        "dateSource": "1967 Tontoquonian yearbook, fall 1966 football section; scans supplied by Sal Nicolo."
-      },
       {
         "file": "photos/season1966-2800.webp",
         "thumb": "photos/thumb-season1966-2800.webp",
@@ -6717,16 +6167,6 @@
     "original": "6D874CA6-2725-4EF4-B616-F818A9401CD7.jpeg",
     "category": "Clippings",
     "dateSource": "Daily Evening Item, Nov. 28, 1975, printed on the page."
-  },
-  {
-    "file": "photos/1977-item-saugus-best-uninvited-team.webp",
-    "thumb": "photos/thumb-1977-item-saugus-best-uninvited-team.webp",
-    "title": "Was Saugus the best ‘uninvited’ team?",
-    "caption": "Ted Grant reflects on Saugus finishing just outside the Division II Super Bowl. The photo shows Frank Serino catching George Nicolo’s game-winning pass against Peabody.",
-    "year": 1977,
-    "original": "5B6BDC7E-3C27-4EC2-BD57-2EDCF462CACF.jpeg",
-    "category": "Clippings",
-    "dateSource": "The article describes the 12–10 Thanksgiving game and 1977 Division II finalists."
   },
   {
     "file": "photos/1977-item-sachems-win-peabody.webp",
