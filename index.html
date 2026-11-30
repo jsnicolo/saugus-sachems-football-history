@@ -70,6 +70,7 @@ dialog .close{position:sticky;top:0;z-index:20;min-width:64px;min-height:48px;fo
 .memorable-photo{margin:0 0 1rem}
 .memorable-photo a{display:block;width:fit-content;max-width:100%;margin-inline:auto}
 .memorable-photo img{display:block;max-width:100%;height:auto;margin-inline:auto}
+.memorable-photo.lift-shadows img{filter:url(#memorable-shadow-lift)}
 .memorable-photo figcaption{margin-top:.35rem;font-size:.875rem;line-height:1.4;text-align:center}
 .memorable-links{margin-top:auto;display:flex;flex-wrap:wrap;gap:.25rem 1rem;align-items:center}
 .memorable-links a,.memorable-links button{display:inline-flex;align-items:center;min-height:44px;font-size:.875rem}
@@ -135,13 +136,22 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
   new ResizeObserver(updateArchiveNavOffset).observe(archiveNav);
 </script><main><div class="hero"><div><div class="eyebrow">Saugus, Massachusetts · Independent historical archive</div><h1>A small town.<br>A lasting <em>legacy.</em></h1><p class="lede">The teams, the players, and the stories behind more than a century of Saugus High School football.</p><a class="button" href="#seasons">Explore the seasons ↗</a></div><figure class="hero-art"><img src="logos/sachems-homepage.webp" alt="Saugus Sachems artwork in red and white" width="709" height="709" fetchpriority="high"><figcaption><strong id="archiveYears">Since 1901</strong><p>Generations of Sachem pride. Every era has a story.</p></figcaption></figure></div><div class="app-promo" id="install"><img src="icons/sachems-headdress-192.png" alt="Sachems app icon"><div class="app-copy"><strong>Sachems history. On your home screen.</strong><p>Install the free app for quick access to the archive, photos, and records.</p></div><button class="button" id="appGuideButton" aria-haspopup="dialog">Get the free app ↗</button></div><div class="stats"><div class="stat"><strong id="count">—</strong><span>season entries in the collection</span></div><div class="stat"><strong>1914</strong><span>start of the regular season chronology</span></div><div class="stat"><strong>Red & white</strong><span>a community tradition</span></div></div>
 <section id="memorable">
+<svg aria-hidden="true" width="0" height="0" style="position:absolute">
+  <filter id="memorable-shadow-lift" color-interpolation-filters="sRGB">
+    <feComponentTransfer>
+      <feFuncR type="gamma" exponent=".74"/>
+      <feFuncG type="gamma" exponent=".74"/>
+      <feFuncB type="gamma" exponent=".74"/>
+    </feComponentTransfer>
+  </filter>
+</svg>
 <h2>Memorable Games</h2>
 <p>Bowl games, Thanksgiving wins, and record-setting performances from Saugus football history.</p>
 <div class="grid">
   <article class="card memorable-card">
     <div class="year">1914</div><h3>Saugus wins its first game in six years</h3>
     <p>Saugus and Ipswich Manning High were scoreless through three quarters on Oct. 28. George Sprague and Gordon Williams scored in the final period, and Philip Hull kicked both extra points in a 14–0 win. The Daily Evening Item called it Saugus High’s first football victory in six years and reported a torchlight parade through town. The school had brought football back that fall and has fielded a team every season since 1914 except 1918.</p>
-    <figure class="memorable-photo">
+    <figure class="memorable-photo lift-shadows">
       <a href="photos/memorable-1914-ipswich.webp"><img src="photos/memorable-1914-ipswich.webp" alt="The 1914 Saugus High football team, pictured in the Daily Evening Item’s coverage of the Ipswich win." width="865" height="302" loading="lazy"></a>
       <figcaption>The 1914 Saugus High football team, pictured in the Daily Evening Item’s coverage of the Ipswich win.</figcaption>
     </figure>
@@ -319,10 +329,6 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
   <article class="card memorable-card">
     <div class="year">1944</div><h3>A Thanksgiving shutout clinches the state title</h3>
     <p>On a muddy Thanksgiving morning at Walton Field, Frank Pyszko and Al Mason led Saugus’s first scoring drive, and Pyszko went in from the 3 in the second quarter. Bob Kane scored from the 2 after an interception. Captain Art Spinney returned another interception 20 yards to the Wakefield 10, then caught a touchdown pass from Pyszko. Spinney also caught two extra-point passes, and Bruce Waybright scored from the 1. The 26–0 win was Saugus’s eighth shutout, clinching the Class B state title and a 10–0 regular season.</p>
-    <figure class="memorable-photo">
-      <a href="photos/memorable-1944-spinney.webp"><img src="photos/memorable-1944-spinney.webp" alt="Saugus captain Art Spinney with his coaches in the 1944 football folio." width="550" height="534" loading="lazy"></a>
-      <figcaption>Saugus captain Art Spinney with his coaches in the 1944 football folio.</figcaption>
-    </figure>
     <div class="memorable-links">
       <button class="link" type="button" onclick="showSeason(1944)" aria-label="Open 1944 season details">Season details</button>
       <a href="https://wakefield.advantage-preservation.com/viewer/?t=43998,43048&amp;i=t&amp;by=1944&amp;bdd=1940&amp;bm=11&amp;bd=24&amp;fn=wakefield_daily_item_usa_massachusetts_wakefield_19441124_english_8&amp;df=1&amp;dt=8&amp;cid=3186" target="_blank" rel="noopener noreferrer">Wakefield Daily Item · November 24 game report, p. 8</a>
@@ -364,7 +370,7 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
   <article class="card memorable-card">
     <div class="year">1948</div><h3>Sardi Nicolo accounts for four Thanksgiving touchdowns</h3>
     <p>Saugus closed a 3–8 season with a 27–13 Thanksgiving win over Peabody at Stackpole Field, setting a new scoring high for the rivalry. Dan Murphy’s fumble recovery helped set up Sardi Nicolo’s opening touchdown run. Nicolo then threw two touchdown passes to Ken Neale and a fourth-down pass that reached Fred Quinlan for a score after Peabody’s Andy Thain deflected it.</p>
-    <figure class="memorable-photo">
+    <figure class="memorable-photo lift-shadows">
       <a href="photos/memorable-1948-peabody.webp"><img src="photos/memorable-1948-peabody.webp" alt="In Tex Austin’s Daily Evening Item photo, Peabody’s Andy Thain (No. 28) reaches for the pass that Freddie Quinlan caught for Saugus’s final touchdown." width="1206" height="1222" loading="lazy"></a>
       <figcaption>In Tex Austin’s Daily Evening Item photo, Peabody’s Andy Thain (No. 28) reaches for the pass that Freddie Quinlan caught for Saugus’s final touchdown.</figcaption>
     </figure>
@@ -387,7 +393,7 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
   <article class="card memorable-card">
     <div class="year">1949</div><h3>Sardi Nicolo scores twice in a Lynn English shutout</h3>
     <p>Before a reported 10,000 at Manning Bowl on Oct. 21, Sardi Nicolo broke a scoreless tie with a punt-return touchdown late in the first half. He added a rushing touchdown and finished with 14 points. Fred Quinlan caught a third-quarter touchdown pass from Richie Nicolo to round out the scoring in Saugus’s 21–0 win.</p>
-    <figure class="memorable-photo">
+    <figure class="memorable-photo lift-shadows">
       <a href="photos/memorable-1949-lynn-english.webp"><img src="photos/memorable-1949-lynn-english.webp" alt="At left, Saugus co-captain Dan Murphy closes in on Ray McManus. At right, Fred Quinlan slips away from McManus on his touchdown catch." width="915" height="463" loading="lazy"></a>
       <figcaption>At left, Saugus co-captain Dan Murphy closes in on Ray McManus. At right, Fred Quinlan slips away from McManus on his touchdown catch.</figcaption>
     </figure>
@@ -434,10 +440,10 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
   <article class="card memorable-card" id="exchange-bowl-1949">
     <div class="year">1949</div><h3>A last-minute Exchange Bowl comeback</h3>
     <p>Saugus lost six fumbles at Manning Bowl, and previously unbeaten Weymouth turned one recovery into a one-yard Bill Ahlstedt touchdown for a 6–0 fourth-quarter lead. With about 20 seconds left, Richie Nicolo escaped the rush and found his brother Sardi near the 2 for a 50-yard touchdown. Sardi played most of the game with a dislocated thumb, according to a postgame report. Frank Dudman held and Leo Kane kicked the winning extra point to give Saugus a 7–6 Exchange Bowl win before a reported 10,000.</p>
-    <figure class="memorable-photo">
+    <figure class="memorable-photo lift-shadows">
       <a href="photos/1949-exchange-bowl-action.jpeg"><img src="photos/1949-exchange-bowl-action.jpeg" alt="Two football players in gold helmets, one reaching for the ball, with spectators in the stands" width="1536" height="1340" loading="lazy"></a>
     </figure>
-    <figure class="memorable-photo">
+    <figure class="memorable-photo lift-shadows">
       <a href="photos/memorable-1949-weymouth-interception.webp"><img src="photos/memorable-1949-weymouth-interception.webp" alt="Sardi Nicolo returns an interception 25 yards against Weymouth at Manning Bowl, aided by Dick Rumson’s block on Jim Kane. Photo by Dan Sheehan." width="1206" height="869" loading="lazy"></a>
       <figcaption>Sardi Nicolo returns an interception 25 yards against Weymouth at Manning Bowl, aided by Dick Rumson’s block on Jim Kane. Photo by Dan Sheehan.</figcaption>
     </figure>
@@ -466,11 +472,11 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
   <article class="card memorable-card">
     <div class="year">1950</div><h3>Richie Nicolo accounts for four Exchange Bowl touchdowns</h3>
     <p>Brockton led 12–7 at Manning Bowl when Richie Nicolo found Charlie Woodell for a 38-yard touchdown. Nicolo, who had already scored from the 5, returned an interception 60 yards for another touchdown and threw a 21-yard scoring pass to Ted Frederick. Leo Kane kicked all four extra points, and Saugus added a late safety. The 30–12 win gave the Sachems their second straight Exchange Bowl title and earned Nicolo the game’s MVP award.</p>
-    <figure class="memorable-photo">
+    <figure class="memorable-photo lift-shadows">
       <a href="photos/memorable-1950-exchange-bowl.webp"><img src="photos/memorable-1950-exchange-bowl.webp" alt="Tex Austin’s Daily Evening Item photos show Richie Nicolo breaking away at left and Brockton’s Ralph Chesnauskas making a fingertip catch beside Saugus’s Ron Henniger (No. 29) at right." width="1206" height="998" loading="lazy"></a>
       <figcaption>Tex Austin’s Daily Evening Item photos show Richie Nicolo breaking away at left and Brockton’s Ralph Chesnauskas making a fingertip catch beside Saugus’s Ron Henniger (No. 29) at right.</figcaption>
     </figure>
-    <figure class="memorable-photo">
+    <figure class="memorable-photo lift-shadows">
       <a href="photos/memorable-1950-exchange-bowl-dick-white.webp"><img src="photos/memorable-1950-exchange-bowl-dick-white.webp" alt="Saugus right halfback Dick White goes airborne after a nine-yard gain against Brockton. Boston Globe photo by Charles McCormick." width="1057" height="670" loading="lazy"></a>
       <figcaption>Saugus right halfback Dick White goes airborne after a nine-yard gain against Brockton. Boston Globe photo by Charles McCormick.</figcaption>
     </figure>
@@ -538,7 +544,7 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
   <article class="card memorable-card">
     <div class="year">1966</div><h3>Saugus strikes twice in the opening minutes against Marblehead</h3>
     <p>Al Thurell returned an interception 27 yards for a touchdown on the first play from scrimmage on Oct. 15. Jim Paolini’s interception set up Edward Maguire’s four-yard touchdown, putting Saugus ahead 16–0 just 3:02 into the game. Paolini added a two-yard score, and Chuck Shipulski found Chris Serino for an 81-yard touchdown on a fake punt in the 29–0 shutout.</p>
-    <figure class="memorable-photo">
+    <figure class="memorable-photo lift-shadows">
       <a href="photos/memorable-1966-marblehead.webp"><img src="photos/memorable-1966-marblehead.webp" alt="Chris Serino gains 25 yards before Marblehead’s John Messinger brings him down. Photo by Edison Farrand." width="847" height="1513" loading="lazy"></a>
       <figcaption>Chris Serino gains 25 yards before Marblehead’s John Messinger brings him down. Photo by Edison Farrand.</figcaption>
     </figure>
@@ -567,10 +573,6 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
   <article class="card memorable-card">
     <div class="year">1969</div><h3>Bob Osgood throws for 259 yards to edge Newburyport</h3>
     <p>Bob Osgood threw for 259 yards and three touchdowns on just six completions against Newburyport on Oct. 25. John Richard caught scoring passes of 76 and 43 yards, ran in from the 2 after an 11-yard fake field goal run by Heaney, and caught a two-point conversion. Steve Nelson made two key tackles to turn back a Newburyport drive, and a 50-yard touchdown pass provided the decisive score in a 28–26 win that moved Saugus to 5–0.</p>
-    <figure class="memorable-photo">
-      <a href="photos/memorable-1969-players.webp"><img src="photos/memorable-1969-players.webp" alt="Saugus players pictured in the 1969 yearbook season review." width="694" height="411" loading="lazy"></a>
-      <figcaption>Saugus players pictured in the 1969 yearbook season review.</figcaption>
-    </figure>
     <div class="memorable-links">
       <button class="link" type="button" onclick="showSeason(1969)" aria-label="Open 1969 season details">Season details</button>
       <a href="photos/season1969-2797.webp" data-source-title="Tontoquonian yearbook · season results">Tontoquonian yearbook · season results</a>
@@ -579,10 +581,6 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
   <article class="card memorable-card">
     <div class="year">1973</div><h3>A two-win Saugus team shuts out unbeaten Peabody</h3>
     <p>In Mike Ginolfi’s first season, the Sachems entered Thanksgiving 2–6 against a 7–0–1 Peabody team bound for the Super Bowl. Rich Serino threw a 12-yard touchdown pass to Dennis Hartigan in the second quarter and found him again from 20 yards out in the fourth. Both conversion runs failed. Saugus shut out the Tanners 12–0 to finish 3–6. John Nicolo, a sophomore on the 1973 team, recalled the upset before coaching Saugus against Peabody on Thanksgiving in 2002.</p>
-    <figure class="memorable-photo">
-      <a href="photos/memorable-1973-saugus-squad.webp"><img src="photos/memorable-1973-saugus-squad.webp" alt="The Saugus squad pictured in the Daily Evening Item’s preview of the 1973 Thanksgiving game." width="1000" height="456" loading="lazy"></a>
-      <figcaption>The Saugus squad pictured in the Daily Evening Item’s preview of the 1973 Thanksgiving game.</figcaption>
-    </figure>
     <div class="memorable-links">
       <button class="link" type="button" onclick="showSeason(1973)" aria-label="Open 1973 season details">Season details</button>
       <a href="documents/1973-peabody-thanksgiving-box-score.webp" data-source-title="Newspaper box score · 1973 Thanksgiving vs. Peabody">Newspaper box score · 1973 Thanksgiving vs. Peabody</a>
@@ -594,7 +592,7 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
   <article class="card memorable-card">
     <div class="year">1974</div><h3>Three first-quarter touchdowns lead to a Lynn English shutout</h3>
     <p>Saugus scored three first-quarter touchdowns at Stackpole Field on Oct. 12 and shut out Lynn English 20–0. John Nicolo ran for 111 yards on 15 carries and scored one of the three touchdowns.</p>
-    <figure class="memorable-photo">
+    <figure class="memorable-photo lift-shadows">
       <a href="photos/memorable-1974-lynn-english.webp"><img src="photos/memorable-1974-lynn-english.webp" alt="John Nicolo (No. 1) runs against Lynn English in the Daily Evening Item’s Oct. 15, 1974 edition." width="1206" height="1114" loading="lazy"></a>
       <figcaption>John Nicolo (No. 1) runs against Lynn English in the Daily Evening Item’s Oct. 15, 1974 edition.</figcaption>
     </figure>
@@ -605,7 +603,7 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
   <article class="card memorable-card">
     <div class="year">1975</div><h3>Saugus opens its NEC co-title season with a 35–0 shutout</h3>
     <p>The Sachems opened on Sept. 19 with a 35–0 win over Winthrop. John Nicolo ran for 117 yards on 13 carries, threw touchdown passes to Dan Hashem and Frank Scuzzarella, kicked three extra points and intercepted a pass. Patrick Sullivan blocked Winthrop’s Gene Flaherty to help spring Nicolo’s 23-yard run for the final touchdown.</p>
-    <figure class="memorable-photo">
+    <figure class="memorable-photo lift-shadows">
       <a href="photos/memorable-1975-winthrop.webp"><img src="photos/memorable-1975-winthrop.webp" alt="Patrick Sullivan blocks Gene Flaherty as John Nicolo heads for the final touchdown against Winthrop. Daily Evening Item, Sept. 23, 1975." width="1206" height="1163" loading="lazy"></a>
       <figcaption>Patrick Sullivan blocks Gene Flaherty as John Nicolo heads for the final touchdown against Winthrop. Daily Evening Item, Sept. 23, 1975.</figcaption>
     </figure>
@@ -617,7 +615,7 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
   <article class="card memorable-card">
     <div class="year">1975</div><h3>Three Sachems score twice in a 42–16 win over Lynn English</h3>
     <p>John Nicolo, Steve Gannon and Tom Heaney each ran for two touchdowns as Saugus won its third straight game. Nicolo shook off Lynn English’s Ray Nestor on a 13-yard touchdown run to put the Sachems up 14–0.</p>
-    <figure class="memorable-photo">
+    <figure class="memorable-photo lift-shadows">
       <a href="photos/memorable-1975-lynn-english.webp"><img src="photos/memorable-1975-lynn-english.webp" alt="John Nicolo (No. 1) breaks away from Ray Nestor (No. 43) for his second touchdown against Lynn English. Daily Evening Item photo." width="1206" height="953" loading="lazy"></a>
       <figcaption>John Nicolo (No. 1) breaks away from Ray Nestor (No. 43) for his second touchdown against Lynn English. Daily Evening Item photo.</figcaption>
     </figure>
@@ -628,7 +626,7 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
   <article class="card memorable-card">
     <div class="year">1975</div><h3>Saugus rallies from 14 down at Salem</h3>
     <p>Down 14–0 at halftime, Saugus got back in the game on John Nicolo’s one-yard touchdown and Jay LeBranti’s two-point pass to Tom Heaney. Neil Connaughton’s fourth-down sack stopped Salem at the Saugus 20. The Sachems then drove 80 yards in 18 plays, with LeBranti finding Frank Scuzzarella for a 25-yard touchdown on third-and-19 with 47 seconds left. Nicolo, who ran for 134 yards on 29 carries, kicked the extra point to win it 15–14.</p>
-    <figure class="memorable-photo">
+    <figure class="memorable-photo lift-shadows">
       <a href="photos/memorable-1975-salem.webp"><img src="photos/memorable-1975-salem.webp" alt="Game action from Saugus’s comeback win at Salem in 1975." width="577" height="451" loading="lazy"></a>
       <figcaption>Game action from Saugus’s comeback win at Salem in 1975.</figcaption>
     </figure>
@@ -795,7 +793,7 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
   <article class="card memorable-card">
     <div class="year">1995</div><h3>A shutout ends the 34-game losing streak</h3>
     <p>Mike Mabee opened the scoring with a six-yard pass to Derek Bilton, who later ran for a touchdown. L.J. McKanas carried 29 times for 178 yards and two scores and intercepted a pass. Carlo Abate and Dan Wass combined for 30 tackles as the defense twice stopped Winthrop inside the Saugus 10. The 25–0 season-opening win at Stackpole Field on Sept. 16 ended a 34-game losing streak and started a run of four straight Saugus victories. In July, co-captains Matt Nazzaro and Mabee had already singled out the Winthrop opener in a letter calling teammates to captains’ practices at Stackpole.</p>
-    <figure class="memorable-photo">
+    <figure class="memorable-photo lift-shadows">
       <a href="photos/memorable-1995-winthrop.webp"><img src="photos/memorable-1995-winthrop.webp" alt="Saugus’s L.J. McKanas tries to break a tackle by Winthrop’s Daniel Walsh at Stackpole Field." width="587" height="682" loading="lazy"></a>
       <figcaption>Saugus’s L.J. McKanas tries to break a tackle by Winthrop’s Daniel Walsh at Stackpole Field.</figcaption>
     </figure>
@@ -831,7 +829,7 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
   <article class="card memorable-card">
     <div class="year">1999</div><h3>Kyle Sucharewicz scores the only points in Dean Sacca’s debut</h3>
     <p>In his first game as Saugus head coach on Sept. 11, Dean Sacca earned a 6–0 win over Methuen. Sophomore quarterback Kyle Sucharewicz scored the game’s only points on a fourth-quarter touchdown run.</p>
-    <figure class="memorable-photo">
+    <figure class="memorable-photo lift-shadows">
       <a href="photos/memorable-1999-methuen.webp"><img src="photos/memorable-1999-methuen.webp" alt="Sophomore quarterback Kyle Sucharewicz, who scored the game’s only touchdown, in a Daily Item photo by Paula Muller." width="660" height="909" loading="lazy"></a>
       <figcaption>Sophomore quarterback Kyle Sucharewicz, who scored the game’s only touchdown, in a Daily Item photo by Paula Muller.</figcaption>
     </figure>
@@ -843,10 +841,6 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
     <div class="year">2001</div><h3>Saugus rallies at Salem for John Nicolo’s first win as head coach</h3>
     <p>On Oct. 12 at Salem, the Sachems fell behind 14–0 and scored 30 unanswered points to win 30–14. Kyle Sucharewicz passed for 129 yards and three touchdowns, two to Mark Pizzotti and one to Pat Eaton. Pizzotti caught the go-ahead touchdown with 1:18 left, and Dan Landry sealed the win with a 58-yard interception return for a touchdown. Eaton ran in three two-point conversions.</p>
     <p>It was John Nicolo’s first win as Saugus head coach and one of just two victories for the Sachems that season.</p>
-    <figure class="memorable-photo">
-      <a href="photos/memorable-2001-pat-eaton.webp"><img src="photos/memorable-2001-pat-eaton.webp" alt="Saugus’s Pat Eaton pictured in the 2001 Thanksgiving preview." width="334" height="420" loading="lazy"></a>
-      <figcaption>Saugus’s Pat Eaton pictured in the 2001 Thanksgiving preview.</figcaption>
-    </figure>
     <div class="memorable-links">
       <button class="link" type="button" onclick="showSeason(2001)" aria-label="Open 2001 season details">Season details</button>
       <a href="documents/2001-item-saugus-thanksgiving-preview.webp" data-source-title="Daily Evening Item · 2001 Thanksgiving preview">Daily Evening Item · 2001 Thanksgiving preview</a>
@@ -864,7 +858,7 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
   <article class="card memorable-card">
     <div class="year">2003</div><h3>Mike Nicolo’s 306-yard game</h3>
     <p>Junior Mike Nicolo ran for 306 yards and three touchdowns in a 34–0 win over Salem, setting the Saugus single-game rushing record at the time. The Daily Item reported that Saugus rushed for about 400 yards as a team. On the other side of the ball, the Sachems held Salem to 68 total yards and limited standout back Kyle Harrington to 16 rushing yards.</p>
-    <figure class="memorable-photo">
+    <figure class="memorable-photo lift-shadows">
       <a href="photos/memorable-mike-nicolo-306.webp"><img src="photos/memorable-mike-nicolo-306.webp" alt="Mike Nicolo carrying the ball for Saugus." width="774" height="554" loading="lazy"></a>
       <figcaption>Mike Nicolo carrying the ball for Saugus.</figcaption>
     </figure>

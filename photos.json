@@ -3502,7 +3502,7 @@
     "file": "photos/contributed-2556.webp",
     "thumb": "photos/thumb-contributed-2556.webp",
     "title": "John Nicolo — Ithaca College (1976–1980)",
-    "caption": "Follow Saugus alumnus John Nicolo through his Ithaca College football and baseball years. The collection includes game coverage, his work as a firefighter, the 1979 Division III football national championship, his All-America and Upstate New York honors, and his 1986 Ithaca Athletic Hall of Fame induction. The final clippings cover the 1980 national championship baseball team and his opportunity in professional baseball.",
+    "caption": "John Nicolo lettered four years in both football and baseball at Ithaca College. He earned football All-Conference honors in 1978 and 1979 and All-America honors in 1979, when Ithaca beat Wittenberg 14–10 for the NCAA Division III championship. An All-American in baseball, he captained Ithaca’s 1980 national championship team at shortstop and was named Division III College World Series MVP after collecting 12 hits and scoring nine runs. He went on to play shortstop and second base for the Auburn Americans of the Class A Short Season New York–Penn League in 1980, batting .260 with 40 hits and 25 runs. Ithaca inducted him into its Athletic Hall of Fame in 1986.",
     "year": 1976,
     "category": "College & pro",
     "golden": false,
@@ -3627,10 +3627,50 @@
         "original": "23419ED3-6D2D-47E0-A793-FD454B384AB2.jpeg",
         "category": "College & pro",
         "golden": false
+      },
+      {
+        "file": "photos/ithaca-john-nicolo-football-action.webp",
+        "thumb": "photos/thumb-ithaca-john-nicolo-football-action.webp",
+        "title": "John Nicolo carries for Ithaca",
+        "caption": "John Nicolo (No. 22) carries the ball for the Bombers. The opponent and game date are unconfirmed.",
+        "year": null,
+        "original": "131062A1-1029-478D-895C-59B8C9279590.jpeg",
+        "category": "College & pro",
+        "golden": false,
+        "dateSource": "Identification supplied by Sal Nicolo."
+      },
+      {
+        "file": "photos/ithaca-john-nicolo-baseball-action.webp",
+        "thumb": "photos/thumb-ithaca-john-nicolo-baseball-action.webp",
+        "title": "John Nicolo in Ithaca baseball uniform",
+        "caption": "Ithaca shortstop John Nicolo (No. 1) makes a throw. The opponent and game date are unconfirmed.",
+        "year": null,
+        "original": "1FA60D12-A020-4FED-B910-43C7D1353B1B.jpeg",
+        "category": "College & pro",
+        "golden": false,
+        "dateSource": "Identification supplied by Sal Nicolo."
       }
     ],
     "yearEnd": 1980,
-    "dateLabel": "1976–1980"
+    "dateLabel": "1976–1980",
+    "sources": [
+      {
+        "label": "Ithaca College Athletic Hall of Fame",
+        "url": "https://athletics.ithaca.edu/honors/ithaca-college-athletic-hall-of-fame/john-j-nicolo/203"
+      },
+      {
+        "label": "Ithaca’s 1980 national championship baseball team",
+        "url": "https://athletics.ithaca.edu/honors/ithaca-college-athletic-hall-of-fame/team-induction-1980-baseball/369"
+      },
+      {
+        "label": "Saugus Advocate · two-sport All-America honors",
+        "url": "https://advocatenews.net/saugus/sports/the-advocate-asks-23/"
+      },
+      {
+        "label": "StatsCrew · 1980 Auburn Americans batting record",
+        "url": "https://www.statscrew.com/minorbaseball/stats/p-2c0343e4"
+      }
+    ]
   },
   {
     "file": "photos/contributed-2659-hall.webp",
@@ -4810,6 +4850,17 @@
     "category": "Clippings",
     "golden": false,
     "dateSource": "Season and identification supplied by Sal Nicolo."
+  },
+  {
+    "file": "photos/2000-sal-nicolo-pregame.webp",
+    "thumb": "photos/thumb-2000-sal-nicolo-pregame.webp",
+    "title": "Sophomore Sal Nicolo takes the field",
+    "caption": "Sophomore Sal Nicolo (No. 1) runs out of the locker room and through the banner before a 2000 Saugus game. The opponent is unconfirmed.",
+    "year": 2000,
+    "original": "E8657302-093D-4C94-B37C-33FB8C449875.jpeg",
+    "category": "Clippings",
+    "golden": false,
+    "dateSource": "Identification supplied by Sal Nicolo."
   },
   {
     "file": "photos/mckanas-college-02.webp",
