@@ -34,12 +34,14 @@
     Scoring: {points: 'Total points'},
   };
   const labels = Object.assign({}, ...Object.values(groups));
+  metric.replaceChildren();
   for (const [label, stats] of Object.entries(groups)) {
     const options = document.createElement('optgroup');
     options.label = label;
     for (const [key, name] of Object.entries(stats)) options.append(new Option(name, key));
     metric.append(options);
   }
+  metric.value = 'rushingYards';
   const normalize = value => value.toLowerCase().normalize('NFKD').replace(/[^a-z0-9 ]/g, '');
   const numbers = new Intl.NumberFormat('en-US');
 
@@ -58,7 +60,7 @@
     function render() {
       const terms = normalize(search.value).trim().split(/\s+/).filter(Boolean);
       const selected = rows.filter(row =>
-        (!metric.value || row.key === metric.value) && terms.every(term => row.searchable.includes(term))
+        row.key === metric.value && terms.every(term => row.searchable.includes(term))
       );
       const byGame = (a, b) => b.season - a.season ||
         a.opponent.localeCompare(b.opponent) || a.player.localeCompare(b.player) ||
