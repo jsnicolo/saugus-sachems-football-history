@@ -81,21 +81,28 @@
         }
         tr.cells[2].classList.add('person-name');
         const citation = tr.insertCell();
+        const details = document.createElement('details');
+        details.setAttribute('name', 'single-game-stat-sources');
+        const summary = document.createElement('summary');
+        summary.textContent = 'View source';
+        summary.setAttribute('aria-label', `View source for ${row.player}, ${labels[row.key]}, ${row.season} vs. ${row.opponent}`);
+        details.append(summary);
+        citation.append(details);
         if (row.source.url) {
           const link = document.createElement('a');
           link.href = row.source.url;
           link.target = '_blank';
           link.rel = 'noopener noreferrer';
           link.textContent = row.source.label;
-          citation.append(link);
+          details.append(link);
         } else {
-          citation.textContent = row.source.label;
+          details.append(row.source.label);
         }
         if (row.note) {
           const note = document.createElement('div');
           note.className = 'muted';
           note.textContent = row.note;
-          citation.append(note);
+          details.append(note);
         }
         fragment.append(tr);
       }
