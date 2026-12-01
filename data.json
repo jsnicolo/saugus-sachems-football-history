@@ -296,7 +296,7 @@
     {
       "year": 1914,
       "coach": "Arthur L. Williams",
-      "record": "2 - 7",
+      "record": "2 - 5",
       "league": "Greater Lynn League",
       "title": null,
       "players": "Michael Garofano (captain), George Sprague, Gordon Williams, Carl Penney, Carl D. Lundholm, Philip Hull, Laurence Davis, Charles Flynn, John Flynn, John Taylor, Horace Brown, Edward Hayes, John Fox, Harold Reddish, Daniel McCarthy, Robert Maher",
@@ -343,7 +343,7 @@
         }
       ],
       "seasonNote": "Saugus High returned to football in 1914 after a seven-year gap, according to the season-end banquet report. The article credits Principal Arthur L. Williams with reviving the program and names Bernard Boyle as an assistant in coaching the squad. A preseason School Football Notes column announced an opening game at Swampscott High. On Oct. 21, Saugus lost 41–0 to Marblehead at Seaside Park. Marblehead halfback Cole scored four touchdowns. The Saugus lineup lists J. Flynn at center, C. Flynn at quarterback, Garofano at right halfback and Fox at fullback.\n\nOn Oct. 28, Saugus beat Ipswich Manning High 14–0, with both touchdowns coming in the final period. George Sprague and Gordon Williams scored and Philip Hull kicked both extra points. The Oct. 29 Daily Evening Item called it Saugus High’s first win in six years and reported a torchlight parade.\n\nOn Nov. 9, Williams scored Saugus’s touchdown against Watertown. Saugus led 6–3 late in the fourth quarter when the referee blew the play dead during a long run by Watertown’s Kinchla, ruling that a player had moved before the snap. Watertown disputed the call and declined to continue. The Watertown report records that Watertown argued its player had been moving toward his own goal line, which it said was legal. At Needham on Thanksgiving morning, Saugus lost 38–6. Michael Garofano scored Saugus’s touchdown, and the report describes both teams making frequent use of the forward pass.\n\nThe team photo caption identifies Lupton Reddish as manager and says Carl Lundholm broke his collarbone against Marblehead. An undated Cliftondale preview describes Bernard Boyle leading a two-hour practice at Stackpole’s Field and a silver cup offered to the winner. It names Charles X. Flynn at left end and John Flynn at quarterback in the practice lineup. The clipping itself does not establish the season.\n\nGeorge Sprague hosted the postseason banquet at his home on Mountain Avenue in Cliftondale. Captain Michael Garofano presented Boyle with an engraved watch on the squad’s behalf. Williams told the team that only three members would be lost to graduation. The banquet report names several squad members and confirms Lupton Reddish as manager.",
-      "scheduleNote": "Partial game log. The Watertown score reflects the last reported score when play stopped. The official disposition remains unverified. At the team banquet, Principal Williams counted two wins in seven starts. The season record is listed as 2–7 in the archive, and the surviving game reports leave the difference unresolved.",
+      "scheduleNote": "Partial game log. The Watertown score reflects the last reported score when play stopped. The official disposition remains unverified.",
       "games": [
         {
           "date": "Oct. 21",
@@ -369,12 +369,13 @@
           "result": "L 6–38",
           "status": "Confirmed newspaper result"
         }
-      ]
+      ],
+      "recordNote": "Principal Arthur L. Williams reported two wins in seven games at the postseason team banquet."
     },
     {
       "year": 1915,
       "coach": "Charles T. Senay",
-      "record": "6 - 1 (partial)",
+      "record": "7 - 1",
       "league": "Greater Lynn League",
       "title": null,
       "players": "John Flynn, George Sprague, Michael Garofano (Captain)",
@@ -482,10 +483,13 @@
         },
         {
           "label": "Saugus High Football Team’s Framed Picture · contributed postseason retrospective"
+        },
+        {
+          "label": "“Flynn Chosen as Captain of Saugus Eleven” · 1915 postseason newspaper clipping"
         }
       ],
-      "recordNote": "The documented record is 6–1, counting the reported Revere forfeit as a Saugus win. Saugus won five of the six completed games with known results and lost the Nov. 6 rematch at Winchester. The Thanksgiving result at Needham remains unknown, so the season record is partial. A postseason newspaper retrospective reported a 7–1 finish. The 13–6 school-versus-alumni game is listed separately because the retrospective does not itemize its seven wins.",
-      "seasonNote": "On March 20, team manager Carl Lundholm announced a preseason schedule. It listed home dates against Revere (Sept. 25), Ipswich (Oct. 9), Winchester (Oct. 12), Swampscott (Oct. 18), the alumni (Oct. 22) and Dedham (Nov. 1), and trips to Lexington (Oct. 1), Winchester (Nov. 6) and Ipswich (Nov. 13). Thanksgiving (Nov. 25) was listed as an open home date in March. A Thanksgiving morning preview later listed Saugus at Needham. The March dates for Ipswich are tentative, and a contemporary box score documents the Dedham game on Oct. 20.\n\nRevere scored a touchdown and kicked the extra point before a fight involving players and spectators stopped the Sept. 25 opener in the first quarter. Revere declined to continue. Later coverage reported a 1–0 forfeit in Saugus’s favor. A neutral-site rematch was discussed for Nov. 27, and Saugus challenged Swampscott to a Dec. 2 game for Greater Lynn honors. Swampscott planned to end its season on Thanksgiving. Neither proposed matchup has a documented result.\n\nCaptain Michael Garofano scored against Winchester on Oct. 12 and twice in the muddy win over Dedham. Smith also scored against Winchester, and Howe kicked the extra point. The box score lists Lundholm at right end. Fullback Fox and quarterback John Flynn scored in the 12–10 win over East Boston. The report singled out Flynn’s runs around the ends. The fourth quarter began after dusk, and East Boston had the ball at the Saugus 5-yard line when time ran out. Flynn also drew praise in the 18–0 loss at Winchester’s Manchester Field. A Dec. 9 report says an injury against Winchester kept him out of the last two games and confirms that he was elected captain for 1916.\n\nThe Sept. 27 Daily Evening Item reported that officials awarded Saugus the Revere game 1–0 after Revere refused to continue. In the 20–13 win over Ipswich, Reddish, Garofano and Smith scored and Hull kicked two extra points. In the 13–6 game against the alumni at Stackpole’s Field, Garofano and Allen scored for the high school and Hull kicked an extra point. The alumni borrowed two high school substitutes to fill out their lineup. A postseason report said the school planned to hang an enlarged, framed team photo in its assembly hall and identified Flynn as the next captain.\n\nThe six completed games with known scores account for 83 Saugus points and 54 allowed."
+      "recordNote": "Two postseason newspaper accounts reported a 7–1 finish. Surviving school-game results account for six wins, including the reported Revere forfeit, and one loss. The Thanksgiving result at Needham remains unknown. The 13–6 school-versus-alumni game is listed separately because the postseason accounts do not itemize the seven wins.",
+      "seasonNote": "On March 20, team manager Carl Lundholm announced a preseason schedule. It listed home dates against Revere (Sept. 25), Ipswich (Oct. 9), Winchester (Oct. 12), Swampscott (Oct. 18), the alumni (Oct. 22) and Dedham (Nov. 1), and trips to Lexington (Oct. 1), Winchester (Nov. 6) and Ipswich (Nov. 13). Thanksgiving (Nov. 25) was listed as an open home date in March. A Thanksgiving morning preview later listed Saugus at Needham. The March dates for Ipswich are tentative, and a contemporary box score documents the Dedham game on Oct. 20.\n\nRevere scored a touchdown and kicked the extra point before a fight involving players and spectators stopped the Sept. 25 opener in the first quarter. Revere declined to continue. Later coverage reported a 1–0 forfeit in Saugus’s favor. A neutral-site rematch was discussed for Nov. 27, and Saugus challenged Swampscott to a Dec. 2 game for Greater Lynn honors. Swampscott planned to end its season on Thanksgiving. Neither proposed matchup has a documented result.\n\nCaptain Michael Garofano scored against Winchester on Oct. 12 and twice in the muddy win over Dedham. Smith also scored against Winchester, and Howe kicked the extra point. The box score lists Lundholm at right end. Fullback Fox and quarterback John Flynn scored in the 12–10 win over East Boston. The report singled out Flynn’s runs around the ends. The fourth quarter began after dusk, and East Boston had the ball at the Saugus 5-yard line when time ran out. Winchester handed Saugus its only reported loss, 18–0 at Manchester Field. Flynn suffered a head injury while making a tackle shortly after halftime and missed the final two games. The postseason captaincy report praised his play selection and open-field running and reported that several Lynn sportswriters selected him at quarterback on the All-Lynn school first team. The squad elected him captain for 1916.\n\nThe Sept. 27 Daily Evening Item reported that officials awarded Saugus the Revere game 1–0 after Revere refused to continue. In the 20–13 win over Ipswich, Reddish, Garofano and Smith scored and Hull kicked two extra points. In the 13–6 game against the alumni at Stackpole’s Field, Garofano and Allen scored for the high school and Hull kicked an extra point. The alumni borrowed two high school substitutes to fill out their lineup. A postseason report said the school planned to hang an enlarged, framed team photo in its assembly hall and identified Flynn as the next captain.\n\nThe six completed games with known scores account for 83 Saugus points and 54 allowed."
     },
     {
       "year": 1916,
@@ -494,7 +498,7 @@
       "league": "Greater Lynn League",
       "title": null,
       "players": "John Flynn (Captain), Michael Garofano, George Sprague, Penney, Wilson, Carlton, Smith",
-      "captainsNote": "The December 1915 election report names John Flynn as captain for 1916, and 1916 game summaries list Flynn at quarterback. The Sept. 20 practice report names John Ryan as captain and quarterback. The discrepancy remains open.",
+      "captainsNote": "Two December 1915 newspaper accounts report that the squad elected quarterback John Flynn captain for 1916. The Sept. 20 practice report names John Ryan as captain and quarterback, while 1916 game summaries list Flynn at quarterback.",
       "awards": null,
       "nickname": "Warriors",
       "sourceRow": 7,
@@ -549,6 +553,9 @@
         },
         {
           "label": "Chelsea High 6, Saugus 0 · undated box score"
+        },
+        {
+          "label": "“Flynn Chosen as Captain of Saugus Eleven” · 1915 postseason newspaper clipping"
         }
       ],
       "seasonNote": "Edward Collier opened practice Sept. 19 with 30 candidates. A Sept. 22 report counted about 20 at practice, only six with proper equipment. Local residents asked the School Committee to help pay for uniforms and shoes. Charles Linehan and Rindge Technical quarterback Ralph Creelman assisted Collier. The contemporary reports identify Collier as coach, superseding the workbook attribution to Charles T. Senay.\n\nWilson and Michael Garofano scored in the 12–0 win over Cambridge Latin’s second team at Stackpole’s Field on Sept. 30. A separate school football roundup also recorded Brighton’s loss to Saugus. Saugus used the forward pass repeatedly in the 19–0 win against Brighton on Oct. 12. Garofano, George Sprague and Smith scored touchdowns, and Garofano kicked the extra point.\n\nWinchester won 14–6 at Stackpole’s Field on Nov. 4. Garofano scored for Saugus, and the last period was played in darkness. A scheduling mix-up prevented the Nov. 11 Woburn High game. The Saugus High School Independents beat Dorchester Art School in a separate game that day. Another notice reported that Saugus canceled against Winthrop. At Wood Island Park, the paper reported that Saugus failed to appear for a scheduled game at East Boston, where more than 600 spectators had gathered. The clipping gives no awarded score. In a separate 6–0 loss at Chelsea’s Carter Street Grounds, Chelsea stopped Saugus at the 3-yard line and won on Broomfield’s 15-yard touchdown run in the final period. The account singled out Flynn and Garofano for Saugus.\n\nAfter an earlier notice invited a small high school to play at Saugus on Thanksgiving, the team beat East Boston High 39–7 on Nov. 30. Garofano scored three touchdowns and kicked three extra points. Penney, Flynn and Carlton each scored a touchdown. The undated Dedham clipping remains unassigned.\n\nOn Dec. 9 at Ocean Park in Lynn, Harry Dame’s All-Stars defeated Brackett’s All-Stars 14–6 in a postseason game drawing players from Saugus, Marblehead and Lynn. Michael Garofano (right halfback), Wilson (fullback) and Fox (right guard) appear in Brackett’s lineup and match the Saugus season reports. The game account singled out Garofano for his play. This mixed-school game is separate from Saugus’s season record.\n\nSaugus High’s players unanimously elected Michael Garofano captain for 1917. The newspaper reported that he had captained the team as a freshman and sophomore and that a senior rule kept him from holding the captaincy in 1916.",
@@ -11229,7 +11236,7 @@
     "Arthur L. Williams (1914)",
     "Principal Arthur L. Williams helped revive Saugus High football in 1914 after a seven-year gap, with Bernard Boyle assisting the squad. John Fox and George Sprague were among its leading players, and Michael Garofano scored at Needham on Thanksgiving in a 38–6 loss. The separate Nov. 9 game against Watertown stopped with Saugus ahead 6–3 after a disputed ruling.",
     "Charles T. Senay (1915)",
-    "Senay coached Saugus in 1915. Surviving results include six wins, one by reported forfeit, and an 18–0 loss at Winchester.",
+    "Senay coached Saugus in 1915. Postseason newspaper accounts reported a 7–1 finish, with the only loss coming at Winchester.",
     "Edward Collier (1916–1917)",
     "Contemporary newspaper accounts name Collier as Saugus coach in 1916. He opened practice in September as residents sought help equipping the team. The documented results include a 39–7 Thanksgiving win over East Boston. Five known scores account for a 3–2 partial record. The season records list 1917 at 0–5.",
     "Laurence F. Davis (1919)",
