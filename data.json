@@ -139,13 +139,19 @@
     {
       "year": 1904,
       "coach": null,
-      "record": "0–1 (partial)",
+      "record": "1–1 (partial)",
       "league": null,
       "title": null,
-      "players": "Hatch, C. Libby",
-      "recordNote": "One game result is documented here. The full season record is unknown.",
-      "seasonNote": "The training ship Enterprise eleven defeated Saugus High 35–0 at Saugus on Nov. 19, 1904. The report singled out quarterback Hatch and fullback C. Libby for Saugus. Enterprise’s Mullaly and O’Brien each scored three touchdowns and Sheedy scored one. The teams played 20-minute halves.",
+      "players": "Hatch, C. Libby, Small, Spinney, Norris",
+      "recordNote": "Two game results are documented. The full season record is unknown.",
+      "seasonNote": "Saugus beat Hercules 7–5 on the Common on Saturday morning, Oct. 22. Small scored Saugus’s touchdown and Peachtree scored for Hercules. The game report described Saugus as the heavier team and listed Spinney at quarterback and Norris at fullback. The Dec. 2 Hercules season summary confirms the date and score and identifies Saugus and the Atlantics as the only teams to defeat Hercules that season.\n\nThe training ship Enterprise eleven defeated Saugus High 35–0 at Saugus on Nov. 19, 1904. The report singled out quarterback Hatch and fullback C. Libby for Saugus. Enterprise’s Mullaly and O’Brien each scored three touchdowns and Sheedy scored one. The teams played 20-minute halves.",
       "games": [
+        {
+          "date": "Oct. 22",
+          "opponent": "Hercules",
+          "result": "W 7–5",
+          "status": "Newspaper result · played on the Common"
+        },
         {
           "date": "Nov. 19",
           "opponent": "Training ship Enterprise",
@@ -155,10 +161,17 @@
       ],
       "seasonSources": [
         {
+          "label": "Oct. 25, 1904 · “Saugus High Won” · Hercules game report and lineups"
+        },
+        {
           "label": "“Enterprise 35, Saugus H. S. 0” · game report and lineups · Nov. 19, 1904 dateline",
           "url": "documents/1904-enterprise-game-report.webp"
+        },
+        {
+          "label": "Dec. 2, 1904 · “The Hercules Football Team” · season summary confirming the Oct. 22 date and score"
         }
-      ]
+      ],
+      "scheduleNote": "A brief note elsewhere on the Oct. 25 page reverses the winner of the Hercules game. The detailed game report and the Dec. 2 season summary both give Saugus the 7–5 win."
     },
     {
       "year": 1906,
