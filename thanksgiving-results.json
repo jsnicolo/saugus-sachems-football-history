@@ -341,10 +341,14 @@
     "opponent": "Wakefield",
     "result": "W 26–0",
     "status": "Source supported",
-    "note": "Yearbook account explicitly describes Thanksgiving/Turkey Day game; text checked via source OCR inventory. Walsh’s retrospective describes the separate postseason loss to Peabody; it does not describe the Wakefield Thanksgiving game.",
+    "note": "Saugus secured Class B honors with a 26–0 Thanksgiving win at muddy Walton Field before about 5,000. Pyszko, Kane, Spinney and Bruce Waybright scored. Kane and Spinney intercepted passes to set up third-quarter touchdowns, while Waybright blocked a punt before scoring in the fourth. Spinney caught both extra-point passes from Pyszko. It was Saugus’s eighth shutout and the final Thanksgiving game of its four-year series with Wakefield.",
     "sourceFile": "IMG_2766.jpg",
     "sourceUrl": "",
     "sources": [
+      {
+        "label": "November 1944 newspaper coverage · closing games, scoring and Class B honors",
+        "url": "sources/1944-closing-games-and-class-b-title.txt"
+      },
       {
         "label": "Daily Evening Item · Bob Walsh’s 1978 Saugus–Peabody rivalry retrospective",
         "url": "photos/gallery-2849.webp"

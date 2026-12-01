@@ -909,6 +909,67 @@
   },
   {
     "season": 1944,
+    "opponent": "Marblehead",
+    "performances": [
+      {
+        "player": "Frank Pyszko",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Daily Evening Item · Nov. 20, 1944, p. 9",
+          "url": "sources/1944-closing-games-and-class-b-title.txt"
+        }
+      },
+      {
+        "player": "Bob Kane",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "extraPoints": 1,
+          "points": 7
+        },
+        "source": {
+          "label": "Daily Evening Item · Nov. 20, 1944, p. 9",
+          "url": "sources/1944-closing-games-and-class-b-title.txt"
+        }
+      },
+      {
+        "player": "Al Mason",
+        "stats": {
+          "rushingYards": 88,
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Daily Evening Item · Nov. 20, 1944, p. 9",
+          "url": "sources/1944-closing-games-and-class-b-title.txt"
+        }
+      },
+      {
+        "player": "Charlie Sampson",
+        "stats": {
+          "points": 6
+        },
+        "source": {
+          "label": "Daily Evening Item · Nov. 20, 1944, p. 9",
+          "url": "sources/1944-closing-games-and-class-b-title.txt"
+        }
+      },
+      {
+        "player": "Bob Thurell",
+        "stats": {
+          "fumbleRecoveries": 1
+        },
+        "source": {
+          "label": "Daily Evening Item · Nov. 20, 1944, p. 9",
+          "url": "sources/1944-closing-games-and-class-b-title.txt"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1944,
     "opponent": "Wakefield",
     "performances": [
       {
@@ -919,19 +980,20 @@
           "points": 6
         },
         "source": {
-          "label": "1945 Tontoquonian title recap",
-          "url": "photos/folio-IMG_2762.webp"
+          "label": "George Ahearne · Thanksgiving game report",
+          "url": "sources/1944-closing-games-and-class-b-title.txt"
         }
       },
       {
         "player": "Bob Kane",
         "stats": {
           "rushingTouchdowns": 1,
+          "interceptions": 1,
           "points": 6
         },
         "source": {
-          "label": "1945 Tontoquonian title recap",
-          "url": "photos/folio-IMG_2762.webp"
+          "label": "George Ahearne · Thanksgiving game report",
+          "url": "sources/1944-closing-games-and-class-b-title.txt"
         }
       },
       {
@@ -939,11 +1001,12 @@
         "stats": {
           "receivingTouchdowns": 1,
           "interceptions": 1,
+          "extraPoints": 2,
           "points": 8
         },
         "source": {
-          "label": "1945 Tontoquonian title recap",
-          "url": "photos/folio-IMG_2762.webp"
+          "label": "George Ahearne · Thanksgiving game report",
+          "url": "sources/1944-closing-games-and-class-b-title.txt"
         }
       },
       {
@@ -953,8 +1016,36 @@
           "points": 6
         },
         "source": {
-          "label": "1945 Tontoquonian title recap",
-          "url": "photos/folio-IMG_2762.webp"
+          "label": "George Ahearne · Thanksgiving game report",
+          "url": "sources/1944-closing-games-and-class-b-title.txt"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1944,
+    "opponent": "Peabody",
+    "performances": [
+      {
+        "player": "Frank Pyszko",
+        "stats": {
+          "kickoffReturnTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Daily Evening Item · Nov. 29, 1944 · postseason",
+          "url": "sources/1944-closing-games-and-class-b-title.txt"
+        }
+      },
+      {
+        "player": "Charlie Sampson",
+        "stats": {
+          "extraPoints": 1,
+          "points": 1
+        },
+        "source": {
+          "label": "Daily Evening Item · Nov. 29, 1944 · postseason",
+          "url": "sources/1944-closing-games-and-class-b-title.txt"
         }
       }
     ]
