@@ -2,6 +2,7 @@
   const search = document.querySelector('#singleGameSearch');
   const metric = document.querySelector('#singleGameMetric');
   const sort = document.querySelector('#singleGameSort');
+  sort.value = 'highest';
   const count = document.querySelector('#singleGameCount');
   const tbody = document.querySelector('#singleGameRows');
   const groups = {
@@ -63,12 +64,11 @@
         a.opponent.localeCompare(b.opponent) || a.player.localeCompare(b.player) ||
         labels[a.key].localeCompare(labels[b.key]);
       selected.sort((a, b) => {
-        if (sort.value === 'highest' && metric.value) return b.value - a.value || byGame(a, b);
+        if (sort.value === 'highest') return b.value - a.value || byGame(a, b);
         if (sort.value === 'oldest') return a.season - b.season || byGame(a, b);
         return byGame(a, b);
       });
 
-      sort.options[2].disabled = !metric.value;
       const visibleGames = new Set(selected.map(row => `${row.season} ${row.opponent}`));
       count.textContent = selected.length
         ? `${numbers.format(selected.length)} documented figures across ${visibleGames.size} games`
@@ -109,10 +109,7 @@
       tbody.replaceChildren(fragment);
     }
 
-    metric.addEventListener('change', () => {
-      sort.value = metric.value ? 'highest' : 'newest';
-      render();
-    });
+    metric.addEventListener('change', render);
     sort.addEventListener('change', render);
     search.addEventListener('input', render);
     render();
