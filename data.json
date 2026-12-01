@@ -2430,7 +2430,7 @@
       "awards": "Bob Burns - North Shore\nFrank DeMaso - North Shore",
       "nickname": "Sachems",
       "sourceRow": 33,
-      "seasonNote": "Entering Harvey’s second season, a preview of the opener at Medford identified three returning veterans: 180-pound left tackle Ernie Derderian, 145-pound right end Ken Hooker and 175-pound fullback Bob Burns. Medford introduced a new coaching staff led by Tom O’Connor and new uniforms for the game at its Fulton Street field.\n\nA contemporary “With the Schoolboys” report documents Saugus’s withdrawal from the Northeastern Conference effective June 30, 1938, approved by the athletic council and school committee. No official reason was stated.\n\nThe 1939 yearbook records the September 16 dedication of Saugus Memorial Stadium at Stackpole Field, attended by more than 5,000, with Governor Charles F. Hurley raising the flag and Congressman Lawrence J. Connery present.\n\nAfter losses to Medford and Amesbury, Saugus earned its first win by upsetting Melrose 12–8 before about 6,000 at Stackpole. Melrose had gone unbeaten in 1937 and won its first two games in 1938, including a victory over Medford. Bob Burns scored the stadium’s first touchdown. Sophomore Mike Harrington returned a kickoff 78 yards and scored the winner on a 24-yard interception return. Saugus intentionally took a late safety so it could kick from the 20 rather than from its end zone.\n\nOn October 12 at Joel Reynolds Playground, Saugus held Marblehead scoreless through halftime. Marblehead capitalized on two intercepted laterals after the break and won 20–0.\n\nSaugus rebounded with consecutive 26–0 shutouts of Woburn and Newburyport. Against Woburn it led 13–0 at halftime and added 13 points in the third quarter. Burns scored twice and Ray Mansfield recovered two fumbles. Burns then scored three times on runs of at least 50 yards against Newburyport.\n\nGloucester came to Saugus setting the pace in Class C and looking to avenge its 1937 loss. Burns returned a kickoff 80 yards for a touchdown in the loss. The yearbook gives the final as 26–9 and the Globe’s Thanksgiving preview gives 20–8. Charles Popp scored in the 8–0 win over Swampscott. Burns scored twice and ran in a conversion in the 13–7 win over Plymouth.\n\nThe Thanksgiving preview scheduled a 10 a.m. start against Danvers in Saugus and listed Ken Hooper at quarterback, Popp and Harrington at halfback, and Burns at fullback. Frank DeMaso scored the only touchdown in the 6–0 win. Earl Hanson was captain, Nicholas Morris assisted Harvey, and Stewart was team manager.",
+      "seasonNote": "Entering Harvey’s second season, a preview of the opener at Medford identified three returning veterans: 180-pound left tackle Ernie Derderian, 145-pound right end Ken Hooker and 175-pound fullback Bob Burns. Medford introduced a new coaching staff led by Tom O’Connor and new uniforms for the game at its Fulton Street field.\n\nA contemporary “With the Schoolboys” report documents Saugus’s withdrawal from the Northeastern Conference effective June 30, 1938, approved by the athletic council and school committee. No official reason was stated.\n\nThe 1939 yearbook records the September 16 dedication of Saugus Memorial Stadium at Stackpole Field, attended by more than 5,000, with Governor Charles F. Hurley raising the flag and Congressman Lawrence J. Connery present.\n\nThe preseason schedule listed 11 games, eight at home. The Oct. 1 Daily Evening Item preview identified Melrose as the home opener at Stackpole Stadium and reported that Buzz Harvey moved Fred Walker to fullback and Bob Burns to halfback. After losses to Medford and Amesbury, Saugus earned its first win by upsetting Melrose 12–8 before about 6,000 at Stackpole. Melrose had gone unbeaten in 1937 and won its first two games in 1938, including a victory over Medford. Bob Burns scored Saugus’s first touchdown at the new stadium, as identified in the newspaper photo caption. Sophomore Mike Harrington returned a kickoff 78 yards and scored the winner on a 24-yard interception return. Saugus intentionally took a late safety so it could kick from the 20 rather than from its end zone.\n\nOn October 12 at Joel Reynolds Playground, Saugus held Marblehead scoreless through halftime. Marblehead capitalized on two intercepted laterals after the break and won 20–0.\n\nSaugus rebounded with consecutive 26–0 shutouts of Woburn and Newburyport. Against Woburn it led 13–0 at halftime and added 13 points in the third quarter. Burns scored twice and Ray Mansfield recovered two fumbles. Burns then scored three times on runs of at least 50 yards against Newburyport.\n\nGloucester came to Saugus setting the pace in Class C and looking to avenge its 1937 loss. Burns returned a kickoff 80 yards for a touchdown in the loss. The yearbook gives the final as 26–9 and the Globe’s Thanksgiving preview gives 20–8. Charles Popp scored in the 8–0 win over Swampscott. Burns scored twice and ran in a conversion in the 13–7 win over Plymouth.\n\nThe Thanksgiving preview scheduled a 10 a.m. start against Danvers in Saugus and listed Ken Hooper at quarterback, Popp and Harrington at halfback, and Burns at fullback. Frank DeMaso scored the only touchdown in the 6–0 win. Earl Hanson was captain, Nicholas Morris assisted Harvey, and Stewart was team manager.",
       "seasonSources": [
         {
           "label": "Contemporary column · NEC withdrawal effective June 30, 1938",
@@ -2468,25 +2468,34 @@
         },
         {
           "label": "Contributed newspaper · Thanksgiving probable lineup against Danvers"
+        },
+        {
+          "label": "Contemporary newspaper · “Saugus Sachems Have Schedule of 11 Contests” · preseason schedule"
+        },
+        {
+          "label": "Daily Evening Item, Oct. 1, 1938, p. 5 · Melrose home opener and Harvey’s backfield changes"
+        },
+        {
+          "label": "Contemporary newspaper photo and caption · Bob Burns scoring against Melrose"
         }
       ],
       "games": [
         {
-          "date": "—",
+          "date": "1938-09-16",
           "opponent": "Medford",
           "result": "L 0–13",
           "status": "Played",
           "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/1938-globe-thanksgiving-preview.webp"
         },
         {
-          "date": "—",
+          "date": "1938-09-24",
           "opponent": "Amesbury",
           "result": "L 0–12",
           "status": "Played",
           "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/1938-globe-thanksgiving-preview.webp"
         },
         {
-          "date": "—",
+          "date": "1938-10-01",
           "opponent": "Melrose",
           "result": "W 12–8",
           "status": "Played",
@@ -2500,47 +2509,53 @@
           "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/1938-globe-thanksgiving-preview.webp"
         },
         {
-          "date": "—",
+          "date": "1938-10-15",
           "opponent": "Woburn",
           "result": "W 26–0",
           "status": "Played",
           "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/1938-globe-thanksgiving-preview.webp"
         },
         {
-          "date": "—",
+          "date": "1938-10-22",
           "opponent": "Newburyport",
           "result": "W 26–0",
           "status": "Played",
           "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/1938-globe-thanksgiving-preview.webp"
         },
         {
-          "date": "—",
+          "date": "1938-10-29",
           "opponent": "Gloucester",
           "result": "L 9–26",
           "status": "Played",
           "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/1938-globe-thanksgiving-preview.webp"
         },
         {
-          "date": "—",
+          "date": "1938-11-05",
           "opponent": "Swampscott",
           "result": "W 8–0",
           "status": "Played",
           "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/1938-globe-thanksgiving-preview.webp"
         },
         {
-          "date": "—",
+          "date": "1938-11-12",
+          "opponent": "Essex Aggies",
+          "result": "—",
+          "status": "Preseason listing only · game unverified"
+        },
+        {
+          "date": "1938-11-19",
           "opponent": "Plymouth",
           "result": "W 13–7",
           "status": "Yearbook result"
         },
         {
-          "date": "—",
+          "date": "1938-11-24",
           "opponent": "Danvers",
           "result": "W 6–0",
           "status": "Thanksgiving"
         }
       ],
-      "scheduleNote": "Results come from the 1939 yearbook and the Globe’s Thanksgiving preview. The yearbook score is used for Gloucester and supplies the Plymouth and Thanksgiving results. The Marblehead game report supplies the October 12 date."
+      "scheduleNote": "Results come from the 1939 yearbook and the Globe’s Thanksgiving preview. The yearbook score is used for Gloucester and supplies the Plymouth and Thanksgiving results. The Marblehead game report supplies the October 12 date. The preseason schedule supplies the listed dates, with the Oct. 1 Daily Evening Item confirming the date of the Melrose home opener. The Woburn date follows the printed schedule grid. Essex Aggies was listed for Nov. 12, and whether the game was played remains unverified. The preseason schedule listed Danvers away, while the later Thanksgiving preview placed the game in Saugus."
     },
     {
       "year": 1939,
