@@ -223,6 +223,36 @@
       ]
     },
     {
+      "name": "John Quinlan",
+      "gradYear": null,
+      "college": "Boston College",
+      "position": "RG",
+      "rosterYears": "1949–1950",
+      "professional": "",
+      "footballAccolades": [
+        "Boston College varsity football letter (1950)"
+      ],
+      "notes": "Boston College lists Quinlan as a sophomore from Saugus on its 1949 roster, with Marianapolis as his last school. Bob Holbrook’s contemporary newspaper report names Quinlan among the Eagles’ 1950 football letter recipients. Boston College’s all-time letterwinners list confirms the 1950 letter and identifies him as a right guard. A 1947 spring practice report identifies Quinlan as a former Saugus player who helped coach John Janusas. An alumni directory lists him with the Saugus High Class of 1946, pending yearbook confirmation.",
+      "sources": [
+        {
+          "label": "Boston College Athletics · 1949 football roster",
+          "url": "https://bceagles.com/sports/football/roster/john-quinlan/21959"
+        },
+        {
+          "label": "Boston College football media guide · all-time letterwinners",
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/bceagles.com/documents/2023/8/21/2023_BC_Football_Media_Guide.pdf#page=86"
+        },
+        {
+          "label": "1947 Saugus spring practice and Lowell scrimmage report",
+          "url": "photos/1947-laskey-lowell-scrimmage.jpeg"
+        },
+        {
+          "label": "Saugus High alumni directory · Class of 1946",
+          "url": "https://www.allhighschools.com/school/saugus-high-school/423842"
+        }
+      ]
+    },
+    {
       "name": "Art Spinney",
       "gradYear": 1945,
       "college": "Boston College",
