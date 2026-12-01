@@ -1,0 +1,4750 @@
+[
+  {
+    "season": 1914,
+    "opponent": "Ipswich Manning High",
+    "performances": [
+      {
+        "player": "George Sprague",
+        "stats": {
+          "points": 6
+        },
+        "source": {
+          "label": "Daily Evening Item, Oct. 29, 1914",
+          "url": "photos/contributed-IMG_2478.webp"
+        }
+      },
+      {
+        "player": "Gordon Williams",
+        "stats": {
+          "points": 6
+        },
+        "source": {
+          "label": "Daily Evening Item, Oct. 29, 1914",
+          "url": "photos/contributed-IMG_2478.webp"
+        }
+      },
+      {
+        "player": "Philip Hull",
+        "stats": {
+          "extraPoints": 2,
+          "points": 2
+        },
+        "source": {
+          "label": "Daily Evening Item, Oct. 29, 1914",
+          "url": "photos/contributed-IMG_2478.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1914,
+    "opponent": "Needham",
+    "performances": [
+      {
+        "player": "Michael Garofano",
+        "stats": {
+          "points": 6
+        },
+        "source": {
+          "label": "Thanksgiving newspaper game report",
+          "url": "documents/1914-needham-thanksgiving-report.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1915,
+    "opponent": "Dedham",
+    "performances": [
+      {
+        "player": "Michael Garofano",
+        "stats": {
+          "points": 12
+        },
+        "source": {
+          "label": "Oct. 20 newspaper box score summarized in the 1915 season notes"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1915,
+    "opponent": "East Boston",
+    "performances": [
+      {
+        "player": "John Fox",
+        "stats": {
+          "points": 6
+        },
+        "source": {
+          "label": "Newspaper game report summarized in the 1915 season notes"
+        }
+      },
+      {
+        "player": "John Flynn",
+        "stats": {
+          "points": 6
+        },
+        "source": {
+          "label": "Newspaper game report summarized in the 1915 season notes"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1916,
+    "opponent": "Brighton",
+    "performances": [
+      {
+        "player": "Michael Garofano",
+        "stats": {
+          "extraPoints": 1,
+          "points": 7
+        },
+        "source": {
+          "label": "Newspaper game account summarized in the 1916 season notes"
+        }
+      },
+      {
+        "player": "George Sprague",
+        "stats": {
+          "points": 6
+        },
+        "source": {
+          "label": "Newspaper game account summarized in the 1916 season notes"
+        }
+      },
+      {
+        "player": "Smith",
+        "stats": {
+          "points": 6
+        },
+        "source": {
+          "label": "Newspaper game account summarized in the 1916 season notes"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1916,
+    "opponent": "East Boston",
+    "performances": [
+      {
+        "player": "Michael Garofano",
+        "stats": {
+          "extraPoints": 3,
+          "points": 21
+        },
+        "source": {
+          "label": "Thanksgiving newspaper game report summarized in the 1916 season notes"
+        }
+      },
+      {
+        "player": "Penney",
+        "stats": {
+          "points": 6
+        },
+        "source": {
+          "label": "Thanksgiving newspaper game report summarized in the 1916 season notes"
+        }
+      },
+      {
+        "player": "John Flynn",
+        "stats": {
+          "points": 6
+        },
+        "source": {
+          "label": "Thanksgiving newspaper game report summarized in the 1916 season notes"
+        }
+      },
+      {
+        "player": "Carlton",
+        "stats": {
+          "points": 6
+        },
+        "source": {
+          "label": "Thanksgiving newspaper game report summarized in the 1916 season notes"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1922,
+    "opponent": "Woburn",
+    "performances": [
+      {
+        "player": "Edward “Googie” Amery",
+        "stats": {
+          "extraPoints": 2
+        },
+        "source": {
+          "label": "Boston Globe game report",
+          "url": "photos/1922-boston-globe-saugus-woburn.jpeg"
+        }
+      },
+      {
+        "player": "John O’Neil",
+        "stats": {
+          "fumbleRecoveries": 1
+        },
+        "source": {
+          "label": "Boston Globe game report",
+          "url": "photos/1922-boston-globe-saugus-woburn.jpeg"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1931,
+    "opponent": "Hamilton",
+    "performances": [
+      {
+        "player": "Harry Gates",
+        "stats": {
+          "points": 24
+        },
+        "source": {
+          "label": "Nov. 11 game report, summarized in the 1931 season notes"
+        }
+      },
+      {
+        "player": "Woodman",
+        "stats": {
+          "points": 12
+        },
+        "source": {
+          "label": "Nov. 11 game report, summarized in the 1931 season notes"
+        }
+      },
+      {
+        "player": "O’Neill",
+        "stats": {
+          "points": 12
+        },
+        "source": {
+          "label": "Nov. 11 game report, summarized in the 1931 season notes"
+        }
+      },
+      {
+        "player": "Joe Scarozza",
+        "stats": {
+          "extraPoints": 4,
+          "points": 4
+        },
+        "source": {
+          "label": "Nov. 11 game report, summarized in the 1931 season notes"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1931,
+    "opponent": "Mission High",
+    "performances": [
+      {
+        "player": "Edward Oljey",
+        "stats": {
+          "rushingTouchdowns": 3,
+          "points": 18
+        },
+        "source": {
+          "label": "Thanksgiving game report, summarized in the 1931 season notes"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1938,
+    "opponent": "Melrose",
+    "performances": [
+      {
+        "player": "John “Iron Mike” Harrington",
+        "stats": {
+          "interceptions": 1,
+          "defensiveTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Boston Globe and season account",
+          "url": "photos/1938-globe-thanksgiving-preview.webp"
+        }
+      },
+      {
+        "player": "Bob “Bazooka” Burns",
+        "stats": {
+          "points": 6
+        },
+        "source": {
+          "label": "Boston Globe and season account",
+          "url": "photos/1938-globe-thanksgiving-preview.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1939,
+    "opponent": "Danvers",
+    "performances": [
+      {
+        "player": "John “Iron Mike” Harrington",
+        "stats": {
+          "points": 12
+        },
+        "source": {
+          "label": "Tontoquonian Thanksgiving account",
+          "url": "photos/tribute-2756.webp"
+        }
+      },
+      {
+        "player": "Joseph Buccherie",
+        "stats": {
+          "extraPoints": 2,
+          "points": 2
+        },
+        "source": {
+          "label": "Tontoquonian Thanksgiving account",
+          "url": "photos/tribute-2756.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1939,
+    "opponent": "Salem",
+    "performances": [
+      {
+        "player": "Joseph Buccherie",
+        "stats": {
+          "fieldGoals": 1,
+          "points": 3
+        },
+        "source": {
+          "label": "Tontoquonian Bowl Game account",
+          "url": "photos/tribute-2756.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1940,
+    "opponent": "Danvers",
+    "performances": [
+      {
+        "player": "John “Iron Mike” Harrington",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "passingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Thanksgiving newspaper box score",
+          "url": "documents/1940-danvers-thanksgiving-box-score.webp"
+        }
+      },
+      {
+        "player": "Moorehouse",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Thanksgiving newspaper box score",
+          "url": "documents/1940-danvers-thanksgiving-box-score.webp"
+        }
+      },
+      {
+        "player": "Connell",
+        "stats": {
+          "extraPoints": 1,
+          "points": 1
+        },
+        "source": {
+          "label": "Thanksgiving newspaper box score",
+          "url": "documents/1940-danvers-thanksgiving-box-score.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1940,
+    "opponent": "Revere",
+    "performances": [
+      {
+        "player": "Eddie Shipulski",
+        "stats": {
+          "passingTouchdowns": 4
+        },
+        "source": {
+          "label": "Nov. 4 game account in Memorable Games"
+        }
+      },
+      {
+        "player": "John “Iron Mike” Harrington",
+        "stats": {
+          "receivingTouchdowns": 3,
+          "points": 18
+        },
+        "source": {
+          "label": "Nov. 4 game account in Memorable Games"
+        }
+      },
+      {
+        "player": "Al Wilson",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "extraPoints": 4,
+          "points": 10
+        },
+        "source": {
+          "label": "Nov. 4 game account in Memorable Games"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1941,
+    "opponent": "Chelsea",
+    "performances": [
+      {
+        "player": "Eddie Shipulski",
+        "stats": {
+          "rushingTouchdowns": 2,
+          "passingTouchdowns": 1,
+          "points": 12
+        },
+        "source": {
+          "label": "Boston Globe, Sept. 12 opener, summarized in the 1941 season notes"
+        }
+      },
+      {
+        "player": "John “Iron Mike” Harrington",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "passingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Boston Globe, Sept. 12 opener, summarized in the 1941 season notes"
+        }
+      },
+      {
+        "player": "Bob Nadeau",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Boston Globe, Sept. 12 opener, summarized in the 1941 season notes"
+        }
+      },
+      {
+        "player": "Tommy Atkins",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Boston Globe, Sept. 12 opener, summarized in the 1941 season notes"
+        }
+      },
+      {
+        "player": "Bob Connell",
+        "stats": {
+          "extraPoints": 2,
+          "points": 2
+        },
+        "source": {
+          "label": "Boston Globe, Sept. 12 opener, summarized in the 1941 season notes"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1941,
+    "opponent": "Revere",
+    "performances": [
+      {
+        "player": "Eddie Shipulski",
+        "stats": {
+          "points": 12
+        },
+        "source": {
+          "label": "Boston Globe and Tontoquonian game accounts, summarized in the 1941 season notes"
+        }
+      },
+      {
+        "player": "John “Iron Mike” Harrington",
+        "stats": {
+          "points": 12
+        },
+        "source": {
+          "label": "Boston Globe and Tontoquonian game accounts, summarized in the 1941 season notes"
+        }
+      },
+      {
+        "player": "Bob Connell",
+        "stats": {
+          "extraPoints": 2,
+          "points": 2
+        },
+        "source": {
+          "label": "Boston Globe and Tontoquonian game accounts, summarized in the 1941 season notes"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1941,
+    "opponent": "Wakefield",
+    "performances": [
+      {
+        "player": "Welcome Goss",
+        "stats": {
+          "rushingTouchdowns": 2,
+          "points": 12
+        },
+        "source": {
+          "label": "Boston Globe Thanksgiving game report",
+          "url": "photos/1941-globe-wakefield-finale.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1943,
+    "opponent": "Newburyport",
+    "performances": [
+      {
+        "player": "Doug Waybright",
+        "stats": {
+          "rushingTouchdowns": 2,
+          "interceptions": 1,
+          "defensiveTouchdowns": 1,
+          "points": 18
+        },
+        "source": {
+          "label": "Boston Globe game report",
+          "url": "photos/1943-boston-globe-saugus-newburyport-waybright.webp"
+        }
+      },
+      {
+        "player": "L. Vient",
+        "stats": {
+          "interceptions": 1,
+          "defensiveTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Boston Globe game report",
+          "url": "photos/1943-boston-globe-saugus-newburyport-waybright.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1944,
+    "opponent": "Chelsea",
+    "performances": [
+      {
+        "player": "Frank Pyszko",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Ernest Dalton game report",
+          "url": "photos/1944-saugus-chelsea-game-report.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1944,
+    "opponent": "Wakefield",
+    "performances": [
+      {
+        "player": "Frank Pyszko",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "passingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "1945 Tontoquonian title recap",
+          "url": "photos/folio-IMG_2762.webp"
+        }
+      },
+      {
+        "player": "Bob Kane",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "1945 Tontoquonian title recap",
+          "url": "photos/folio-IMG_2762.webp"
+        }
+      },
+      {
+        "player": "Art Spinney",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "interceptions": 1,
+          "points": 8
+        },
+        "source": {
+          "label": "1945 Tontoquonian title recap",
+          "url": "photos/folio-IMG_2762.webp"
+        }
+      },
+      {
+        "player": "Bruce Waybright",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "1945 Tontoquonian title recap",
+          "url": "photos/folio-IMG_2762.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1946,
+    "opponent": "Peabody",
+    "performances": [
+      {
+        "player": "Gene Decereau",
+        "stats": {
+          "fumbleRecoveries": 2
+        },
+        "source": {
+          "label": "Boston Globe game report",
+          "url": "photos/1946-saugus-peabody-upset.jpeg"
+        }
+      },
+      {
+        "player": "George Laskey",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 7
+        },
+        "source": {
+          "label": "Boston Globe game report",
+          "url": "photos/1946-saugus-peabody-upset.jpeg"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1947,
+    "opponent": "Chelsea",
+    "performances": [
+      {
+        "player": "George Laskey",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Boston Globe game report",
+          "url": "photos/1947-boston-globe-chelsea.webp"
+        }
+      },
+      {
+        "player": "Ernie Anganis",
+        "stats": {
+          "passingTouchdowns": 1,
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Boston Globe game report",
+          "url": "photos/1947-boston-globe-chelsea.webp"
+        }
+      },
+      {
+        "player": "Frank Forti",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Boston Globe game report",
+          "url": "photos/1947-boston-globe-chelsea.webp"
+        }
+      },
+      {
+        "player": "Gene Decereau",
+        "stats": {
+          "fumbleRecoveries": 1,
+          "extraPoints": 3,
+          "points": 3
+        },
+        "source": {
+          "label": "Boston Globe game report",
+          "url": "photos/1947-boston-globe-chelsea.webp"
+        }
+      },
+      {
+        "player": "Alan Speak",
+        "stats": {
+          "interceptions": 1
+        },
+        "source": {
+          "label": "Boston Globe game report",
+          "url": "photos/1947-boston-globe-chelsea.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1947,
+    "opponent": "Lynn English",
+    "performances": [
+      {
+        "player": "Art Rowe",
+        "stats": {
+          "fumbleRecoveries": 1
+        },
+        "source": {
+          "label": "Boston Globe game report",
+          "url": "photos/1947-boston-globe-lynn-english.webp"
+        }
+      },
+      {
+        "player": "Earl Dudman",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Boston Globe game report",
+          "url": "photos/1947-boston-globe-lynn-english.webp"
+        }
+      },
+      {
+        "player": "Ernie Anganis",
+        "stats": {
+          "passingTouchdowns": 1
+        },
+        "source": {
+          "label": "Boston Globe game report",
+          "url": "photos/1947-boston-globe-lynn-english.webp"
+        }
+      },
+      {
+        "player": "George Laskey",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Boston Globe game report",
+          "url": "photos/1947-boston-globe-lynn-english.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1948,
+    "opponent": "Peabody",
+    "performances": [
+      {
+        "player": "Salvatore “Sardi” Nicolo",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "passingTouchdowns": 3
+        },
+        "source": {
+          "label": "Thanksgiving newspaper game report",
+          "url": "photos/contributed-2685.webp"
+        }
+      },
+      {
+        "player": "Ken Neale",
+        "stats": {
+          "receivingTouchdowns": 2,
+          "points": 12
+        },
+        "source": {
+          "label": "Thanksgiving newspaper game report",
+          "url": "photos/contributed-2685.webp"
+        }
+      },
+      {
+        "player": "Fred Quinlan",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Thanksgiving newspaper game report",
+          "url": "photos/contributed-2685.webp"
+        }
+      },
+      {
+        "player": "Dan Murphy",
+        "stats": {
+          "fumbleRecoveries": 1
+        },
+        "source": {
+          "label": "Thanksgiving newspaper game report",
+          "url": "photos/contributed-2685.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1948,
+    "opponent": "Swampscott",
+    "performances": [
+      {
+        "player": "Salvatore “Sardi” Nicolo",
+        "stats": {
+          "rushingTouchdowns": 2,
+          "points": 12
+        },
+        "source": {
+          "label": "Boston Globe game report",
+          "url": "photos/1948-boston-globe-nicolo-swampscott.webp"
+        }
+      },
+      {
+        "player": "Hogle",
+        "stats": {
+          "extraPoints": 2,
+          "points": 2
+        },
+        "source": {
+          "label": "Boston Globe game report",
+          "url": "photos/1948-boston-globe-nicolo-swampscott.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1949,
+    "opponent": "Chelsea",
+    "performances": [
+      {
+        "player": "Salvatore “Sardi” Nicolo",
+        "stats": {
+          "points": 18
+        },
+        "source": {
+          "label": "Newspaper game report",
+          "url": "sources/1949-chelsea.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1949,
+    "opponent": "Lynn English",
+    "performances": [
+      {
+        "player": "Salvatore “Sardi” Nicolo",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "puntReturnTouchdowns": 1,
+          "points": 14
+        },
+        "source": {
+          "label": "Newspaper game report",
+          "url": "sources/1949-lynn-english.webp"
+        }
+      },
+      {
+        "player": "Richie Nicolo",
+        "stats": {
+          "passingTouchdowns": 1
+        },
+        "source": {
+          "label": "Newspaper game report",
+          "url": "sources/1949-lynn-english.webp"
+        }
+      },
+      {
+        "player": "Fred Quinlan",
+        "stats": {
+          "receivingTouchdowns": 1
+        },
+        "source": {
+          "label": "Newspaper game report",
+          "url": "sources/1949-lynn-english.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1949,
+    "opponent": "Marblehead",
+    "performances": [
+      {
+        "player": "Jim Marano",
+        "stats": {
+          "interceptions": 4,
+          "defensiveTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "1950 Tontoquonian game account",
+          "url": "photos/contributed-2608.webp"
+        }
+      },
+      {
+        "player": "Salvatore “Sardi” Nicolo",
+        "stats": {
+          "rushingTouchdowns": 1
+        },
+        "source": {
+          "label": "1950 Tontoquonian game account",
+          "url": "photos/contributed-2608.webp"
+        }
+      },
+      {
+        "player": "Bud DeMaci",
+        "stats": {
+          "fumbleRecoveries": 1
+        },
+        "source": {
+          "label": "1950 Tontoquonian game account",
+          "url": "photos/contributed-2608.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1949,
+    "opponent": "Peabody",
+    "performances": [
+      {
+        "player": "Richie Nicolo",
+        "stats": {
+          "passingTouchdowns": 2
+        },
+        "source": {
+          "label": "Thanksgiving newspaper game report",
+          "url": "sources/1949-peabody.webp"
+        }
+      },
+      {
+        "player": "Charlie Woodell",
+        "stats": {
+          "receivingTouchdowns": 2
+        },
+        "source": {
+          "label": "Thanksgiving newspaper game report",
+          "url": "sources/1949-peabody.webp"
+        }
+      },
+      {
+        "player": "Salvatore “Sardi” Nicolo",
+        "stats": {
+          "rushingTouchdowns": 2
+        },
+        "source": {
+          "label": "Thanksgiving newspaper game report",
+          "url": "sources/1949-peabody.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1949,
+    "opponent": "Revere",
+    "performances": [
+      {
+        "player": "Ken Richards",
+        "stats": {
+          "fumbleRecoveries": 1,
+          "defensiveTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Newspaper scoring summary",
+          "url": "sources/1949-revere.webp"
+        }
+      },
+      {
+        "player": "Richie Nicolo",
+        "stats": {
+          "passingTouchdowns": 1
+        },
+        "source": {
+          "label": "Newspaper scoring summary",
+          "url": "sources/1949-revere.webp"
+        }
+      },
+      {
+        "player": "Charlie Woodell",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Newspaper scoring summary",
+          "url": "sources/1949-revere.webp"
+        }
+      },
+      {
+        "player": "Fred Quinlan",
+        "stats": {
+          "points": 18
+        },
+        "source": {
+          "label": "Newspaper scoring summary",
+          "url": "sources/1949-revere.webp"
+        }
+      },
+      {
+        "player": "Salvatore “Sardi” Nicolo",
+        "stats": {
+          "points": 12
+        },
+        "source": {
+          "label": "Newspaper scoring summary",
+          "url": "sources/1949-revere.webp"
+        }
+      },
+      {
+        "player": "Tony Serino",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Newspaper scoring summary",
+          "url": "sources/1949-revere.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1949,
+    "opponent": "Swampscott",
+    "performances": [
+      {
+        "player": "Richie Nicolo",
+        "stats": {
+          "rushingTouchdowns": 2,
+          "points": 12
+        },
+        "source": {
+          "label": "Newspaper game report",
+          "url": "sources/1949-swampscott.webp"
+        }
+      },
+      {
+        "player": "Fred Quinlan",
+        "stats": {
+          "rushingTouchdowns": 2,
+          "points": 12
+        },
+        "source": {
+          "label": "Newspaper game report",
+          "url": "sources/1949-swampscott.webp"
+        }
+      },
+      {
+        "player": "Leo Kane",
+        "stats": {
+          "extraPoints": 4,
+          "points": 4
+        },
+        "source": {
+          "label": "Newspaper game report",
+          "url": "sources/1949-swampscott.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1949,
+    "opponent": "Weymouth",
+    "performances": [
+      {
+        "player": "Richie Nicolo",
+        "stats": {
+          "passingTouchdowns": 1
+        },
+        "source": {
+          "label": "Boston Globe Exchange Bowl box score",
+          "url": "sources/1949-weymouth-continuation.webp"
+        }
+      },
+      {
+        "player": "Salvatore “Sardi” Nicolo",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "interceptions": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Boston Globe Exchange Bowl box score",
+          "url": "sources/1949-weymouth-continuation.webp"
+        }
+      },
+      {
+        "player": "Leo Kane",
+        "stats": {
+          "extraPoints": 1,
+          "points": 1
+        },
+        "source": {
+          "label": "Boston Globe Exchange Bowl box score",
+          "url": "sources/1949-weymouth-continuation.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1950,
+    "opponent": "Brockton",
+    "performances": [
+      {
+        "player": "Richie Nicolo",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "passingTouchdowns": 2,
+          "interceptions": 1,
+          "defensiveTouchdowns": 1,
+          "points": 12
+        },
+        "source": {
+          "label": "Boston Globe Exchange Bowl box score",
+          "url": "sources/1950-exchange-bowl.webp"
+        }
+      },
+      {
+        "player": "Charlie Woodell",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Boston Globe Exchange Bowl box score",
+          "url": "sources/1950-exchange-bowl.webp"
+        }
+      },
+      {
+        "player": "Ted Frederick",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Boston Globe Exchange Bowl box score",
+          "url": "sources/1950-exchange-bowl.webp"
+        }
+      },
+      {
+        "player": "Leo Kane",
+        "stats": {
+          "extraPoints": 4,
+          "points": 4
+        },
+        "source": {
+          "label": "Boston Globe Exchange Bowl box score",
+          "url": "sources/1950-exchange-bowl.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1950,
+    "opponent": "Brookline",
+    "performances": [
+      {
+        "player": "Jim Driscoll",
+        "stats": {
+          "passingTouchdowns": 2
+        },
+        "source": {
+          "label": "Boston Globe box score",
+          "url": "sources/1950-brookline-box.webp"
+        }
+      },
+      {
+        "player": "Charlie Woodell",
+        "stats": {
+          "receivingTouchdowns": 2,
+          "points": 12
+        },
+        "source": {
+          "label": "Boston Globe box score",
+          "url": "sources/1950-brookline-box.webp"
+        }
+      },
+      {
+        "player": "Art Jolly",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Boston Globe box score",
+          "url": "sources/1950-brookline-box.webp"
+        }
+      },
+      {
+        "player": "Ted Frederick",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Boston Globe box score",
+          "url": "sources/1950-brookline-box.webp"
+        }
+      },
+      {
+        "player": "Dick Rumson",
+        "stats": {
+          "fumbleRecoveries": 1
+        },
+        "source": {
+          "label": "Boston Globe box score",
+          "url": "sources/1950-brookline-box.webp"
+        }
+      },
+      {
+        "player": "Leo Kane",
+        "stats": {
+          "extraPoints": 1,
+          "points": 1
+        },
+        "source": {
+          "label": "Boston Globe box score",
+          "url": "sources/1950-brookline-box.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1950,
+    "opponent": "Chelsea",
+    "performances": [
+      {
+        "player": "Richie Nicolo",
+        "stats": {
+          "rushingTouchdowns": 2,
+          "passingTouchdowns": 1,
+          "points": 12
+        },
+        "source": {
+          "label": "1951 Tontoquonian and Boston Globe game report",
+          "url": "photos/contributed-2613.webp"
+        }
+      },
+      {
+        "player": "Tony Serino",
+        "stats": {
+          "rushingTouchdowns": 2,
+          "points": 12
+        },
+        "source": {
+          "label": "1951 Tontoquonian and Boston Globe game report",
+          "url": "photos/contributed-2613.webp"
+        }
+      },
+      {
+        "player": "Charlie Woodell",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "1951 Tontoquonian and Boston Globe game report",
+          "url": "photos/contributed-2613.webp"
+        }
+      },
+      {
+        "player": "Leo Kane",
+        "stats": {
+          "otherSpecialTeamsTouchdowns": 1,
+          "extraPoints": 5,
+          "points": 11
+        },
+        "source": {
+          "label": "1951 Tontoquonian and Boston Globe game report",
+          "url": "photos/contributed-2613.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1950,
+    "opponent": "Lynn English",
+    "performances": [
+      {
+        "player": "Jim Driscoll",
+        "stats": {
+          "rushingTouchdowns": 3,
+          "points": 18
+        },
+        "source": {
+          "label": "Boston Globe game report",
+          "url": "sources/1950-lynn-english.webp"
+        }
+      },
+      {
+        "player": "Jim Marano",
+        "stats": {
+          "interceptions": 1,
+          "defensiveTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Boston Globe game report",
+          "url": "sources/1950-lynn-english.webp"
+        }
+      },
+      {
+        "player": "Charlie Murphy",
+        "stats": {
+          "fumbleRecoveries": 1
+        },
+        "source": {
+          "label": "Boston Globe game report",
+          "url": "sources/1950-lynn-english.webp"
+        }
+      },
+      {
+        "player": "Richie Nicolo",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Boston Globe game report",
+          "url": "sources/1950-lynn-english.webp"
+        }
+      },
+      {
+        "player": "Leo Kane",
+        "stats": {
+          "otherSpecialTeamsTouchdowns": 1
+        },
+        "source": {
+          "label": "Boston Globe game report",
+          "url": "sources/1950-lynn-english.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1950,
+    "opponent": "Marblehead",
+    "performances": [
+      {
+        "player": "Richie Nicolo",
+        "stats": {
+          "completions": 7,
+          "passingTouchdowns": 2
+        },
+        "source": {
+          "label": "Boston Globe game report",
+          "url": "sources/1950-marblehead.webp"
+        }
+      },
+      {
+        "player": "Charlie Woodell",
+        "stats": {
+          "receivingTouchdowns": 2,
+          "points": 12
+        },
+        "source": {
+          "label": "Boston Globe game report",
+          "url": "sources/1950-marblehead.webp"
+        }
+      },
+      {
+        "player": "Ed McIntire",
+        "stats": {
+          "interceptions": 1
+        },
+        "source": {
+          "label": "Boston Globe game report",
+          "url": "sources/1950-marblehead.webp"
+        }
+      },
+      {
+        "player": "Leo Kane",
+        "stats": {
+          "extraPoints": 2,
+          "points": 2
+        },
+        "source": {
+          "label": "Boston Globe game report",
+          "url": "sources/1950-marblehead.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1950,
+    "opponent": "Peabody",
+    "performances": [
+      {
+        "player": "Charlie Woodell",
+        "stats": {
+          "points": 12
+        },
+        "source": {
+          "label": "Boston Globe Thanksgiving box score",
+          "url": "sources/1950-peabody.webp"
+        }
+      },
+      {
+        "player": "Leo Kane",
+        "stats": {
+          "extraPoints": 5,
+          "points": 5
+        },
+        "source": {
+          "label": "Boston Globe Thanksgiving box score",
+          "url": "sources/1950-peabody.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1950,
+    "opponent": "Revere",
+    "performances": [
+      {
+        "player": "Jim Driscoll",
+        "stats": {
+          "rushingTouchdowns": 2,
+          "points": 12
+        },
+        "source": {
+          "label": "Boston Globe game report and box score",
+          "url": "sources/1950-revere.webp"
+        }
+      },
+      {
+        "player": "Richie Nicolo",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Boston Globe game report and box score",
+          "url": "sources/1950-revere.webp"
+        }
+      },
+      {
+        "player": "Tony Serino",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Boston Globe game report and box score",
+          "url": "sources/1950-revere.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1950,
+    "opponent": "Salem",
+    "performances": [
+      {
+        "player": "Charlie Woodell",
+        "stats": {
+          "points": 24
+        },
+        "source": {
+          "label": "Boston Globe game report and 1951 yearbook",
+          "url": "sources/1950-salem.webp"
+        }
+      },
+      {
+        "player": "Richie Nicolo",
+        "stats": {
+          "passingTouchdowns": 3
+        },
+        "source": {
+          "label": "Boston Globe game report and 1951 yearbook",
+          "url": "sources/1950-salem.webp"
+        }
+      },
+      {
+        "player": "Leo Kane",
+        "stats": {
+          "extraPoints": 5,
+          "points": 5
+        },
+        "source": {
+          "label": "Boston Globe game report and 1951 yearbook",
+          "url": "sources/1950-salem.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1953,
+    "opponent": "Beverly",
+    "performances": [
+      {
+        "player": "Bob Piwowarski",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Tontoquonian game account",
+          "url": "photos/team1953-2761.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1953,
+    "opponent": "Peabody",
+    "performances": [
+      {
+        "player": "Bill MacNeill",
+        "stats": {
+          "rushingTouchdowns": 2,
+          "points": 12
+        },
+        "source": {
+          "label": "Thanksgiving scoring summary",
+          "url": "photos/1953-peabody-thanksgiving.webp"
+        }
+      },
+      {
+        "player": "Charlie Lawrence",
+        "stats": {
+          "points": 12
+        },
+        "source": {
+          "label": "Thanksgiving scoring summary",
+          "url": "photos/1953-peabody-thanksgiving.webp"
+        }
+      },
+      {
+        "player": "Bill Whittredge",
+        "stats": {
+          "points": 6
+        },
+        "source": {
+          "label": "Thanksgiving scoring summary",
+          "url": "photos/1953-peabody-thanksgiving.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1959,
+    "opponent": "Peabody",
+    "performances": [
+      {
+        "player": "Dave Mathews",
+        "stats": {
+          "passingTouchdowns": 1,
+          "points": 2
+        },
+        "source": {
+          "label": "Boston Globe Thanksgiving report",
+          "url": "photos/1959-boston-globe-saugus-peabody-thanksgiving.webp"
+        }
+      },
+      {
+        "player": "Frank Bucchiere",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Boston Globe Thanksgiving report",
+          "url": "photos/1959-boston-globe-saugus-peabody-thanksgiving.webp"
+        }
+      },
+      {
+        "player": "Dick Burt",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Boston Globe Thanksgiving report",
+          "url": "photos/1959-boston-globe-saugus-peabody-thanksgiving.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1964,
+    "opponent": "Lynn English",
+    "performances": [
+      {
+        "player": "Ron Barressi",
+        "stats": {
+          "interceptions": 1,
+          "receivingTouchdowns": 1
+        },
+        "source": {
+          "label": "Newspaper game account summarized in Memorable Games"
+        }
+      },
+      {
+        "player": "Chris Serino",
+        "stats": {
+          "passingTouchdowns": 1
+        },
+        "source": {
+          "label": "Newspaper game account summarized in Memorable Games"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1965,
+    "opponent": "Peabody",
+    "performances": [
+      {
+        "player": "Chris Serino",
+        "stats": {
+          "completions": 12,
+          "passingYards": 103
+        },
+        "source": {
+          "label": "Daily Evening Item Thanksgiving retrospective",
+          "url": "photos/thanksgiving-IMG_3288.webp"
+        }
+      },
+      {
+        "player": "Mike Kimball",
+        "stats": {
+          "rushingYards": 120,
+          "rushingTouchdowns": 3,
+          "points": 18
+        },
+        "source": {
+          "label": "Daily Evening Item Thanksgiving retrospective",
+          "url": "photos/thanksgiving-IMG_3288.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1966,
+    "opponent": "Boston College High",
+    "performances": [
+      {
+        "player": "Edward Maguire",
+        "stats": {
+          "rushingYards": 150,
+          "points": 12
+        },
+        "source": {
+          "label": "Boston Globe game report and Class A roundup"
+        }
+      },
+      {
+        "player": "Mike Kimball",
+        "stats": {
+          "rushingTouchdowns": 1
+        },
+        "source": {
+          "label": "Boston Globe game report and Class A roundup"
+        }
+      },
+      {
+        "player": "Don Murray",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "fumbleRecoveries": 1,
+          "defensiveTouchdowns": 1,
+          "points": 12
+        },
+        "source": {
+          "label": "Boston Globe game report and Class A roundup"
+        }
+      },
+      {
+        "player": "Chris Serino",
+        "stats": {
+          "passingTouchdowns": 1
+        },
+        "source": {
+          "label": "Boston Globe game report and Class A roundup"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1966,
+    "opponent": "Marblehead",
+    "performances": [
+      {
+        "player": "Al Thurell",
+        "stats": {
+          "interceptions": 1,
+          "defensiveTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Boston Sunday Globe, Oct. 16, 1966, pp. 63 and 65"
+        }
+      },
+      {
+        "player": "Jim Paolini",
+        "stats": {
+          "interceptions": 1,
+          "rushingTouchdowns": 1
+        },
+        "source": {
+          "label": "Boston Sunday Globe, Oct. 16, 1966, pp. 63 and 65"
+        }
+      },
+      {
+        "player": "Edward Maguire",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Boston Sunday Globe, Oct. 16, 1966, pp. 63 and 65"
+        }
+      },
+      {
+        "player": "Chuck Shipulski",
+        "stats": {
+          "passingTouchdowns": 1
+        },
+        "source": {
+          "label": "Boston Sunday Globe, Oct. 16, 1966, pp. 63 and 65"
+        }
+      },
+      {
+        "player": "Chris Serino",
+        "stats": {
+          "receivingTouchdowns": 1
+        },
+        "source": {
+          "label": "Boston Sunday Globe, Oct. 16, 1966, pp. 63 and 65"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1966,
+    "opponent": "Peabody",
+    "performances": [
+      {
+        "player": "Mike Kimball",
+        "stats": {
+          "rushingTouchdowns": 2,
+          "points": 12
+        },
+        "source": {
+          "label": "Daily Evening Item rivalry retrospective",
+          "url": "photos/gallery-2849.webp"
+        }
+      },
+      {
+        "player": "Jim Paolini",
+        "stats": {
+          "kickoffReturnTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Daily Evening Item rivalry retrospective",
+          "url": "photos/gallery-2849.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1968,
+    "opponent": "Peabody",
+    "performances": [
+      {
+        "player": "Bob Osgood",
+        "stats": {
+          "completions": 5,
+          "passingYards": 200
+        },
+        "source": {
+          "label": "Daily Evening Item Thanksgiving retrospective",
+          "url": "photos/thanksgiving-IMG_3288.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1969,
+    "opponent": "Beverly",
+    "performances": [
+      {
+        "player": "John Richard",
+        "stats": {
+          "rushingYards": 115
+        },
+        "source": {
+          "label": "Boston Globe game report summarized in the 1969 season notes"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1969,
+    "opponent": "Boston College High",
+    "performances": [
+      {
+        "player": "Dan Heaney",
+        "stats": {
+          "rushingTouchdowns": 2,
+          "points": 12
+        },
+        "source": {
+          "label": "Boston Sunday Globe, Sept. 28, 1969, p. 79"
+        }
+      },
+      {
+        "player": "John Richard",
+        "stats": {
+          "rushingYards": 128,
+          "rushingTouchdowns": 2,
+          "points": 12
+        },
+        "source": {
+          "label": "Boston Sunday Globe, Sept. 28, 1969, p. 79"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1969,
+    "opponent": "Newburyport",
+    "performances": [
+      {
+        "player": "Bob Osgood",
+        "stats": {
+          "completions": 6,
+          "passingYards": 259,
+          "passingTouchdowns": 3
+        },
+        "source": {
+          "label": "Boston Sunday Globe, Oct. 26, 1969, p. 94"
+        }
+      },
+      {
+        "player": "John Richard",
+        "stats": {
+          "points": 18
+        },
+        "source": {
+          "label": "Boston Sunday Globe, Oct. 26, 1969, p. 94"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1969,
+    "opponent": "Woburn",
+    "performances": [
+      {
+        "player": "Richard Conti",
+        "stats": {
+          "fieldGoals": 1,
+          "points": 3
+        },
+        "source": {
+          "label": "Boston Globe game report summarized in the 1969 season notes"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1973,
+    "opponent": "Danvers",
+    "performances": [
+      {
+        "player": "Richie Serino",
+        "stats": {
+          "completions": 13,
+          "passingYards": 122,
+          "rushingTouchdowns": 2,
+          "points": 12
+        },
+        "source": {
+          "label": "Daily Item game report",
+          "url": "photos/1973-saugus-danvers-comeback.webp"
+        }
+      },
+      {
+        "player": "Steve Gannon",
+        "stats": {
+          "sacks": 3
+        },
+        "source": {
+          "label": "Daily Item game report",
+          "url": "photos/1973-saugus-danvers-comeback.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1975,
+    "opponent": "Beverly",
+    "performances": [
+      {
+        "player": "John Nicolo",
+        "stats": {
+          "rushingYards": 175,
+          "rushingTouchdowns": 2
+        },
+        "source": {
+          "label": "Newspaper game roundup",
+          "url": "sources/1975-beverly-roundup.webp"
+        }
+      },
+      {
+        "player": "Frank Scuzzarella",
+        "stats": {
+          "receivingTouchdowns": 1
+        },
+        "source": {
+          "label": "Newspaper game roundup",
+          "url": "sources/1975-beverly-roundup.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1975,
+    "opponent": "Danvers",
+    "performances": [
+      {
+        "player": "John Nicolo",
+        "stats": {
+          "rushingYards": 160,
+          "rushingTouchdowns": 2,
+          "passingTouchdowns": 1,
+          "fieldGoals": 1
+        },
+        "source": {
+          "label": "Newspaper scoring summary and game report",
+          "url": "sources/1975-danvers-scoring.webp"
+        }
+      },
+      {
+        "player": "Frank Scuzzarella",
+        "stats": {
+          "receivingTouchdowns": 1
+        },
+        "source": {
+          "label": "Newspaper scoring summary and game report",
+          "url": "sources/1975-danvers-scoring.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1975,
+    "opponent": "Gloucester",
+    "performances": [
+      {
+        "player": "John Nicolo",
+        "stats": {
+          "rushingTouchdowns": 3,
+          "extraPoints": 1,
+          "points": 19
+        },
+        "source": {
+          "label": "Newspaper game roundup",
+          "url": "sources/1975-gloucester-roundup.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1975,
+    "opponent": "Lynn Classical",
+    "performances": [
+      {
+        "player": "Jay LeBranti",
+        "stats": {
+          "passingTouchdowns": 2
+        },
+        "source": {
+          "label": "Newspaper scoring summary",
+          "url": "sources/1975-lynn-classical-scoring.webp"
+        }
+      },
+      {
+        "player": "Frank Scuzzarella",
+        "stats": {
+          "receivingTouchdowns": 2,
+          "points": 12
+        },
+        "source": {
+          "label": "Newspaper scoring summary",
+          "url": "sources/1975-lynn-classical-scoring.webp"
+        }
+      },
+      {
+        "player": "John Nicolo",
+        "stats": {
+          "rushingTouchdowns": 1
+        },
+        "source": {
+          "label": "Newspaper scoring summary",
+          "url": "sources/1975-lynn-classical-scoring.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1975,
+    "opponent": "Lynn English",
+    "performances": [
+      {
+        "player": "John Nicolo",
+        "stats": {
+          "rushingTouchdowns": 2
+        },
+        "source": {
+          "label": "Newspaper scoring summary",
+          "url": "sources/1975-lynn-english-scoring.webp"
+        }
+      },
+      {
+        "player": "Tom Heaney",
+        "stats": {
+          "rushingTouchdowns": 2
+        },
+        "source": {
+          "label": "Newspaper scoring summary",
+          "url": "sources/1975-lynn-english-scoring.webp"
+        }
+      },
+      {
+        "player": "Steve Gannon",
+        "stats": {
+          "rushingTouchdowns": 2
+        },
+        "source": {
+          "label": "Newspaper scoring summary",
+          "url": "sources/1975-lynn-english-scoring.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1975,
+    "opponent": "Marblehead",
+    "performances": [
+      {
+        "player": "John Nicolo",
+        "stats": {
+          "rushingYards": 109,
+          "rushingTouchdowns": 2
+        },
+        "source": {
+          "label": "Newspaper scoring summary and game report",
+          "url": "sources/1975-marblehead-scoring.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1975,
+    "opponent": "Salem",
+    "performances": [
+      {
+        "player": "John Nicolo",
+        "stats": {
+          "rushingYards": 134,
+          "rushingTouchdowns": 1,
+          "extraPoints": 1,
+          "points": 7
+        },
+        "source": {
+          "label": "Daily Item game report and scoring summary",
+          "url": "sources/1975-salem-scoring.webp"
+        }
+      },
+      {
+        "player": "Jay LeBranti",
+        "stats": {
+          "passingTouchdowns": 1
+        },
+        "source": {
+          "label": "Daily Item game report and scoring summary",
+          "url": "sources/1975-salem-scoring.webp"
+        }
+      },
+      {
+        "player": "Frank Scuzzarella",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Daily Item game report and scoring summary",
+          "url": "sources/1975-salem-scoring.webp"
+        }
+      },
+      {
+        "player": "Tom Heaney",
+        "stats": {
+          "points": 2
+        },
+        "source": {
+          "label": "Daily Item game report and scoring summary",
+          "url": "sources/1975-salem-scoring.webp"
+        }
+      },
+      {
+        "player": "Neil Connaughton",
+        "stats": {
+          "sacks": 1
+        },
+        "source": {
+          "label": "Daily Item game report and scoring summary",
+          "url": "sources/1975-salem-scoring.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1975,
+    "opponent": "Swampscott",
+    "performances": [
+      {
+        "player": "Tom Heaney",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Newspaper scoring summary",
+          "url": "sources/1975-swampscott-scoring.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1975,
+    "opponent": "Winthrop",
+    "performances": [
+      {
+        "player": "John Nicolo",
+        "stats": {
+          "rushingYards": 117,
+          "rushingTouchdowns": 1,
+          "passingTouchdowns": 2,
+          "extraPoints": 3,
+          "points": 9,
+          "interceptions": 1
+        },
+        "source": {
+          "label": "Newspaper scoring summary and game report",
+          "url": "sources/1975-winthrop-scoring.webp"
+        }
+      },
+      {
+        "player": "Dan Hashem",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Newspaper scoring summary and game report",
+          "url": "sources/1975-winthrop-scoring.webp"
+        }
+      },
+      {
+        "player": "Frank Scuzzarella",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Newspaper scoring summary and game report",
+          "url": "sources/1975-winthrop-scoring.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1977,
+    "opponent": "Beverly",
+    "performances": [
+      {
+        "player": "George Nicolo",
+        "stats": {
+          "passingTouchdowns": 4
+        },
+        "source": {
+          "label": "Newspaper scoring summary in the 1977 season notes"
+        }
+      },
+      {
+        "player": "John Coffey",
+        "stats": {
+          "receivingTouchdowns": 2,
+          "points": 12
+        },
+        "source": {
+          "label": "Newspaper scoring summary in the 1977 season notes"
+        }
+      },
+      {
+        "player": "Frank Serino",
+        "stats": {
+          "receivingTouchdowns": 2,
+          "points": 12
+        },
+        "source": {
+          "label": "Newspaper scoring summary in the 1977 season notes"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1977,
+    "opponent": "Danvers",
+    "performances": [
+      {
+        "player": "Paul Nigro",
+        "stats": {
+          "rushingTouchdowns": 2,
+          "receivingTouchdowns": 1,
+          "points": 18
+        },
+        "source": {
+          "label": "Newspaper scoring summary in the 1977 season notes"
+        }
+      },
+      {
+        "player": "George Nicolo",
+        "stats": {
+          "passingTouchdowns": 1
+        },
+        "source": {
+          "label": "Newspaper scoring summary in the 1977 season notes"
+        }
+      },
+      {
+        "player": "John Coffey",
+        "stats": {
+          "passingTouchdowns": 1
+        },
+        "source": {
+          "label": "Newspaper scoring summary in the 1977 season notes"
+        }
+      },
+      {
+        "player": "Tim Fawcett",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Newspaper scoring summary in the 1977 season notes"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1977,
+    "opponent": "Lynn Classical",
+    "performances": [
+      {
+        "player": "George Nicolo",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "passingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Boston Globe game report, “Saugus jolts L. Classical”"
+        }
+      },
+      {
+        "player": "Frank Serino",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Boston Globe game report, “Saugus jolts L. Classical”"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1977,
+    "opponent": "Lynn English",
+    "performances": [
+      {
+        "player": "John Coffey",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "receivingTouchdowns": 1,
+          "points": 12
+        },
+        "source": {
+          "label": "Newspaper scoring summary in the 1977 season notes"
+        }
+      },
+      {
+        "player": "Paul Nigro",
+        "stats": {
+          "kickoffReturnTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Newspaper scoring summary in the 1977 season notes"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1977,
+    "opponent": "Marblehead",
+    "performances": [
+      {
+        "player": "John Coffey",
+        "stats": {
+          "receivingTouchdowns": 3,
+          "points": 18
+        },
+        "source": {
+          "label": "Newspaper scoring summary in the 1977 season notes"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1977,
+    "opponent": "Peabody",
+    "performances": [
+      {
+        "player": "Frank Serino",
+        "stats": {
+          "receptions": 6,
+          "receivingYards": 116,
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Daily Evening Item Thanksgiving report",
+          "url": "photos/1977-item-sachems-win-peabody.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1977,
+    "opponent": "Swampscott",
+    "performances": [
+      {
+        "player": "Frank Serino",
+        "stats": {
+          "receptions": 5,
+          "receivingYards": 58,
+          "receivingTouchdowns": 3,
+          "points": 18
+        },
+        "source": {
+          "label": "Boston Globe game report and Division 2 weekly honors"
+        }
+      },
+      {
+        "player": "George Nicolo",
+        "stats": {
+          "passingTouchdowns": 3
+        },
+        "source": {
+          "label": "Boston Globe game report and Division 2 weekly honors"
+        }
+      },
+      {
+        "player": "Dan Hashem",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Boston Globe game report and Division 2 weekly honors"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1978,
+    "opponent": "Beverly",
+    "performances": [
+      {
+        "player": "Don Trainor",
+        "stats": {
+          "tackles": 8
+        },
+        "source": {
+          "label": "Newspaper game account summarized in the 1978 season notes"
+        },
+        "note": "Eight unassisted tackles."
+      }
+    ]
+  },
+  {
+    "season": 1978,
+    "opponent": "Lynn English",
+    "performances": [
+      {
+        "player": "Paul Nigro",
+        "stats": {
+          "rushingYards": 271,
+          "rushingTouchdowns": 2,
+          "receivingYards": 83,
+          "receivingTouchdowns": 1,
+          "totalYards": 354,
+          "points": 18
+        },
+        "source": {
+          "label": "Boston Globe game report",
+          "url": "photos/1978-globe-nigro-peach-lynn-english.webp"
+        },
+        "note": "The Daily Evening Item reported 234 rushing yards on seven carries. The 354 figure is yards from scrimmage using the Globe numbers."
+      },
+      {
+        "player": "Steve Peach",
+        "stats": {
+          "completions": 5,
+          "passingYards": 241,
+          "passingTouchdowns": 4,
+          "extraPoints": 4,
+          "points": 4
+        },
+        "source": {
+          "label": "Boston Globe game report",
+          "url": "photos/1978-globe-nigro-peach-lynn-english.webp"
+        }
+      },
+      {
+        "player": "Don Trainor",
+        "stats": {
+          "interceptions": 1,
+          "defensiveTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Daily Evening Item box score"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1978,
+    "opponent": "Peabody",
+    "performances": [
+      {
+        "player": "Paul Nigro",
+        "stats": {
+          "rushingYards": 165,
+          "points": 18
+        },
+        "source": {
+          "label": "Daily Evening Item Thanksgiving retrospective",
+          "url": "photos/thanksgiving-IMG_3288.webp"
+        }
+      },
+      {
+        "player": "Steve Peach",
+        "stats": {
+          "passingTouchdowns": 1,
+          "fieldGoals": 1,
+          "extraPoints": 3,
+          "points": 6
+        },
+        "source": {
+          "label": "Daily Evening Item Thanksgiving retrospective",
+          "url": "photos/thanksgiving-IMG_3288.webp"
+        }
+      },
+      {
+        "player": "John Rouleau",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Daily Evening Item Thanksgiving retrospective",
+          "url": "photos/thanksgiving-IMG_3288.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1978,
+    "opponent": "Winthrop",
+    "performances": [
+      {
+        "player": "Paul Nigro",
+        "stats": {
+          "rushingYards": 152,
+          "kickoffReturnTouchdowns": 1,
+          "points": 18
+        },
+        "source": {
+          "label": "Tontoquonian season review and opening game coverage",
+          "url": "photos/replacement-1978-1-oct29.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1979,
+    "opponent": "Lynn Classical",
+    "performances": [
+      {
+        "player": "Steve Peach",
+        "stats": {
+          "passingYards": 245,
+          "passingTouchdowns": 2,
+          "rushingTouchdowns": 2,
+          "extraPoints": 1,
+          "points": 13
+        },
+        "source": {
+          "label": "Boston Globe game report",
+          "url": "photos/1979-saugus-upsets-lynn-classical.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1980,
+    "opponent": "Lynn English",
+    "performances": [
+      {
+        "player": "Greg Nickolas",
+        "stats": {
+          "tackles": 12,
+          "sacks": 2,
+          "fumbleRecoveries": 1
+        },
+        "source": {
+          "label": "Division 2 weekly defense honors",
+          "url": "documents/1980-lynn-english-division-2-defense.webp"
+        },
+        "note": "12 unassisted tackles."
+      },
+      {
+        "player": "Art Polimeno",
+        "stats": {
+          "tackles": 18
+        },
+        "source": {
+          "label": "Division 2 weekly defense honors",
+          "url": "documents/1980-lynn-english-division-2-defense.webp"
+        },
+        "note": "18 unassisted tackles. Also forced a fumble."
+      },
+      {
+        "player": "Steve Peach",
+        "stats": {
+          "passingTouchdowns": 1,
+          "rushingTouchdowns": 1
+        },
+        "source": {
+          "label": "Northeastern Conference game roundup",
+          "url": "documents/1980-saugus-lynn-english-roundup.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1980,
+    "opponent": "Peabody",
+    "performances": [
+      {
+        "player": "Steve Peach",
+        "stats": {
+          "completions": 5,
+          "passingYards": 100,
+          "passingTouchdowns": 2,
+          "interceptions": 1,
+          "defensiveTouchdowns": 1
+        },
+        "source": {
+          "label": "Daily Evening Item Thanksgiving retrospective",
+          "url": "photos/thanksgiving-IMG_3288.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1982,
+    "opponent": "Danvers",
+    "performances": [
+      {
+        "player": "Steve Fauci",
+        "stats": {
+          "passingYards": 98,
+          "rushingYards": 82,
+          "passingTouchdowns": 2,
+          "totalYards": 180
+        },
+        "source": {
+          "label": "Game report summarized in Memorable Games"
+        },
+        "note": "Combined passing and rushing yards."
+      },
+      {
+        "player": "Mike Watts",
+        "stats": {
+          "interceptions": 1,
+          "fumbleRecoveries": 1
+        },
+        "source": {
+          "label": "Game report summarized in Memorable Games"
+        }
+      },
+      {
+        "player": "Kevin Pelley",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Game report summarized in Memorable Games"
+        }
+      },
+      {
+        "player": "Sean Hartigan",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Game report summarized in Memorable Games"
+        }
+      },
+      {
+        "player": "Tom Hodd",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Game report summarized in Memorable Games"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1984,
+    "opponent": "Peabody",
+    "performances": [
+      {
+        "player": "Lynn Serino",
+        "stats": {
+          "fieldGoals": 1
+        },
+        "source": {
+          "label": "Daily Evening Item Thanksgiving retrospective",
+          "url": "photos/thanksgiving-IMG_4048.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1984,
+    "opponent": "Winthrop",
+    "performances": [
+      {
+        "player": "Jack Cottam",
+        "stats": {
+          "rushingTouchdowns": 2,
+          "points": 12
+        },
+        "source": {
+          "label": "Boston Globe game report",
+          "url": "photos/1984-globe-saugus-ends-winthrop-streak.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1986,
+    "opponent": "Danvers",
+    "performances": [
+      {
+        "player": "Darren McCullough",
+        "stats": {
+          "rushingYards": 229,
+          "rushingTouchdowns": 4,
+          "points": 24,
+          "tackles": 16,
+          "sacks": 2
+        },
+        "source": {
+          "label": "Division 2 weekly offense honors and game report",
+          "url": "documents/1986-10-04-darren-mccullough-division-2-offense.png"
+        },
+        "note": "16 unassisted tackles. The season-end Item profile reports 225 rushing yards."
+      }
+    ]
+  },
+  {
+    "season": 1986,
+    "opponent": "Lynn English",
+    "performances": [
+      {
+        "player": "Darren McCullough",
+        "stats": {
+          "rushingYards": 132,
+          "rushingTouchdowns": 2,
+          "points": 12
+        },
+        "source": {
+          "label": "Newspaper game roundup",
+          "url": "documents/1986-saugus-lynn-english-game-report.jpeg"
+        }
+      },
+      {
+        "player": "Joe Barressi",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "passingTouchdowns": 1
+        },
+        "source": {
+          "label": "Newspaper game roundup",
+          "url": "documents/1986-saugus-lynn-english-game-report.jpeg"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1986,
+    "opponent": "Peabody",
+    "performances": [
+      {
+        "player": "Darren McCullough",
+        "stats": {
+          "rushingYards": 53
+        },
+        "source": {
+          "label": "Boston Globe Thanksgiving game report",
+          "url": "documents/1986-globe-saugus-peabody-thanksgiving.jpeg"
+        }
+      },
+      {
+        "player": "Joe Barressi",
+        "stats": {
+          "completions": 1,
+          "passingYards": 8
+        },
+        "source": {
+          "label": "Boston Globe Thanksgiving game report",
+          "url": "documents/1986-globe-saugus-peabody-thanksgiving.jpeg"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1986,
+    "opponent": "Winthrop",
+    "performances": [
+      {
+        "player": "Darren McCullough",
+        "stats": {
+          "rushingYards": 167,
+          "rushingTouchdowns": 2,
+          "points": 12
+        },
+        "source": {
+          "label": "Newspaper game report",
+          "url": "documents/1986-saugus-winthrop-game-report.jpeg"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1987,
+    "opponent": "Peabody",
+    "performances": [
+      {
+        "player": "Joe Barressi",
+        "stats": {
+          "extraPoints": 3
+        },
+        "source": {
+          "label": "Daily Evening Item Thanksgiving retrospective",
+          "url": "photos/thanksgiving-IMG_4048.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1988,
+    "opponent": "Peabody",
+    "performances": [
+      {
+        "player": "Marc Fauci",
+        "stats": {
+          "completions": 8,
+          "passingYards": 150,
+          "rushingTouchdowns": 2,
+          "points": 12
+        },
+        "source": {
+          "label": "Saugus Advertiser game account",
+          "url": "documents/1988-sacco-saugus-peabody.webp"
+        },
+        "note": "A separate roundup credits him with one rushing touchdown."
+      },
+      {
+        "player": "Jay Migliore",
+        "stats": {
+          "rushingYards": 101,
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Saugus Advertiser game account",
+          "url": "documents/1988-sacco-saugus-peabody.webp"
+        },
+        "note": "A separate roundup credits him with two rushing touchdowns."
+      },
+      {
+        "player": "Steve Worthley",
+        "stats": {
+          "receptions": 6,
+          "receivingYards": 92,
+          "points": 2
+        },
+        "source": {
+          "label": "Saugus Advertiser game account",
+          "url": "documents/1988-sacco-saugus-peabody.webp"
+        }
+      },
+      {
+        "player": "Todd Leccese",
+        "stats": {
+          "extraPoints": 2,
+          "points": 2
+        },
+        "source": {
+          "label": "Saugus Advertiser game account",
+          "url": "documents/1988-sacco-saugus-peabody.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1990,
+    "opponent": "Beverly",
+    "performances": [
+      {
+        "player": "Ryan Magnasco",
+        "stats": {
+          "rushingYards": 182,
+          "rushingTouchdowns": 4,
+          "fumbleRecoveries": 1,
+          "points": 24
+        },
+        "source": {
+          "label": "Saugus Advertiser Hall of Fame Game account",
+          "url": "documents/1990-sacco-saugus-beverly.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1990,
+    "opponent": "Gloucester",
+    "performances": [
+      {
+        "player": "Justin Barrett",
+        "stats": {
+          "rushingYards": 157,
+          "points": 30
+        },
+        "source": {
+          "label": "Newspaper scoring summary and 1991 Tontoquonian season account"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1990,
+    "opponent": "Marblehead",
+    "performances": [
+      {
+        "player": "John Cinelli",
+        "stats": {
+          "passingTouchdowns": 3
+        },
+        "source": {
+          "label": "Newspaper scoring summary in the 1990 season notes"
+        }
+      },
+      {
+        "player": "Chris Mikulski",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Newspaper scoring summary in the 1990 season notes"
+        }
+      },
+      {
+        "player": "Bill Leahy",
+        "stats": {
+          "receivingTouchdowns": 2,
+          "points": 12
+        },
+        "source": {
+          "label": "Newspaper scoring summary in the 1990 season notes"
+        }
+      },
+      {
+        "player": "Chris Tringale",
+        "stats": {
+          "interceptions": 1,
+          "defensiveTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Newspaper scoring summary in the 1990 season notes"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1990,
+    "opponent": "Salem",
+    "performances": [
+      {
+        "player": "Dan Schena",
+        "stats": {
+          "fumbleRecoveries": 1,
+          "defensiveTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Newspaper scoring summary in the 1990 season notes"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1995,
+    "opponent": "Salem",
+    "performances": [
+      {
+        "player": "Derek Bilton",
+        "stats": {
+          "rushingTouchdowns": 2,
+          "points": 12
+        },
+        "source": {
+          "label": "Daily Evening Item game report"
+        }
+      },
+      {
+        "player": "Mike Mabee",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Daily Evening Item game report"
+        }
+      },
+      {
+        "player": "Dave Lucchesi",
+        "stats": {
+          "interceptions": 1
+        },
+        "source": {
+          "label": "Daily Evening Item game report"
+        }
+      },
+      {
+        "player": "L.J. McKanas",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Daily Evening Item game report"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1995,
+    "opponent": "Winthrop",
+    "performances": [
+      {
+        "player": "L.J. McKanas",
+        "stats": {
+          "rushingYards": 178,
+          "rushingTouchdowns": 2,
+          "interceptions": 1,
+          "points": 12
+        },
+        "source": {
+          "label": "Daily Evening Item game report",
+          "url": "photos/highlights-IMG_4046.webp"
+        }
+      },
+      {
+        "player": "Mike Mabee",
+        "stats": {
+          "passingTouchdowns": 1
+        },
+        "source": {
+          "label": "Daily Evening Item game report",
+          "url": "photos/highlights-IMG_4046.webp"
+        }
+      },
+      {
+        "player": "Derek Bilton",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "rushingTouchdowns": 1,
+          "points": 12
+        },
+        "source": {
+          "label": "Daily Evening Item game report",
+          "url": "photos/highlights-IMG_4046.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1996,
+    "opponent": "Danvers",
+    "performances": [
+      {
+        "player": "L.J. McKanas",
+        "stats": {
+          "rushingTouchdowns": 3,
+          "receivingTouchdowns": 1,
+          "points": 24
+        },
+        "source": {
+          "label": "Daily Evening Item postseason profile",
+          "url": "photos/era-IMG_3333.webp"
+        }
+      },
+      {
+        "player": "Ryan Leahy",
+        "stats": {
+          "passingTouchdowns": 1
+        },
+        "source": {
+          "label": "Daily Evening Item postseason profile",
+          "url": "photos/era-IMG_3333.webp"
+        }
+      },
+      {
+        "player": "John Plunkett",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Daily Evening Item postseason profile",
+          "url": "photos/era-IMG_3333.webp"
+        }
+      },
+      {
+        "player": "Dominic Zammit",
+        "stats": {
+          "kickoffReturnTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Daily Evening Item postseason profile",
+          "url": "photos/era-IMG_3333.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1998,
+    "opponent": "Marblehead",
+    "performances": [
+      {
+        "player": "Raphael Zammit",
+        "stats": {
+          "rushingTouchdowns": 4
+        },
+        "source": {
+          "label": "Daily Evening Item Thanksgiving preview",
+          "url": "documents/1998-item-saugus-thanksgiving-preview.webp"
+        }
+      },
+      {
+        "player": "Ryan Leahy",
+        "stats": {
+          "rushingTouchdowns": 2
+        },
+        "source": {
+          "label": "Daily Evening Item Thanksgiving preview",
+          "url": "documents/1998-item-saugus-thanksgiving-preview.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1998,
+    "opponent": "Peabody",
+    "performances": [
+      {
+        "player": "Raphael Zammit",
+        "stats": {
+          "rushingTouchdowns": 3,
+          "receivingTouchdowns": 1
+        },
+        "source": {
+          "label": "Daily Evening Item season recap and Thanksgiving scoring summary",
+          "url": "photos/IMG_3359.webp"
+        }
+      },
+      {
+        "player": "Ryan Leahy",
+        "stats": {
+          "passingTouchdowns": 2
+        },
+        "source": {
+          "label": "Daily Evening Item season recap and Thanksgiving scoring summary",
+          "url": "photos/IMG_3359.webp"
+        }
+      },
+      {
+        "player": "Mike Lush",
+        "stats": {
+          "receivingTouchdowns": 1
+        },
+        "source": {
+          "label": "Daily Evening Item season recap and Thanksgiving scoring summary",
+          "url": "photos/IMG_3359.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1998,
+    "opponent": "Winthrop",
+    "performances": [
+      {
+        "player": "Raphael Zammit",
+        "stats": {
+          "rushingTouchdowns": 5
+        },
+        "source": {
+          "label": "Daily Evening Item Thanksgiving preview",
+          "url": "documents/1998-item-saugus-thanksgiving-preview.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1999,
+    "opponent": "Methuen",
+    "performances": [
+      {
+        "player": "Kyle Sucharewicz",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Sept. 11 game report summarized in Memorable Games"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2001,
+    "opponent": "Beverly",
+    "performances": [
+      {
+        "player": "Mike Nicolo",
+        "stats": {
+          "rushingYards": 52
+        },
+        "source": {
+          "label": "Daily Item game report and weekly Top Performers"
+        }
+      },
+      {
+        "player": "Kyle Sucharewicz",
+        "stats": {
+          "passingTouchdowns": 1
+        },
+        "source": {
+          "label": "Daily Item game report and weekly Top Performers"
+        }
+      },
+      {
+        "player": "Pat Eaton",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Daily Item game report and weekly Top Performers"
+        }
+      },
+      {
+        "player": "Mark Pizzotti",
+        "stats": {
+          "interceptions": 1
+        },
+        "source": {
+          "label": "Daily Item game report and weekly Top Performers"
+        }
+      },
+      {
+        "player": "Ryan Poussard",
+        "stats": {
+          "fumbleRecoveries": 1
+        },
+        "source": {
+          "label": "Daily Item game report and weekly Top Performers"
+        },
+        "note": "Recovered a muffed punt."
+      }
+    ]
+  },
+  {
+    "season": 2001,
+    "opponent": "Danvers",
+    "performances": [
+      {
+        "player": "Kyle Sucharewicz",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Newspaper game report summarized in the 2001 season notes"
+        }
+      },
+      {
+        "player": "Sal Nicolo",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Newspaper game report summarized in the 2001 season notes"
+        }
+      },
+      {
+        "player": "Pat Eaton",
+        "stats": {
+          "rushingYards": 46
+        },
+        "source": {
+          "label": "Newspaper game report summarized in the 2001 season notes"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2001,
+    "opponent": "Marblehead",
+    "performances": [
+      {
+        "player": "Pat Eaton",
+        "stats": {
+          "rushingYards": 87,
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Game report and Daily Item Thanksgiving preview"
+        }
+      },
+      {
+        "player": "Kyle Sucharewicz",
+        "stats": {
+          "passingTouchdowns": 1
+        },
+        "source": {
+          "label": "Game report and Daily Item Thanksgiving preview"
+        }
+      },
+      {
+        "player": "Chris Finn",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Game report and Daily Item Thanksgiving preview"
+        }
+      },
+      {
+        "player": "Pat Quinlan",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Game report and Daily Item Thanksgiving preview"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2001,
+    "opponent": "Peabody",
+    "performances": [
+      {
+        "player": "Sal Nicolo",
+        "stats": {
+          "interceptions": 1,
+          "defensiveTouchdowns": 1,
+          "fumbleRecoveries": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Daily Item Thanksgiving account",
+          "url": "documents/2001-lynn-item-saugus-peabody-thanksgiving-sal-nicolo.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2001,
+    "opponent": "Salem",
+    "performances": [
+      {
+        "player": "Kyle Sucharewicz",
+        "stats": {
+          "passingYards": 129,
+          "passingTouchdowns": 3
+        },
+        "source": {
+          "label": "Daily Evening Item game summary",
+          "url": "documents/2001-item-saugus-thanksgiving-preview.webp"
+        }
+      },
+      {
+        "player": "Mark Pizzotti",
+        "stats": {
+          "receivingTouchdowns": 2,
+          "points": 12
+        },
+        "source": {
+          "label": "Daily Evening Item game summary",
+          "url": "documents/2001-item-saugus-thanksgiving-preview.webp"
+        }
+      },
+      {
+        "player": "Pat Eaton",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "points": 12
+        },
+        "source": {
+          "label": "Daily Evening Item game summary",
+          "url": "documents/2001-item-saugus-thanksgiving-preview.webp"
+        },
+        "note": "Touchdown catch and three two-point runs."
+      },
+      {
+        "player": "Dan Landry",
+        "stats": {
+          "interceptions": 1,
+          "defensiveTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Daily Evening Item game summary",
+          "url": "documents/2001-item-saugus-thanksgiving-preview.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2001,
+    "opponent": "Swampscott",
+    "performances": [
+      {
+        "player": "Kyle Sucharewicz",
+        "stats": {
+          "passingYards": 134,
+          "passingTouchdowns": 1
+        },
+        "source": {
+          "label": "Newspaper game report summarized in the 2001 season notes"
+        }
+      },
+      {
+        "player": "Pat Eaton",
+        "stats": {
+          "receivingTouchdowns": 1
+        },
+        "source": {
+          "label": "Newspaper game report summarized in the 2001 season notes"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2001,
+    "opponent": "Winthrop",
+    "performances": [
+      {
+        "player": "Mark Pizzotti",
+        "stats": {
+          "interceptions": 1,
+          "defensiveTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Newspaper game report summarized in the 2001 season notes"
+        }
+      },
+      {
+        "player": "Tom Shidlow",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Newspaper game report summarized in the 2001 season notes"
+        }
+      },
+      {
+        "player": "Pat Eaton",
+        "stats": {
+          "rushingYards": 83,
+          "points": 2
+        },
+        "source": {
+          "label": "Newspaper game report summarized in the 2001 season notes"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2002,
+    "opponent": "Belmont",
+    "performances": [
+      {
+        "player": "Tom Shidlow",
+        "stats": {
+          "rushingYards": 72,
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Daily Item game report summarized in the 2002 season notes"
+        }
+      },
+      {
+        "player": "Sal Nicolo",
+        "stats": {
+          "interceptions": 1
+        },
+        "source": {
+          "label": "Daily Item game report summarized in the 2002 season notes"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2002,
+    "opponent": "Beverly",
+    "performances": [
+      {
+        "player": "Tom Shidlow",
+        "stats": {
+          "rushingYards": 119,
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Bill Woolley game report and box score"
+        }
+      },
+      {
+        "player": "Chris Finn",
+        "stats": {
+          "completions": 3,
+          "passingYards": 21
+        },
+        "source": {
+          "label": "Bill Woolley game report and box score"
+        }
+      },
+      {
+        "player": "Rob Gannon",
+        "stats": {
+          "completions": 2,
+          "passingYards": 31
+        },
+        "source": {
+          "label": "Bill Woolley game report and box score"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2002,
+    "opponent": "Danvers",
+    "performances": [
+      {
+        "player": "Tom Shidlow",
+        "stats": {
+          "rushingYards": 80
+        },
+        "source": {
+          "label": "Chad Konecky game report and scoring summary"
+        }
+      },
+      {
+        "player": "Mike Nicolo",
+        "stats": {
+          "rushingYards": 52
+        },
+        "source": {
+          "label": "Chad Konecky game report and scoring summary"
+        }
+      },
+      {
+        "player": "Sal Nicolo",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Chad Konecky game report and scoring summary"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2002,
+    "opponent": "Gloucester",
+    "performances": [
+      {
+        "player": "Anthony Barbanti",
+        "stats": {
+          "fumbleRecoveries": 1
+        },
+        "source": {
+          "label": "Jonathan Weiner, Daily Item game report"
+        }
+      },
+      {
+        "player": "Chris Benson",
+        "stats": {
+          "fumbleRecoveries": 1
+        },
+        "source": {
+          "label": "Jonathan Weiner, Daily Item game report"
+        }
+      },
+      {
+        "player": "Sal Nicolo",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Jonathan Weiner, Daily Item game report"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2002,
+    "opponent": "Lynn Classical",
+    "performances": [
+      {
+        "player": "Chris Finn",
+        "stats": {
+          "completions": 5,
+          "passingYards": 89,
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Daily Item and Advertiser game reports"
+        }
+      },
+      {
+        "player": "Rob Gannon",
+        "stats": {
+          "fumbleRecoveries": 1
+        },
+        "source": {
+          "label": "Daily Item and Advertiser game reports"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2002,
+    "opponent": "Lynn English",
+    "performances": [
+      {
+        "player": "Mike Nicolo",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Chad Konecky, Saugus Advertiser, Nov. 14, 2002"
+        }
+      },
+      {
+        "player": "Rob Gannon",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Chad Konecky, Saugus Advertiser, Nov. 14, 2002"
+        }
+      },
+      {
+        "player": "Frank LoConte",
+        "stats": {
+          "points": 2
+        },
+        "source": {
+          "label": "Chad Konecky, Saugus Advertiser, Nov. 14, 2002"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2002,
+    "opponent": "Marblehead",
+    "performances": [
+      {
+        "player": "Chris Finn",
+        "stats": {
+          "completions": 3,
+          "passingYards": 75,
+          "passingTouchdowns": 2,
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Daily Item and Saugus Advertiser game reports"
+        }
+      },
+      {
+        "player": "Tom Shidlow",
+        "stats": {
+          "rushingYards": 119,
+          "rushingTouchdowns": 2,
+          "points": 12
+        },
+        "source": {
+          "label": "Daily Item and Saugus Advertiser game reports"
+        }
+      },
+      {
+        "player": "Chris Resigno",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "fumbleRecoveries": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Daily Item and Saugus Advertiser game reports"
+        },
+        "note": "Fumble recovery came on the kickoff team."
+      },
+      {
+        "player": "Chris Benson",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Daily Item and Saugus Advertiser game reports"
+        }
+      },
+      {
+        "player": "Sal Nicolo",
+        "stats": {
+          "fumbleRecoveries": 1
+        },
+        "source": {
+          "label": "Daily Item and Saugus Advertiser game reports"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2002,
+    "opponent": "Salem",
+    "performances": [
+      {
+        "player": "Sal Nicolo",
+        "stats": {
+          "rushingYards": 20
+        },
+        "source": {
+          "label": "Game reports and box score summarized in the 2002 season notes"
+        }
+      },
+      {
+        "player": "Rob Gannon",
+        "stats": {
+          "interceptions": 1
+        },
+        "source": {
+          "label": "Game reports and box score summarized in the 2002 season notes"
+        }
+      },
+      {
+        "player": "Chris Finn",
+        "stats": {
+          "passingTouchdowns": 1
+        },
+        "source": {
+          "label": "Game reports and box score summarized in the 2002 season notes"
+        }
+      },
+      {
+        "player": "Tom Shidlow",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Game reports and box score summarized in the 2002 season notes"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2002,
+    "opponent": "Swampscott",
+    "performances": [
+      {
+        "player": "Mike Nicolo",
+        "stats": {
+          "rushingYards": 76,
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Daily Item and Saugus Advertiser game reports"
+        }
+      },
+      {
+        "player": "Chris Finn",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Daily Item and Saugus Advertiser game reports"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2002,
+    "opponent": "Winthrop",
+    "performances": [
+      {
+        "player": "Rob Gannon",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Game scoring summary in the 2002 season notes"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2003,
+    "opponent": "Beverly",
+    "performances": [
+      {
+        "player": "Mike Nicolo",
+        "stats": {
+          "rushingYards": 241,
+          "rushingTouchdowns": 4,
+          "points": 24
+        },
+        "source": {
+          "label": "Daily Item game account and newspaper box score",
+          "url": "photos/item-2003-good-week-for-offense.webp"
+        }
+      },
+      {
+        "player": "Rob Gannon",
+        "stats": {
+          "points": 2
+        },
+        "source": {
+          "label": "Daily Item game account and newspaper box score",
+          "url": "photos/item-2003-good-week-for-offense.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2003,
+    "opponent": "Lynn Classical",
+    "performances": [
+      {
+        "player": "Mike Ceruso",
+        "stats": {
+          "passingTouchdowns": 1
+        },
+        "source": {
+          "label": "Newspaper scoring summary in the 2003 season notes"
+        }
+      },
+      {
+        "player": "Mike Howard",
+        "stats": {
+          "passingTouchdowns": 1,
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Newspaper scoring summary in the 2003 season notes"
+        }
+      },
+      {
+        "player": "Chris Benson",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Newspaper scoring summary in the 2003 season notes"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2003,
+    "opponent": "Lynn English",
+    "performances": [
+      {
+        "player": "Mike Nicolo",
+        "stats": {
+          "rushingYards": 107,
+          "points": 6
+        },
+        "source": {
+          "label": "Lynn Item weekly Top Performers, IMG_3578"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2003,
+    "opponent": "Marblehead",
+    "performances": [
+      {
+        "player": "Mike Nicolo",
+        "stats": {
+          "rushingTouchdowns": 2,
+          "points": 12
+        },
+        "source": {
+          "label": "Game scoring summary in the 2003 season notes"
+        }
+      },
+      {
+        "player": "Rob Gannon",
+        "stats": {
+          "passingTouchdowns": 2
+        },
+        "source": {
+          "label": "Game scoring summary in the 2003 season notes"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2003,
+    "opponent": "Peabody",
+    "performances": [
+      {
+        "player": "Mike Nicolo",
+        "stats": {
+          "rushingYards": 86,
+          "passingTouchdowns": 1,
+          "points": 2
+        },
+        "source": {
+          "label": "Lynn Item weekly Top Performers and Thanksgiving scoring summary, IMG_3581"
+        }
+      },
+      {
+        "player": "Kevin Davis",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Lynn Item weekly Top Performers and Thanksgiving scoring summary, IMG_3581"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2003,
+    "opponent": "Revere",
+    "performances": [
+      {
+        "player": "Mike Nicolo",
+        "stats": {
+          "rushingYards": 122,
+          "rushingTouchdowns": 1,
+          "completions": 1,
+          "passingYards": 50,
+          "receptions": 3,
+          "receivingYards": 39,
+          "totalYards": 161,
+          "points": 6
+        },
+        "source": {
+          "label": "Revere game box score, scrapbook IMG_2968.JPG"
+        },
+        "note": "161 yards from scrimmage using the game box score. The weekly Top Performers clipping reported 33 receiving yards."
+      }
+    ]
+  },
+  {
+    "season": 2003,
+    "opponent": "Salem",
+    "performances": [
+      {
+        "player": "Mike Nicolo",
+        "stats": {
+          "rushingYards": 306,
+          "rushingTouchdowns": 3,
+          "points": 18
+        },
+        "source": {
+          "label": "Daily Item weekly roundup and Salem game report",
+          "url": "photos/item-2003-good-week-for-offense.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2003,
+    "opponent": "Swampscott",
+    "performances": [
+      {
+        "player": "Mike Howard",
+        "stats": {
+          "interceptions": 1
+        },
+        "source": {
+          "label": "Swampscott game report summarized in the 2003 season notes"
+        }
+      },
+      {
+        "player": "Mike Nicolo",
+        "stats": {
+          "rushingYards": 64
+        },
+        "source": {
+          "label": "Lynn Item weekly Top Performers, IMG_3579"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2004,
+    "opponent": "Beverly",
+    "performances": [
+      {
+        "player": "Mike Nicolo",
+        "stats": {
+          "rushingYards": 73
+        },
+        "source": {
+          "label": "Game report summarized in the 2004 season notes"
+        }
+      },
+      {
+        "player": "Rob Gannon",
+        "stats": {
+          "passingTouchdowns": 1,
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Game report summarized in the 2004 season notes"
+        }
+      },
+      {
+        "player": "Kevin Davis",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Game report summarized in the 2004 season notes"
+        }
+      },
+      {
+        "player": "Mike Howard",
+        "stats": {
+          "points": 2
+        },
+        "source": {
+          "label": "Game report summarized in the 2004 season notes"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2004,
+    "opponent": "Danvers",
+    "performances": [
+      {
+        "player": "Nick Serino",
+        "stats": {
+          "rushingTouchdowns": 1
+        },
+        "source": {
+          "label": "Newspaper scoring summary in the 2004 season notes"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2004,
+    "opponent": "Gloucester",
+    "performances": [
+      {
+        "player": "Mike Nicolo",
+        "stats": {
+          "rushingYards": 25
+        },
+        "source": {
+          "label": "Game report summarized in the 2004 season notes"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2004,
+    "opponent": "Lynn Classical",
+    "performances": [
+      {
+        "player": "Mike DiChiara",
+        "stats": {
+          "passingTouchdowns": 1
+        },
+        "source": {
+          "label": "Newspaper scoring summary in the 2004 season notes"
+        }
+      },
+      {
+        "player": "Frank LoConte",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "points": 8
+        },
+        "source": {
+          "label": "Newspaper scoring summary in the 2004 season notes"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2004,
+    "opponent": "Lynn English",
+    "performances": [
+      {
+        "player": "Mike Nicolo",
+        "stats": {
+          "rushingYards": 125,
+          "rushingTouchdowns": 2,
+          "points": 12
+        },
+        "source": {
+          "label": "Game report summarized in the 2004 season notes"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2004,
+    "opponent": "Peabody",
+    "performances": [
+      {
+        "player": "Mike Howard",
+        "stats": {
+          "receivingTouchdowns": 1
+        },
+        "source": {
+          "label": "Thanksgiving scoring summary in the 2004 season notes"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2004,
+    "opponent": "Revere",
+    "performances": [
+      {
+        "player": "Mike Nicolo",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Newspaper scoring summary in the 2004 season notes"
+        }
+      },
+      {
+        "player": "Rob Gannon",
+        "stats": {
+          "points": 2
+        },
+        "source": {
+          "label": "Newspaper scoring summary in the 2004 season notes"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2004,
+    "opponent": "Salem",
+    "performances": [
+      {
+        "player": "Mike Nicolo",
+        "stats": {
+          "rushingYards": 67,
+          "rushingTouchdowns": 2,
+          "points": 12
+        },
+        "source": {
+          "label": "Game report summarized in the 2004 season notes"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2004,
+    "opponent": "Swampscott",
+    "performances": [
+      {
+        "player": "Mike Nicolo",
+        "stats": {
+          "rushingYards": 85,
+          "rushingTouchdowns": 1,
+          "points": 8
+        },
+        "source": {
+          "label": "Joyce Erekson, Daily Item game recap"
+        }
+      },
+      {
+        "player": "Rob Gannon",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Joyce Erekson, Daily Item game recap"
+        }
+      },
+      {
+        "player": "Mike DiChiara",
+        "stats": {
+          "passingTouchdowns": 1
+        },
+        "source": {
+          "label": "Joyce Erekson, Daily Item game recap"
+        }
+      },
+      {
+        "player": "Mike Howard",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Joyce Erekson, Daily Item game recap"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2004,
+    "opponent": "Winthrop",
+    "performances": [
+      {
+        "player": "Mike Nicolo",
+        "stats": {
+          "rushingYards": 54,
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Game report summarized in the 2004 season notes"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2006,
+    "opponent": "Peabody",
+    "performances": [
+      {
+        "player": "Rodney Lavoie",
+        "stats": {
+          "rushingYards": 186
+        },
+        "source": {
+          "label": "Boston Globe Thanksgiving game report",
+          "url": "photos/2006-boston-globe-grand-finale.webp"
+        }
+      },
+      {
+        "player": "Brett Reid",
+        "stats": {
+          "rushingYards": 73
+        },
+        "source": {
+          "label": "Boston Globe Thanksgiving game report",
+          "url": "photos/2006-boston-globe-grand-finale.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2007,
+    "opponent": "Watertown",
+    "performances": [
+      {
+        "player": "Bret Reid",
+        "stats": {
+          "rushingYards": 210,
+          "tackles": 1
+        },
+        "source": {
+          "label": "MaxPreps game box score",
+          "url": "https://www.maxpreps.com/ma/football/game/saugus-vs-watertown/9-28-2007/?c=7dbf1674-8c51-45d6-a051-e710b03a4a94&tab=Stats"
+        }
+      },
+      {
+        "player": "Mike Dean",
+        "stats": {
+          "rushingYards": 49,
+          "tackles": 4
+        },
+        "source": {
+          "label": "MaxPreps game box score",
+          "url": "https://www.maxpreps.com/ma/football/game/saugus-vs-watertown/9-28-2007/?c=7dbf1674-8c51-45d6-a051-e710b03a4a94&tab=Stats"
+        }
+      },
+      {
+        "player": "Tyler Trainor",
+        "stats": {
+          "rushingYards": 27,
+          "tackles": 8,
+          "sacks": 1
+        },
+        "source": {
+          "label": "MaxPreps game box score",
+          "url": "https://www.maxpreps.com/ma/football/game/saugus-vs-watertown/9-28-2007/?c=7dbf1674-8c51-45d6-a051-e710b03a4a94&tab=Stats"
+        }
+      },
+      {
+        "player": "G. Fernandes",
+        "stats": {
+          "rushingYards": 123,
+          "tackles": 2
+        },
+        "source": {
+          "label": "MaxPreps game box score",
+          "url": "https://www.maxpreps.com/ma/football/game/saugus-vs-watertown/9-28-2007/?c=7dbf1674-8c51-45d6-a051-e710b03a4a94&tab=Stats"
+        }
+      },
+      {
+        "player": "A. Pelletier",
+        "stats": {
+          "tackles": 2
+        },
+        "source": {
+          "label": "MaxPreps game box score",
+          "url": "https://www.maxpreps.com/ma/football/game/saugus-vs-watertown/9-28-2007/?c=7dbf1674-8c51-45d6-a051-e710b03a4a94&tab=Stats"
+        }
+      },
+      {
+        "player": "P. Hartigan",
+        "stats": {
+          "tackles": 1
+        },
+        "source": {
+          "label": "MaxPreps game box score",
+          "url": "https://www.maxpreps.com/ma/football/game/saugus-vs-watertown/9-28-2007/?c=7dbf1674-8c51-45d6-a051-e710b03a4a94&tab=Stats"
+        }
+      },
+      {
+        "player": "Shamir Guillaume",
+        "stats": {
+          "rushingYards": 2,
+          "tackles": 1
+        },
+        "source": {
+          "label": "MaxPreps game box score",
+          "url": "https://www.maxpreps.com/ma/football/game/saugus-vs-watertown/9-28-2007/?c=7dbf1674-8c51-45d6-a051-e710b03a4a94&tab=Stats"
+        }
+      },
+      {
+        "player": "B. Flahrety",
+        "stats": {
+          "tackles": 3
+        },
+        "source": {
+          "label": "MaxPreps game box score",
+          "url": "https://www.maxpreps.com/ma/football/game/saugus-vs-watertown/9-28-2007/?c=7dbf1674-8c51-45d6-a051-e710b03a4a94&tab=Stats"
+        }
+      },
+      {
+        "player": "N. Ortega",
+        "stats": {
+          "rushingYards": 58,
+          "tackles": 3
+        },
+        "source": {
+          "label": "MaxPreps game box score",
+          "url": "https://www.maxpreps.com/ma/football/game/saugus-vs-watertown/9-28-2007/?c=7dbf1674-8c51-45d6-a051-e710b03a4a94&tab=Stats"
+        }
+      },
+      {
+        "player": "P. Doucette",
+        "stats": {
+          "tackles": 7
+        },
+        "source": {
+          "label": "MaxPreps game box score",
+          "url": "https://www.maxpreps.com/ma/football/game/saugus-vs-watertown/9-28-2007/?c=7dbf1674-8c51-45d6-a051-e710b03a4a94&tab=Stats"
+        }
+      },
+      {
+        "player": "Andrew McDermott",
+        "stats": {
+          "tackles": 2,
+          "sacks": 1
+        },
+        "source": {
+          "label": "MaxPreps game box score",
+          "url": "https://www.maxpreps.com/ma/football/game/saugus-vs-watertown/9-28-2007/?c=7dbf1674-8c51-45d6-a051-e710b03a4a94&tab=Stats"
+        }
+      },
+      {
+        "player": "Paul Sullivan",
+        "stats": {
+          "tackles": 5,
+          "sacks": 2
+        },
+        "source": {
+          "label": "MaxPreps game box score",
+          "url": "https://www.maxpreps.com/ma/football/game/saugus-vs-watertown/9-28-2007/?c=7dbf1674-8c51-45d6-a051-e710b03a4a94&tab=Stats"
+        }
+      },
+      {
+        "player": "Anthony Barrasso",
+        "stats": {
+          "tackles": 6,
+          "sacks": 1
+        },
+        "source": {
+          "label": "MaxPreps game box score",
+          "url": "https://www.maxpreps.com/ma/football/game/saugus-vs-watertown/9-28-2007/?c=7dbf1674-8c51-45d6-a051-e710b03a4a94&tab=Stats"
+        }
+      },
+      {
+        "player": "A. White",
+        "stats": {
+          "tackles": 4,
+          "sacks": 2
+        },
+        "source": {
+          "label": "MaxPreps game box score",
+          "url": "https://www.maxpreps.com/ma/football/game/saugus-vs-watertown/9-28-2007/?c=7dbf1674-8c51-45d6-a051-e710b03a4a94&tab=Stats"
+        }
+      },
+      {
+        "player": "R. Henriques",
+        "stats": {
+          "fumbleRecoveries": 1
+        },
+        "source": {
+          "label": "MaxPreps game box score",
+          "url": "https://www.maxpreps.com/ma/football/game/saugus-vs-watertown/9-28-2007/?c=7dbf1674-8c51-45d6-a051-e710b03a4a94&tab=Stats"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2008,
+    "opponent": "Marblehead",
+    "performances": [
+      {
+        "player": "Bret Reid",
+        "stats": {
+          "rushingYards": 90
+        },
+        "source": {
+          "label": "MaxPreps game box score",
+          "url": "https://www.maxpreps.com/ma/football/game/marblehead-vs-saugus/11-15-2008/?c=8cddfecb-8f7b-4025-a8ce-48debc4556d9&tab=Stats"
+        }
+      },
+      {
+        "player": "Mike Dean",
+        "stats": {
+          "rushingYards": 148,
+          "rushingTouchdowns": 2,
+          "points": 18
+        },
+        "source": {
+          "label": "MaxPreps game box score",
+          "url": "https://www.maxpreps.com/ma/football/game/marblehead-vs-saugus/11-15-2008/?c=8cddfecb-8f7b-4025-a8ce-48debc4556d9&tab=Stats"
+        },
+        "note": "The scoring table credits Dean with three total touchdowns. Two are listed as rushing touchdowns."
+      },
+      {
+        "player": "Shamir Guillaume",
+        "stats": {
+          "rushingYards": 157,
+          "rushingTouchdowns": 2,
+          "points": 12
+        },
+        "source": {
+          "label": "MaxPreps game box score",
+          "url": "https://www.maxpreps.com/ma/football/game/marblehead-vs-saugus/11-15-2008/?c=8cddfecb-8f7b-4025-a8ce-48debc4556d9&tab=Stats"
+        }
+      },
+      {
+        "player": "J. Moore",
+        "stats": {
+          "rushingYards": 15
+        },
+        "source": {
+          "label": "MaxPreps game box score",
+          "url": "https://www.maxpreps.com/ma/football/game/marblehead-vs-saugus/11-15-2008/?c=8cddfecb-8f7b-4025-a8ce-48debc4556d9&tab=Stats"
+        }
+      },
+      {
+        "player": "C. Ladderbush",
+        "stats": {
+          "rushingYards": 5
+        },
+        "source": {
+          "label": "MaxPreps game box score",
+          "url": "https://www.maxpreps.com/ma/football/game/marblehead-vs-saugus/11-15-2008/?c=8cddfecb-8f7b-4025-a8ce-48debc4556d9&tab=Stats"
+        }
+      },
+      {
+        "player": "V. Tuleto",
+        "stats": {
+          "rushingYards": 15
+        },
+        "source": {
+          "label": "MaxPreps game box score",
+          "url": "https://www.maxpreps.com/ma/football/game/marblehead-vs-saugus/11-15-2008/?c=8cddfecb-8f7b-4025-a8ce-48debc4556d9&tab=Stats"
+        }
+      },
+      {
+        "player": "R. Henriques",
+        "stats": {
+          "rushingYards": 60,
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "MaxPreps game box score",
+          "url": "https://www.maxpreps.com/ma/football/game/marblehead-vs-saugus/11-15-2008/?c=8cddfecb-8f7b-4025-a8ce-48debc4556d9&tab=Stats"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2014,
+    "opponent": "Lynn English",
+    "performances": [
+      {
+        "player": "Justin Winn",
+        "stats": {
+          "rushingTouchdowns": 5,
+          "points": 30
+        },
+        "source": {
+          "label": "Daily Item All-Scholastic profile",
+          "url": "photos/highlights-IMG_4149.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2014,
+    "opponent": "Northeast Metro Tech",
+    "performances": [
+      {
+        "player": "Dan Cacciola",
+        "stats": {
+          "rushingYards": 183,
+          "rushingTouchdowns": 3,
+          "points": 18
+        },
+        "source": {
+          "label": "Boston Globe game report",
+          "url": "photos/2014-boston-globe-cacciola-off-and-running.webp"
+        }
+      },
+      {
+        "player": "Justin Winn",
+        "stats": {
+          "rushingYards": 120,
+          "rushingTouchdowns": 2,
+          "points": 12
+        },
+        "source": {
+          "label": "Boston Globe game report",
+          "url": "photos/2014-boston-globe-cacciola-off-and-running.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2014,
+    "opponent": "Winthrop",
+    "performances": [
+      {
+        "player": "Dan Cacciola",
+        "stats": {
+          "rushingYards": 375,
+          "rushingTouchdowns": 4,
+          "points": 24
+        },
+        "source": {
+          "label": "Winthrop Transcript game report",
+          "url": "photos/cacciola-2014-rushing-record.webp"
+        },
+        "note": "The Globe and Winthrop Transcript reported 375 yards. The Daily Item postseason profile reported 367."
+      },
+      {
+        "player": "Justin Winn",
+        "stats": {
+          "rushingTouchdowns": 2,
+          "points": 12
+        },
+        "source": {
+          "label": "Winthrop Transcript game report",
+          "url": "photos/cacciola-2014-rushing-record.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2018,
+    "opponent": "Weston",
+    "performances": [
+      {
+        "player": "Marvens Jean",
+        "stats": {
+          "rushingYards": 266
+        },
+        "source": {
+          "label": "Winthrop Transcript playoff roundup",
+          "url": "https://winthroptranscript.com/2018/11/02/sports-11-01-2018/"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2023,
+    "opponent": "Lynn Tech",
+    "performances": [
+      {
+        "player": "Braden Faiella",
+        "stats": {
+          "interceptions": 1,
+          "defensiveTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Game account summarized in Memorable Games"
+        }
+      },
+      {
+        "player": "Tommy DeSimone",
+        "stats": {
+          "rushingTouchdowns": 3,
+          "points": 18
+        },
+        "source": {
+          "label": "Game account summarized in Memorable Games"
+        }
+      },
+      {
+        "player": "Danny Shea",
+        "stats": {
+          "points": 2
+        },
+        "source": {
+          "label": "Game account summarized in Memorable Games"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2024,
+    "opponent": "Cambridge Rindge & Latin",
+    "performances": [
+      {
+        "player": "Cody Munafo",
+        "stats": {
+          "rushingTouchdowns": 2,
+          "points": 12
+        },
+        "source": {
+          "label": "Saugus Advocate game report",
+          "url": "https://advocatenews.net/saugus/sports/saugus-succumbs-to-cambridge-rindge-latin-in-21-14-season-opener/"
+        }
+      },
+      {
+        "player": "Paxton Ferraro",
+        "stats": {
+          "points": 2
+        },
+        "source": {
+          "label": "Saugus Advocate game report",
+          "url": "https://advocatenews.net/saugus/sports/saugus-succumbs-to-cambridge-rindge-latin-in-21-14-season-opener/"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2024,
+    "opponent": "Dracut",
+    "performances": [
+      {
+        "player": "Cody Munafo",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Saugus Advocate game report",
+          "url": "https://advocatenews.net/saugus/sports/football-sachems-comeback-falls-short-in-21-16-loss-to-dracut/"
+        }
+      },
+      {
+        "player": "Ryan Shea",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 8
+        },
+        "source": {
+          "label": "Saugus Advocate game report",
+          "url": "https://advocatenews.net/saugus/sports/football-sachems-comeback-falls-short-in-21-16-loss-to-dracut/"
+        }
+      },
+      {
+        "player": "Jordan Rodriguez",
+        "stats": {
+          "points": 2
+        },
+        "source": {
+          "label": "Saugus Advocate game report",
+          "url": "https://advocatenews.net/saugus/sports/football-sachems-comeback-falls-short-in-21-16-loss-to-dracut/"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2024,
+    "opponent": "Wilmington",
+    "performances": [
+      {
+        "player": "Cody Munafo",
+        "stats": {
+          "rushingTouchdowns": 2
+        },
+        "source": {
+          "label": "Boston Globe Week 3 roundup",
+          "url": "https://www.bostonglobe.com/2024/09/20/sports/andover-outlasts-chelmsford-wild-shootout-between-merrimack-valley-conference-rivals/"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2026,
+    "opponent": "O’Bryant",
+    "performances": [
+      {
+        "player": "Paxton Ferraro",
+        "stats": {
+          "rushingTouchdowns": 2,
+          "receivingTouchdowns": 1,
+          "points": 20
+        },
+        "source": {
+          "label": "Saugus Advocate game report",
+          "url": "https://advocatenews.net/saugus/sports/saugus-football-breaks-through-with-24-20-win-over-obryant-after-challenging-season/"
+        }
+      },
+      {
+        "player": "Dicky Nuzzo III",
+        "stats": {
+          "passingTouchdowns": 1
+        },
+        "source": {
+          "label": "Saugus Advocate game report",
+          "url": "https://advocatenews.net/saugus/sports/saugus-football-breaks-through-with-24-20-win-over-obryant-after-challenging-season/"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2026,
+    "opponent": "Peabody",
+    "performances": [
+      {
+        "player": "Paxton Ferraro",
+        "stats": {
+          "rushingYards": 103,
+          "rushingTouchdowns": 1,
+          "points": 8
+        },
+        "source": {
+          "label": "Boston North News Thanksgiving recap",
+          "url": "https://bostonnorthnews.com/2026/11/thanksgiving-football-2026-swampscott-ends-13-year-marblehead-streak-lynn-english-beats-classical-peabody-routs-saugus-melrose-lynnfield/"
+        }
+      }
+    ]
+  }
+]
