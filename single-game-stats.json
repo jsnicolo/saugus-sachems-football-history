@@ -4526,6 +4526,191 @@
     ]
   },
   {
+    "season": 2012,
+    "opponent": "Austin Prep",
+    "performances": [
+      {
+        "player": "C.J. Randolph",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6,
+          "passingTouchdowns": 1
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Austin Prep, 2012"
+        }
+      },
+      {
+        "player": "Ismael Minaya",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Austin Prep, 2012"
+        }
+      },
+      {
+        "player": "Dan Cacciola",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Austin Prep, 2012"
+        }
+      },
+      {
+        "player": "Ryan Henehan",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Austin Prep, 2012"
+        }
+      },
+      {
+        "player": "Alex Pettenati",
+        "stats": {
+          "interceptions": 1,
+          "defensiveTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Austin Prep, 2012"
+        }
+      },
+      {
+        "player": "Zach Verrengia",
+        "stats": {
+          "fieldGoals": 1,
+          "extraPoints": 5,
+          "points": 8
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Austin Prep, 2012"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2012,
+    "opponent": "Georgetown",
+    "performances": [
+      {
+        "player": "Nick Benoit",
+        "stats": {
+          "rushingTouchdowns": 3,
+          "points": 18
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Georgetown, 2012"
+        }
+      },
+      {
+        "player": "Ryan Henehan",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Georgetown, 2012"
+        }
+      },
+      {
+        "player": "C.J. Randolph",
+        "stats": {
+          "passingTouchdowns": 1
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Georgetown, 2012"
+        }
+      },
+      {
+        "player": "Dan Cacciola",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Georgetown, 2012"
+        }
+      },
+      {
+        "player": "Zach Verrengia",
+        "stats": {
+          "extraPoints": 5,
+          "points": 5
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Georgetown, 2012"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2012,
+    "opponent": "Newburyport",
+    "performances": [
+      {
+        "player": "Dan Cacciola",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Newburyport, 2012"
+        }
+      },
+      {
+        "player": "C.J. Randolph",
+        "stats": {
+          "passingTouchdowns": 1
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Newburyport, 2012"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2013,
+    "opponent": "Arlington Catholic",
+    "performances": [
+      {
+        "player": "Dan Cacciola",
+        "stats": {
+          "rushingTouchdowns": 2,
+          "points": 12
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Arlington Catholic, 2013"
+        }
+      },
+      {
+        "player": "Justin Winn",
+        "stats": {
+          "rushingTouchdowns": 2,
+          "points": 12
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Arlington Catholic, 2013"
+        }
+      },
+      {
+        "player": "Ryan Clarke",
+        "stats": {
+          "rushingTouchdowns": 2,
+          "points": 12
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Arlington Catholic, 2013"
+        }
+      }
+    ]
+  },
+  {
     "season": 2014,
     "opponent": "Northeast Metro Tech",
     "performances": [
@@ -4534,23 +4719,226 @@
         "stats": {
           "rushingYards": 183,
           "rushingTouchdowns": 3,
-          "points": 18
+          "points": 21,
+          "extraPoints": 1
         },
         "source": {
           "label": "Boston Globe game report",
           "url": "photos/2014-boston-globe-cacciola-off-and-running.webp"
-        }
+        },
+        "note": "The supplied box score credits him with a rushing two-point conversion."
       },
       {
         "player": "Justin Winn",
         "stats": {
           "rushingYards": 120,
           "rushingTouchdowns": 2,
-          "points": 12
+          "points": 14
         },
         "source": {
           "label": "Boston Globe game report",
           "url": "photos/2014-boston-globe-cacciola-off-and-running.webp"
+        },
+        "note": "The supplied box score credits him with a rushing two-point conversion."
+      }
+    ]
+  },
+  {
+    "season": 2014,
+    "opponent": "Triton Regional",
+    "performances": [
+      {
+        "player": "Justin Winn",
+        "stats": {
+          "rushingTouchdowns": 3,
+          "points": 24
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Triton Regional, 2014"
+        }
+      },
+      {
+        "player": "Dan Cacciola",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Triton Regional, 2014"
+        }
+      },
+      {
+        "player": "Seth Roy",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Triton Regional, 2014"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2014,
+    "opponent": "Cape Cod Tech",
+    "performances": [
+      {
+        "player": "Justin Winn",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Cape Cod Tech, 2014"
+        }
+      },
+      {
+        "player": "Dan Cacciola",
+        "stats": {
+          "rushingTouchdowns": 3,
+          "points": 18
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Cape Cod Tech, 2014"
+        }
+      },
+      {
+        "player": "Adam Dichara",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 8,
+          "extraPoints": 2
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Cape Cod Tech, 2014"
+        }
+      },
+      {
+        "player": "Marvins Moife",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Cape Cod Tech, 2014"
+        }
+      },
+      {
+        "player": "Luke Surette",
+        "stats": {
+          "extraPoints": 3,
+          "points": 3
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Cape Cod Tech, 2014"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2014,
+    "opponent": "Pentucket Regional",
+    "performances": [
+      {
+        "player": "Justin Winn",
+        "stats": {
+          "rushingTouchdowns": 4,
+          "points": 24
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Pentucket Regional, 2014"
+        }
+      },
+      {
+        "player": "Dan Cacciola",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 10
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Pentucket Regional, 2014"
+        }
+      },
+      {
+        "player": "Marvins Moife",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Pentucket Regional, 2014"
+        }
+      },
+      {
+        "player": "Luke Furrette",
+        "stats": {
+          "extraPoints": 1,
+          "points": 1
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Pentucket Regional, 2014"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2014,
+    "opponent": "Hamilton-Wenham Regional",
+    "performances": [
+      {
+        "player": "Dan Cacciola",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 14,
+          "passingTouchdowns": 1,
+          "receivingTouchdowns": 1
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Hamilton-Wenham Regional, 2014"
+        }
+      },
+      {
+        "player": "Justin Winn",
+        "stats": {
+          "rushingTouchdowns": 2,
+          "points": 12,
+          "passingTouchdowns": 1
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Hamilton-Wenham Regional, 2014"
+        }
+      },
+      {
+        "player": "Chris Beliveau",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Hamilton-Wenham Regional, 2014"
+        }
+      },
+      {
+        "player": "Luke Surette",
+        "stats": {
+          "extraPoints": 1,
+          "points": 1
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Hamilton-Wenham Regional, 2014"
+        }
+      },
+      {
+        "player": "Cam Williamson",
+        "stats": {
+          "tackles": 7,
+          "sacks": 1,
+          "interceptions": 1,
+          "fumbleRecoveries": 1
+        },
+        "source": {
+          "label": "Supplied newspaper game roundup · Hamilton-Wenham, 2014"
         }
       }
     ]
