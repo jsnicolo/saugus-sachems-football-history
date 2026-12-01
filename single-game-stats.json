@@ -762,22 +762,147 @@
       {
         "player": "Frank Pyszko",
         "stats": {
-          "passingTouchdowns": 1
+          "passingTouchdowns": 1,
+          "passingYards": 40
         },
         "source": {
-          "label": "1945 Tontoquonian · opening victories",
-          "url": "photos/folio-IMG_2763.webp"
+          "label": "Newspaper game report · Oct. 14 game",
+          "url": "sources/1944-october-november-clippings.txt"
         }
       },
       {
         "player": "Art Spinney",
         "stats": {
           "receivingTouchdowns": 1,
+          "points": 6,
+          "receivingYards": 40
+        },
+        "source": {
+          "label": "Newspaper game report · Oct. 14 game",
+          "url": "sources/1944-october-november-clippings.txt"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1944,
+    "opponent": "Melrose",
+    "performances": [
+      {
+        "player": "Frank Pyszko",
+        "stats": {
+          "interceptions": 5,
+          "rushingTouchdowns": 1,
           "points": 6
         },
         "source": {
-          "label": "1945 Tontoquonian · opening victories",
-          "url": "photos/folio-IMG_2763.webp"
+          "label": "Daily Evening Item · Oct. 24, 1944",
+          "url": "sources/1944-october-november-clippings.txt"
+        }
+      },
+      {
+        "player": "Bob Kane",
+        "stats": {
+          "interceptions": 1,
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Daily Evening Item · Oct. 24, 1944",
+          "url": "sources/1944-october-november-clippings.txt"
+        }
+      },
+      {
+        "player": "Jim Blundell",
+        "stats": {
+          "extraPoints": 1,
+          "points": 1
+        },
+        "source": {
+          "label": "Daily Evening Item · Oct. 24, 1944",
+          "url": "sources/1944-october-november-clippings.txt"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1944,
+    "opponent": "Lynn Classical",
+    "performances": [
+      {
+        "player": "Frank Pyszko",
+        "stats": {
+          "rushingTouchdowns": 2,
+          "passingTouchdowns": 1,
+          "points": 12,
+          "passingYards": 21
+        },
+        "source": {
+          "label": "Daily Evening Item · Nov. 4, 1944, p. 7",
+          "url": "sources/1944-october-november-clippings.txt"
+        }
+      },
+      {
+        "player": "Bob Kane",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Daily Evening Item · Nov. 4, 1944, p. 7",
+          "url": "sources/1944-october-november-clippings.txt"
+        }
+      },
+      {
+        "player": "Art Spinney",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "points": 6,
+          "receivingYards": 21
+        },
+        "source": {
+          "label": "Daily Evening Item · Nov. 4, 1944, p. 7",
+          "url": "sources/1944-october-november-clippings.txt"
+        }
+      },
+      {
+        "player": "Bob Thurell",
+        "stats": {
+          "interceptions": 1
+        },
+        "source": {
+          "label": "Daily Evening Item · Nov. 4, 1944, p. 7",
+          "url": "sources/1944-october-november-clippings.txt"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1944,
+    "opponent": "Swampscott",
+    "performances": [
+      {
+        "player": "Frank Pyszko",
+        "stats": {
+          "rushingTouchdowns": 3,
+          "extraPoints": 1,
+          "points": 19
+        },
+        "source": {
+          "label": "Newspaper game report · Nov. 11 game",
+          "url": "sources/1944-october-november-clippings.txt"
+        }
+      },
+      {
+        "player": "Bob Kane",
+        "stats": {
+          "rushingTouchdowns": 2,
+          "extraPoints": 1,
+          "points": 13
+        },
+        "source": {
+          "label": "Newspaper game report · Nov. 11 game",
+          "url": "sources/1944-october-november-clippings.txt"
         }
       }
     ]
