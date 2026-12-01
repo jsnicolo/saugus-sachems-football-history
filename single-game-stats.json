@@ -4426,6 +4426,24 @@
     ]
   },
   {
+    "season": 2007,
+    "opponent": "Chelsea",
+    "performances": [
+      {
+        "player": "Mike Dean",
+        "stats": {
+          "rushingYards": 200,
+          "rushingTouchdowns": 3,
+          "points": 18
+        },
+        "source": {
+          "label": "Supplied newspaper game roundup · Saugus 49, Chelsea 14"
+        },
+        "note": "Thanksgiving, Nov. 22, 2007. The clipping credits Dean with 200 rushing yards and three touchdowns."
+      }
+    ]
+  },
+  {
     "season": 2008,
     "opponent": "Marblehead",
     "performances": [
