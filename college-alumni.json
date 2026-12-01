@@ -1,9 +1,39 @@
 {
   "title": "Sachems Who Played in College & Beyond",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "status": "Research in progress; additions require verified college or professional football roster evidence. Saugus, Massachusetts, not Saugus, California.",
   "eligibility": "A documented college or professional roster spot qualifies even without game appearances; redshirts, reserves, and practice squads count. Being drafted or invited to a tryout does not alone establish a professional roster spot.",
   "entries": [
+    {
+      "name": "Carl O. Lundholm",
+      "gradYear": 1916,
+      "college": "Bates College",
+      "position": "End",
+      "rosterYears": "1916 (freshman)",
+      "professional": "",
+      "footballAccolades": [
+        "Bates football letter winner (1916)"
+      ],
+      "notes": "Played end for Saugus High in 1914 and 1915 and served as football manager in 1915. The 1914 school column identifies him as a junior and a left end. He also played basketball and first base for Saugus High. The town’s 1916 annual report lists him among the high school graduates. At Bates he earned his football letter as a freshman, appearing in most games despite injuries, including the Harvard game, according to a contemporary newspaper report.",
+      "sources": [
+        {
+          "label": "Town of Saugus 1916 annual report · Saugus High graduates",
+          "url": "https://ldsgenealogy.com/MA/books/Town-annual-report-of-Saugus-1916-part-14.htm"
+        },
+        {
+          "label": "“High School Breezes” · 1914 junior class elections and football"
+        },
+        {
+          "label": "Daily Evening Item · March 20, 1915 · preseason schedule compiled by Lundholm"
+        },
+        {
+          "label": "“Saugus High Defeats Dedham High, 14 to 7” · 1915 lineup"
+        },
+        {
+          "label": "“Wins Letter at Bates” · 1916 newspaper clipping"
+        }
+      ]
+    },
     {
       "name": "Harrington “Harry” Gates",
       "gradYear": 1932,
