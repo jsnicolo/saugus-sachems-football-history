@@ -826,6 +826,23 @@
   },
   {
     "season": 1949,
+    "opponent": "Brookline",
+    "performances": [
+      {
+        "player": "Salvatore “Sardi” Nicolo",
+        "stats": {
+          "interceptions": 3
+        },
+        "source": {
+          "label": "Dexter Smallman · Brookline game report",
+          "url": "sources/1949-brookline.webp"
+        },
+        "note": "Sept. 17, 1949 · Saugus won 26–14. Nicolo made two interceptions in the first half and his third on Brookline’s last possession."
+      }
+    ]
+  },
+  {
+    "season": 1949,
     "opponent": "Chelsea",
     "performances": [
       {
