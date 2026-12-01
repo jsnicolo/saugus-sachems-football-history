@@ -1632,7 +1632,7 @@
       "record": "7 - 2",
       "league": "Northeastern Conference",
       "title": null,
-      "players": "George Riley (Captain), Joe Nelson, Malcolm Bisbee, Harry Gates, Red Doherty, Joe Scarozza, Edward Oljey, Woodman, O’Neill",
+      "players": "George Riley (Captain), Joe Nelson, Malcolm Bisbee, Harry Gates, Colman “Red” Doherty, Joe Scarozza, Edward Oljey, Woodman, O’Neill",
       "awards": null,
       "nickname": "Eagles",
       "sourceRow": 26,
@@ -1681,25 +1681,101 @@
       "record": "4 - 4 - 2",
       "league": "Northeastern Conference",
       "title": null,
-      "players": "Edward Oljey",
+      "players": "Edward “Eddie” Oljey (Captain), George Woodman, Raymond Collamore, John LaViska, James McGregor, Colman “Red” Doherty, Bernard Riley",
       "awards": null,
-      "nickname": "Eagles",
+      "nickname": "Warriors",
       "sourceRow": 27,
       "games": [
         {
-          "date": "—",
+          "date": "1932-09-24",
+          "opponent": "Angel Guardian",
+          "result": "L 0–3",
+          "status": "Daily Evening Item scorecard"
+        },
+        {
+          "date": "1932-10-01",
+          "opponent": "Gloucester",
+          "result": "W 7–0",
+          "status": "Contemporary game report"
+        },
+        {
+          "date": "1932-10-08",
+          "opponent": "Whitman",
+          "result": "L 6–12",
+          "status": "Daily Evening Item scorecard · date inferred"
+        },
+        {
+          "date": "1932-10-15",
+          "opponent": "Swampscott",
+          "result": "T 0–0",
+          "status": "Contemporary game report"
+        },
+        {
+          "date": "1932-10-22",
+          "opponent": "St. John’s High",
+          "result": "W 12–0",
+          "status": "Daily Evening Item scorecard · date inferred"
+        },
+        {
+          "date": "1932-10-29",
+          "opponent": "at Amesbury",
+          "result": "L 6–19",
+          "status": "Game report · season scorecard gives Saugus 0"
+        },
+        {
+          "date": "1932-11-05",
+          "opponent": "Walpole",
+          "result": "T 0–0",
+          "status": "Contemporary game report"
+        },
+        {
+          "date": "1932-11-11",
+          "opponent": "at Danvers",
+          "result": "L 0–33",
+          "status": "Contemporary game report"
+        },
+        {
+          "date": "1932-11-19",
+          "opponent": "at Winchester",
+          "result": "W 6–0",
+          "status": "Contemporary game report · date inferred"
+        },
+        {
+          "date": "1932-11-24",
           "opponent": "Mission High (Roxbury)",
           "result": "W 14–0",
-          "status": "Thanksgiving"
+          "status": "Thanksgiving · contemporary game report"
         }
       ],
-      "scheduleNote": "Partial schedule. Additional results are being documented.",
+      "scheduleNote": "The Nov. 23 Daily Evening Item scorecard lists nine games before Thanksgiving. Whitman and St. John’s High fit the Oct. 8 and Oct. 22 openings in the preseason schedule, respectively. The Winchester recap describes a Saturday road win in the last game before Thanksgiving, placing it in the Nov. 19 slot originally assigned to Manchester. These three dates are inferred. The Amesbury game report gives Saugus six points, which this schedule uses. The Thanksgiving preview’s scorecard gives Saugus zero. The ten results account for the published 4–4–2 record.",
       "seasonSources": [
         {
           "label": "Thanksgiving result · IMG_3294.jpg",
           "url": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/thanksgiving-IMG_3294.webp"
+        },
+        {
+          "label": "Contemporary preseason reports · Albion Rice’s lineup, announced schedule and Angel Guardian opener preview"
+        },
+        {
+          "label": "Daily Evening Item, Nov. 23, 1932 · Thanksgiving preview and season scorecard"
+        },
+        {
+          "label": "Contemporary game report · Saugus 7, Gloucester 0"
+        },
+        {
+          "label": "Contemporary game reports · Swampscott, Amesbury, Walpole and Danvers"
+        },
+        {
+          "label": "Contemporary game report · Saugus 6, Winchester 0"
+        },
+        {
+          "label": "Paul A. Haley · Thanksgiving game report, “Saugus Proves Proficient in Mud and Mire”"
+        },
+        {
+          "label": "Contemporary newspaper · “Doherty Heads Saugus High” · 1932 lettermen and election of the 1933 captain"
         }
-      ]
+      ],
+      "seasonNote": "Albion Rice’s Warriors finished 4–4–2 behind captain Edward “Eddie” Oljey, a fullback who also punted and kicked. Four regulars were sidelined by injury or illness ahead of the Stackpole Field opener, a 3–0 loss to Boston’s Angel Guardian. Against Gloucester the following week, Oljey went 60 yards off tackle in the opening two minutes and kicked the extra point for a 7–0 win. Saugus then lost 12–6 to Whitman.\n\nIn the 0–0 tie with Swampscott, end George Woodman intercepted a late pass and returned it to the two-yard line. Oljey gained a yard on the last play. Saugus followed with a 12–0 win over St. John’s High, then lost 19–6 at Amesbury, tied Walpole 0–0 at Stackpole Field and fell 33–0 at Danvers on Armistice Day.\n\nAt Winchester, Woodman recovered a fumble at midfield late in the third quarter. Saugus covered 50 yards in eight plays, with quarterback Walter Daniels scoring the only touchdown in a 6–0 win. On Thanksgiving morning at muddy Stackpole Field, Vincent Pendleton scored on the opening drive and John LaViska passed to Woodman for the extra point. After a Mission fumble in the third quarter, Oljey found Woodman downfield to help set up LaViska’s touchdown run. Oljey’s kick struck the goalpost and dropped over for the final point in a 14–0 win. It was Saugus’s fourth straight Thanksgiving victory over Mission High.\n\nThe postseason lettermen’s meeting named Colman “Red” Doherty captain for 1933. A junior guard, he had earned football letters in three seasons and had also lettered in baseball.\n\nThe seven graduating lettermen were captain Edward Oljey, George Woodman, Cecil MacDonald, Frank Randall, George Baker, Gordon Cochrane and John LaViska. The clipping spells LaViska’s surname LaVisko.\n\nThe 14 returning lettermen were James Conrad, Raymond Collamore, Colman “Red” Doherty, Bernard Riley, George Pierce, Edward Porter, Sandy McGregor, John Sketchley, Vincent Pendleton, Walter Daniels, George Pickering, Roland McNutt, Harold Hurlburt and Chester Popkowski."
     },
     {
       "year": 1933,
@@ -1707,8 +1783,8 @@
       "record": "2 - 6 - 2",
       "league": "Northeastern Conference",
       "title": null,
-      "players": "Vincent Pendleton, Dizzy Pierce, “Red” Doherty (captain, RG)",
-      "awards": "“Red” Doherty — Boston Globe All-Scholastic second team, right guard (1933).",
+      "players": "Vincent Pendleton, Dizzy Pierce, Colman “Red” Doherty (captain, RG)",
+      "awards": "Colman “Red” Doherty — Boston Globe All-Scholastic second team, right guard (1933).",
       "nickname": "Eagles",
       "sourceRow": 28,
       "games": [
@@ -1800,9 +1876,12 @@
         {
           "label": "Boston Globe · 1933 consensus ballot clipping",
           "url": "documents/1933-globe-consensus-ballot.webp"
+        },
+        {
+          "label": "Contemporary newspaper · “Doherty Heads Saugus High” · 1932 lettermen and election of the 1933 captain"
         }
       ],
-      "seasonNote": "Boston Globe Thanksgiving preview: season-to-date results (Saugus score first): Winchester 0–6; Lynn English 0–12; Gloucester 6–0; Angel Guardian 6–19; Newburyport 13–13; Amesbury 6–25; Swampscott 2–6; Marblehead 2–33; St. John's 31–0. Saugus closed the season at home against Danvers on Thanksgiving, November 30. A retrospective newspaper results table records a 0–0 tie, leaving Saugus at 2–6–2. The Boston Globe’s Thanksgiving preview confirms the matchup and home site.\n\nSeason scoring totals (from the 10 listed games): Saugus scored 66 points and allowed 114.\n\nSaugus back Vincent Pendleton received one vote in the Boston Globe’s 1933 consensus All-Scholastic balloting.",
+      "seasonNote": "Boston Globe Thanksgiving preview: season-to-date results (Saugus score first): Winchester 0–6; Lynn English 0–12; Gloucester 6–0; Angel Guardian 6–19; Newburyport 13–13; Amesbury 6–25; Swampscott 2–6; Marblehead 2–33; St. John's 31–0. Saugus closed the season at home against Danvers on Thanksgiving, November 30. A retrospective newspaper results table records a 0–0 tie, leaving Saugus at 2–6–2. The Boston Globe’s Thanksgiving preview confirms the matchup and home site.\n\nSeason scoring totals (from the 10 listed games): Saugus scored 66 points and allowed 114.\n\nSaugus back Vincent Pendleton received one vote in the Boston Globe’s 1933 consensus All-Scholastic balloting.\n\nColman “Red” Doherty was elected captain by the 1932 lettermen. He played right guard and earned Boston Globe second-team All-Scholastic honors in 1933.",
       "captainSource": "Contributor-supplied 1933 clipping, “Capt Doherty Star in Defeat,” identifies Capt. “Red” Doherty at right guard. Source-only image: 2389D0BE-E98B-4B2C-BD4F-DC3ED1B7B569.png; supplied November 7, 2026."
     },
     {

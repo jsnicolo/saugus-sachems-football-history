@@ -2972,14 +2972,14 @@
     },
     {
       "year": 1933,
-      "name": "“Red” Doherty",
+      "name": "Colman “Red” Doherty",
       "position": "Right guard",
-      "schoolClass": "",
+      "schoolClass": "Class of 1934",
       "publisher": "Boston Globe",
       "award": "All-Scholastic second team",
       "sourceUrl": "documents/1933-globe-red-doherty.webp",
       "sourceLabel": "Boston Globe · Dec. 4, 1933, p. 8 · original clipping",
-      "sourceNote": "Listed at R.G. under Second Team in the Globe All-Interscholastic Team. Contributor-supplied clipping; full given name and graduation year not established."
+      "sourceNote": "The Globe lists him at right guard on its second team. The newspaper report “Doherty Heads Saugus High” identifies him as Colman “Red” Doherty and records that he was a junior when elected captain after the 1932 season."
     },
     {
       "year": 1937,
@@ -3917,14 +3917,17 @@
     {
       "name": "Vincent Pendleton",
       "position": "Back",
-      "era": "1933",
+      "era": "1932–1933",
       "sortYear": 1933,
-      "bio": "Vincent Pendleton played in the backfield for Albion Rice’s 1933 Saugus High team. He received one vote among the backs in the Boston Globe’s consensus All-Scholastic balloting that season.",
+      "bio": "Vincent Pendleton lettered in 1932 and scored the opening touchdown in Saugus’s 14–0 Thanksgiving win over Mission High. Vincent Pendleton played in the backfield for Albion Rice’s 1933 Saugus High team. He received one vote among the backs in the Boston Globe’s consensus All-Scholastic balloting that season.",
       "source": "1933 Saugus season archive and Boston Globe consensus ballot.",
       "sources": [
         {
           "label": "Boston Globe · 1933 consensus ballot clipping",
           "url": "documents/1933-globe-consensus-ballot.webp"
+        },
+        {
+          "label": "Contemporary newspaper · “Doherty Heads Saugus High” · 1932 lettermen and election of the 1933 captain"
         }
       ]
     },

@@ -296,14 +296,35 @@
     ]
   },
   {
+    "year": 1932,
+    "captains": [
+      {
+        "name": "Edward “Eddie” Oljey",
+        "sources": [
+          {
+            "label": "Daily Evening Item, Nov. 23, 1932 · Thanksgiving preview and season scorecard"
+          },
+          {
+            "label": "Contemporary newspaper · “Doherty Heads Saugus High” · 1932 lettermen and election of the 1933 captain"
+          }
+        ],
+        "position": "Fullback",
+        "schoolClass": 1933
+      }
+    ]
+  },
+  {
     "year": 1933,
     "captains": [
       {
-        "name": "R. G. “Red” Doherty",
+        "name": "Colman “Red” Doherty",
         "sources": [
           {
             "label": "Gallery clipping or yearbook",
             "url": "photos/1933-globe-thanksgiving-preview.webp"
+          },
+          {
+            "label": "Contemporary newspaper · “Doherty Heads Saugus High” · 1932 lettermen and election of the 1933 captain"
           }
         ],
         "position": "Right guard",

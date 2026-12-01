@@ -254,6 +254,114 @@
     ]
   },
   {
+    "season": 1932,
+    "opponent": "Gloucester",
+    "performances": [
+      {
+        "player": "Edward Oljey",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "extraPoints": 1,
+          "points": 7
+        },
+        "source": {
+          "label": "Contemporary game report · Saugus 7, Gloucester 0"
+        },
+        "note": "Scored on a 60-yard run and kicked the extra point."
+      }
+    ]
+  },
+  {
+    "season": 1932,
+    "opponent": "Swampscott",
+    "performances": [
+      {
+        "player": "George Woodman",
+        "stats": {
+          "interceptions": 1
+        },
+        "source": {
+          "label": "Contemporary game report · Saugus 0, Swampscott 0"
+        },
+        "note": "Returned a late interception to the two-yard line."
+      }
+    ]
+  },
+  {
+    "season": 1932,
+    "opponent": "Winchester",
+    "performances": [
+      {
+        "player": "George Woodman",
+        "stats": {
+          "fumbleRecoveries": 1
+        },
+        "source": {
+          "label": "Contemporary game report · Saugus 6, Winchester 0"
+        },
+        "note": "Recovered a fumble at midfield to set up the winning drive."
+      },
+      {
+        "player": "Walter Daniels",
+        "stats": {
+          "points": 6
+        },
+        "source": {
+          "label": "Contemporary game report · Saugus 6, Winchester 0"
+        },
+        "note": "Scored the only touchdown after Saugus drove 50 yards in eight plays."
+      }
+    ]
+  },
+  {
+    "season": 1932,
+    "opponent": "Mission High (Roxbury)",
+    "performances": [
+      {
+        "player": "Vincent Pendleton",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Paul A. Haley · Thanksgiving game report, “Saugus Proves Proficient in Mud and Mire”"
+        }
+      },
+      {
+        "player": "John LaViska",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Paul A. Haley · Thanksgiving game report, “Saugus Proves Proficient in Mud and Mire”"
+        }
+      },
+      {
+        "player": "George Woodman",
+        "stats": {
+          "extraPoints": 1,
+          "points": 1
+        },
+        "source": {
+          "label": "Paul A. Haley · Thanksgiving game report, “Saugus Proves Proficient in Mud and Mire”"
+        },
+        "note": "Caught LaViska’s pass for the extra point."
+      },
+      {
+        "player": "Edward Oljey",
+        "stats": {
+          "extraPoints": 1,
+          "points": 1
+        },
+        "source": {
+          "label": "Paul A. Haley · Thanksgiving game report, “Saugus Proves Proficient in Mud and Mire”"
+        },
+        "note": "Kicked the extra point after LaViska’s touchdown."
+      }
+    ]
+  },
+  {
     "season": 1938,
     "opponent": "Melrose",
     "performances": [

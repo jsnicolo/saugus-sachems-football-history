@@ -201,10 +201,22 @@
     "year": 1932,
     "opponent": "Mission High (Roxbury)",
     "result": "W 14–0",
-    "status": "Historical table, visually checked",
-    "note": "Pre-Peabody Thanksgiving table; publication date cropped. Retrospective source; contemporary confirmation welcome.",
+    "status": "Contemporary newspaper result",
+    "note": "Nov. 24 at Stackpole Field. Vincent Pendleton and John LaViska ran for touchdowns. LaViska passed to George Woodman for the first extra point, and captain Eddie Oljey kicked the second. The game was Saugus’s fourth straight Thanksgiving win over Mission High.",
     "sourceFile": "IMG_3294.jpg",
-    "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/thanksgiving-IMG_3294.webp"
+    "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/thanksgiving-IMG_3294.webp",
+    "sources": [
+      {
+        "label": "Daily Evening Item, Nov. 23, 1932 · Thanksgiving preview and season scorecard"
+      },
+      {
+        "label": "Paul A. Haley · Thanksgiving game report, “Saugus Proves Proficient in Mud and Mire”"
+      },
+      {
+        "label": "Historical Thanksgiving score table",
+        "url": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/thanksgiving-IMG_3294.webp"
+      }
+    ]
   },
   {
     "year": 1933,
@@ -243,9 +255,18 @@
     "status": "Contemporary yearbook · later account differs",
     "note": "The 1937 Tontoquonian’s review of the fall 1936 football season gives a 6–6 tie, and the later historical score table agrees. A 1938 newspaper column recalling earlier meetings suggests a 0–0 score. The season archive follows the yearbook.",
     "sources": [
-      {"label": "1937 Tontoquonian · fall 1936 football review, p. 40", "url": "https://archive.org/details/tontoquonian1937saug"},
-      {"label": "1938 newspaper retrospective", "url": "photos/review-withdrawal.webp"},
-      {"label": "Boston Globe · 1936 Thanksgiving preview", "url": "photos/1936-globe-thanksgiving-preview.webp"}
+      {
+        "label": "1937 Tontoquonian · fall 1936 football review, p. 40",
+        "url": "https://archive.org/details/tontoquonian1937saug"
+      },
+      {
+        "label": "1938 newspaper retrospective",
+        "url": "photos/review-withdrawal.webp"
+      },
+      {
+        "label": "Boston Globe · 1936 Thanksgiving preview",
+        "url": "photos/1936-globe-thanksgiving-preview.webp"
+      }
     ]
   },
   {
