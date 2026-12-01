@@ -132,6 +132,22 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
   }
   .archive-nav a{flex:none}
 }
+
+#single-game-stats .tablewrap td{overflow-wrap:normal;word-break:normal}
+#singleGameRows td:nth-child(5){font-weight:750;font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(max-width:700px){
+  #single-game-stats .tablewrap{max-height:none;overflow:visible;border:0}
+  #single-game-stats table,#singleGameRows{display:block;width:100%;background:transparent}
+  #single-game-stats thead{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+  #singleGameRows tr{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:4px 12px;margin-bottom:10px;padding:12px;border:1px solid var(--line);border-radius:8px;background:#fff}
+  #singleGameRows td,#singleGameRows td:first-child{display:block;min-width:0;padding:0;border:0;color:inherit}
+  #singleGameRows td:nth-child(1){grid-row:2;grid-column:2;text-align:right}
+  #singleGameRows td:nth-child(2){grid-row:2;grid-column:1}
+  #singleGameRows td:nth-child(3){grid-row:1;grid-column:1/-1;color:var(--red);font-size:1.0625rem;font-weight:750}
+  #singleGameRows td:nth-child(4){grid-row:3;grid-column:1}
+  #singleGameRows td:nth-child(5){grid-row:3;grid-column:2;text-align:right}
+  #singleGameRows td:nth-child(6){grid-row:4;grid-column:1/-1}
+}
 </style><!-- 2003-2004 season-data publication refresh: 2026-11-18 -->
 </head><body><header><a class="brand" href="#"><img class="brand-emblem" src="logos/sachems-headdress-red-white.webp" alt="">SAUGUS FOOTBALL ARCHIVE</a></header><nav class="archive-nav" aria-label="Main navigation"><a href="#memorable">Memorable Games</a><a href="#seasons">Seasons</a><a href="#thanksgiving">Thanksgiving</a><a href="#championships">Championships</a><a href="#captains">Captains</a><a href="#honors">Honors</a><a href="#alumni">Alumni</a><a href="#college-alumni">College & Beyond</a><a href="#hall-of-fame">Hall of Fame</a><a href="#head-coaches">Head Coaches</a><a href="#notable-assistant-coaches">Notable Assistant Coaches</a><a href="#athletic-directors">Athletic Directors</a><a href="#player-stats">Player Stats</a><a href="#gallery">Newspaper Clippings &amp; Photos</a><a href="#history">The history</a><a href="#sources">Sources</a></nav>
 <script>
