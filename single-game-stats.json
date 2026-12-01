@@ -651,17 +651,133 @@
   },
   {
     "season": 1944,
+    "opponent": "Watertown",
+    "performances": [
+      {
+        "player": "Bob Kane",
+        "stats": {
+          "rushingTouchdowns": 2,
+          "points": 12
+        },
+        "source": {
+          "label": "Newspaper game report · Watertown, Sept. 23 game",
+          "url": "sources/1944-september-october-clippings.txt"
+        }
+      },
+      {
+        "player": "Frank Pyszko",
+        "stats": {
+          "interceptions": 1
+        },
+        "source": {
+          "label": "Newspaper game report · Watertown, Sept. 23 game",
+          "url": "sources/1944-september-october-clippings.txt"
+        }
+      },
+      {
+        "player": "Art Spinney",
+        "stats": {
+          "extraPoints": 1,
+          "points": 1
+        },
+        "source": {
+          "label": "Newspaper game report · Watertown, Sept. 23 game",
+          "url": "sources/1944-september-october-clippings.txt"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1944,
+    "opponent": "Beverly",
+    "performances": [
+      {
+        "player": "Frank Pyszko",
+        "stats": {
+          "rushingTouchdowns": 3,
+          "points": 18
+        },
+        "source": {
+          "label": "Newspaper game report · Beverly, Sept. 29 game",
+          "url": "sources/1944-september-october-clippings.txt"
+        }
+      },
+      {
+        "player": "Charlie Sampson",
+        "stats": {
+          "kickoffReturnTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Newspaper game report · Beverly, Sept. 29 game",
+          "url": "sources/1944-september-october-clippings.txt"
+        }
+      },
+      {
+        "player": "Bob Kane",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "extraPoints": 1,
+          "points": 7
+        },
+        "source": {
+          "label": "Newspaper game report · Beverly, Sept. 29 game",
+          "url": "sources/1944-september-october-clippings.txt"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1944,
     "opponent": "Chelsea",
     "performances": [
       {
         "player": "Frank Pyszko",
         "stats": {
           "rushingTouchdowns": 1,
-          "points": 6
+          "points": 6,
+          "completions": 3
         },
         "source": {
           "label": "Ernest Dalton game report",
           "url": "photos/1944-saugus-chelsea-game-report.webp"
+        }
+      },
+      {
+        "player": "Art Spinney",
+        "stats": {
+          "receptions": 3
+        },
+        "source": {
+          "label": "Daily Evening Item · Chelsea, Oct. 7, 1944",
+          "url": "sources/1944-september-october-clippings.txt"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1944,
+    "opponent": "Amesbury",
+    "performances": [
+      {
+        "player": "Frank Pyszko",
+        "stats": {
+          "passingTouchdowns": 1
+        },
+        "source": {
+          "label": "1945 Tontoquonian · opening victories",
+          "url": "photos/folio-IMG_2763.webp"
+        }
+      },
+      {
+        "player": "Art Spinney",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "1945 Tontoquonian · opening victories",
+          "url": "photos/folio-IMG_2763.webp"
         }
       }
     ]

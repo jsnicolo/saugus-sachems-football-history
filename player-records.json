@@ -26368,7 +26368,7 @@
         "Passing Yards": 40,
         "Passing Touchdowns": 4,
         "Completions": 7,
-        "Conversion Passes": 2
+        "Conversion Passes": 3
       },
       "statSources": {
         "Passing Yards": {
@@ -26387,9 +26387,10 @@
           "note": "Four scoring throws: one at Amesbury, two against Lynn Classical and one at Wakefield. Yardage covers the three with stated distances. The two conversion passes at Wakefield were worth one point each."
         },
         "Conversion Passes": {
-          "clipping": "Contributed 1944 newspaper game reports and Tontoquonian season recaps · Chelsea · IMG_3879, Amesbury · 1945 Tontoquonian, Lynn Classical · IMG_3885, Wakefield · IMG_3887",
+          "clipping": "Contributed 1944 newspaper game reports and Tontoquonian season recaps · Chelsea · IMG_3879, Amesbury · 1945 Tontoquonian, Lynn Classical · IMG_3885, Wakefield · IMG_3887 · September 1944 game reports (Watertown)",
           "partial": true,
-          "note": "Four scoring throws: one at Amesbury, two against Lynn Classical and one at Wakefield. Yardage covers the three with stated distances. The two conversion passes at Wakefield were worth one point each."
+          "note": "One against Watertown and two against Wakefield.",
+          "url": "sources/1944-september-october-clippings.txt"
         }
       }
     },
@@ -26399,19 +26400,21 @@
       "name": "Frank Pyzsko",
       "schoolClass": "",
       "values": {
-        "Rushing Yards": 31,
-        "Rushing Touchdowns": 5
+        "Rushing Yards": 44,
+        "Rushing Touchdowns": 8
       },
       "statSources": {
         "Rushing Yards": {
-          "clipping": "Contributed 1944 newspaper game reports and Tontoquonian season recaps · Chelsea · IMG_3879, Melrose · IMG_3882, Lynn Classical · IMG_3885, Wakefield · IMG_3887",
+          "clipping": "Contributed 1944 newspaper game reports and Tontoquonian season recaps · Chelsea · IMG_3879, Melrose · IMG_3882, Lynn Classical · IMG_3885, Wakefield · IMG_3887 · September 1944 game reports (Beverly)",
           "partial": true,
-          "note": "Scoring runs of 18, 8, 2 and 3 yards plus a second rushing touchdown against Lynn Classical with no distance given."
+          "note": "Includes three Beverly touchdowns, two from the 1 and 12; the third distance is unspecified. Yardage covers scoring runs with stated distances.",
+          "url": "sources/1944-september-october-clippings.txt"
         },
         "Rushing Touchdowns": {
-          "clipping": "Contributed 1944 newspaper game reports and Tontoquonian season recaps · Chelsea · IMG_3879, Melrose · IMG_3882, Lynn Classical · IMG_3885, Wakefield · IMG_3887",
+          "clipping": "Contributed 1944 newspaper game reports and Tontoquonian season recaps · Chelsea · IMG_3879, Melrose · IMG_3882, Lynn Classical · IMG_3885, Wakefield · IMG_3887 · September 1944 game reports (Beverly)",
           "partial": true,
-          "note": "Scoring runs of 18, 8, 2 and 3 yards plus a second rushing touchdown against Lynn Classical with no distance given."
+          "note": "Includes three Beverly touchdowns, two from the 1 and 12; the third distance is unspecified. Yardage covers scoring runs with stated distances.",
+          "url": "sources/1944-september-october-clippings.txt"
         }
       }
     },
@@ -26421,13 +26424,14 @@
       "name": "Frank Pyzsko",
       "schoolClass": "",
       "values": {
-        "Interceptions": 5
+        "Interceptions": 6
       },
       "statSources": {
         "Interceptions": {
-          "clipping": "Contributed 1944 newspaper game reports and Tontoquonian season recaps · Melrose · IMG_3882",
+          "clipping": "Contributed 1944 newspaper game reports and Tontoquonian season recaps · Melrose · IMG_3882 · September 1944 game reports (Watertown)",
           "partial": true,
-          "note": "Gene Mack’s report credits him with five interceptions against Melrose."
+          "note": "Five against Melrose and one against Watertown.",
+          "url": "sources/1944-september-october-clippings.txt"
         }
       }
     },
@@ -26452,19 +26456,21 @@
       "name": "Frank Pyzsko",
       "schoolClass": "",
       "values": {
-        "Total Touchdowns": 10,
-        "Points": 61
+        "Total Touchdowns": 13,
+        "Points": 79
       },
       "statSources": {
         "Total Touchdowns": {
-          "clipping": "Contributed 1944 newspaper game reports and Tontoquonian season recaps · Chelsea · IMG_3879, Melrose · IMG_3882, Newburyport · IMG_3884, Lynn Classical · IMG_3885, Swampscott · IMG_3886, Wakefield · IMG_3887",
+          "clipping": "Contributed 1944 newspaper game reports and Tontoquonian season recaps · Chelsea · IMG_3879, Melrose · IMG_3882, Newburyport · IMG_3884, Lynn Classical · IMG_3885, Swampscott · IMG_3886, Wakefield · IMG_3887 · September 1944 game reports (Beverly)",
           "partial": true,
-          "note": "Six games document ten touchdowns and a point-after kick. Passing touchdowns are credited under Passing."
+          "note": "Documented touchdowns include three rushing scores against Beverly. Points include a point-after kick.",
+          "url": "sources/1944-september-october-clippings.txt"
         },
         "Points": {
-          "clipping": "Contributed 1944 newspaper game reports and Tontoquonian season recaps · Chelsea · IMG_3879, Melrose · IMG_3882, Newburyport · IMG_3884, Lynn Classical · IMG_3885, Swampscott · IMG_3886, Wakefield · IMG_3887",
+          "clipping": "Contributed 1944 newspaper game reports and Tontoquonian season recaps · Chelsea · IMG_3879, Melrose · IMG_3882, Newburyport · IMG_3884, Lynn Classical · IMG_3885, Swampscott · IMG_3886, Wakefield · IMG_3887 · September 1944 game reports (Beverly)",
           "partial": true,
-          "note": "Six games document ten touchdowns and a point-after kick. Passing touchdowns are credited under Passing."
+          "note": "Documented touchdowns include three rushing scores against Beverly. Points include a point-after kick.",
+          "url": "sources/1944-september-october-clippings.txt"
         }
       }
     },
@@ -26502,19 +26508,21 @@
       "name": "Bob Kane",
       "schoolClass": "",
       "values": {
-        "Rushing Touchdowns": 2,
-        "Rushing Yards": 3
+        "Rushing Touchdowns": 5,
+        "Rushing Yards": 28
       },
       "statSources": {
         "Rushing Touchdowns": {
-          "clipping": "Contributed 1944 newspaper game reports and Tontoquonian season recaps · Melrose · IMG_3882, Wakefield · IMG_3887",
+          "clipping": "Contributed 1944 newspaper game reports and Tontoquonian season recaps · Melrose · IMG_3882, Wakefield · IMG_3887 · September 1944 game reports (Watertown and Beverly)",
           "partial": true,
-          "note": "The Wakefield touchdown was a three-yard run. The Melrose report describes Kane’s reverse runs and credits him with a touchdown, without a distance."
+          "note": "Includes runs of 1 and 4 yards against Watertown and 20 yards against Beverly, plus previously documented Melrose and Wakefield scores. Yardage covers scoring runs with stated distances.",
+          "url": "sources/1944-september-october-clippings.txt"
         },
         "Rushing Yards": {
-          "clipping": "Contributed 1944 newspaper game reports and Tontoquonian season recaps · Melrose · IMG_3882, Wakefield · IMG_3887",
+          "clipping": "Contributed 1944 newspaper game reports and Tontoquonian season recaps · Melrose · IMG_3882, Wakefield · IMG_3887 · September 1944 game reports (Watertown and Beverly)",
           "partial": true,
-          "note": "The Wakefield touchdown was a three-yard run. The Melrose report describes Kane’s reverse runs and credits him with a touchdown, without a distance."
+          "note": "Includes runs of 1 and 4 yards against Watertown and 20 yards against Beverly, plus previously documented Melrose and Wakefield scores. Yardage covers scoring runs with stated distances.",
+          "url": "sources/1944-september-october-clippings.txt"
         }
       }
     },
@@ -26546,12 +26554,13 @@
       "name": "Bob Kane",
       "schoolClass": "",
       "values": {
-        "Extra Points": 1
+        "Extra Points": 2
       },
       "statSources": {
         "Extra Points": {
-          "clipping": "Contributed 1944 newspaper game reports and Tontoquonian season recaps · Swampscott · IMG_3886",
-          "partial": true
+          "clipping": "Contributed 1944 newspaper game reports and Tontoquonian season recaps · Swampscott · IMG_3886 · September 1944 game reports (Beverly)",
+          "partial": true,
+          "url": "sources/1944-september-october-clippings.txt"
         }
       }
     },
@@ -26561,17 +26570,19 @@
       "name": "Bob Kane",
       "schoolClass": "",
       "values": {
-        "Total Touchdowns": 7,
-        "Points": 43
+        "Total Touchdowns": 10,
+        "Points": 62
       },
       "statSources": {
         "Total Touchdowns": {
-          "clipping": "Contributed 1944 newspaper game reports and Tontoquonian season recaps · Melrose · IMG_3882, Newburyport · IMG_3884, Lynn Classical · IMG_3885, Swampscott · IMG_3886, Wakefield · IMG_3887",
-          "partial": true
+          "clipping": "Contributed 1944 newspaper game reports and Tontoquonian season recaps · Melrose · IMG_3882, Newburyport · IMG_3884, Lynn Classical · IMG_3885, Swampscott · IMG_3886, Wakefield · IMG_3887 · September 1944 game reports (Watertown and Beverly)",
+          "partial": true,
+          "url": "sources/1944-september-october-clippings.txt"
         },
         "Points": {
-          "clipping": "Contributed 1944 newspaper game reports and Tontoquonian season recaps · Melrose · IMG_3882, Newburyport · IMG_3884, Lynn Classical · IMG_3885, Swampscott · IMG_3886, Wakefield · IMG_3887",
-          "partial": true
+          "clipping": "Contributed 1944 newspaper game reports and Tontoquonian season recaps · Melrose · IMG_3882, Newburyport · IMG_3884, Lynn Classical · IMG_3885, Swampscott · IMG_3886, Wakefield · IMG_3887 · September 1944 game reports (Watertown and Beverly)",
+          "partial": true,
+          "url": "sources/1944-september-october-clippings.txt"
         }
       }
     },
@@ -26635,8 +26646,8 @@
       "schoolClass": "",
       "values": {
         "Total Touchdowns": 3,
-        "Points": 20,
-        "Conversions (type unspecified)": 2
+        "Points": 21,
+        "Conversions (type unspecified)": 3
       },
       "statSources": {
         "Total Touchdowns": {
@@ -26645,14 +26656,16 @@
           "note": "Three touchdown catches and two one-point conversion catches."
         },
         "Points": {
-          "clipping": "Contributed 1944 newspaper game reports and Tontoquonian season recaps · Amesbury · 1945 Tontoquonian, Lynn Classical · IMG_3885, Wakefield · IMG_3887",
+          "clipping": "Contributed 1944 newspaper game reports and Tontoquonian season recaps · Amesbury · 1945 Tontoquonian, Lynn Classical · IMG_3885, Wakefield · IMG_3887 · September 1944 game reports (Watertown)",
           "partial": true,
-          "note": "Three touchdown catches and two one-point conversion catches."
+          "note": "Three touchdown catches and three one-point conversion catches.",
+          "url": "sources/1944-september-october-clippings.txt"
         },
         "Conversions (type unspecified)": {
-          "clipping": "Contributed 1944 newspaper game reports and Tontoquonian season recaps · Amesbury · 1945 Tontoquonian, Lynn Classical · IMG_3885, Wakefield · IMG_3887",
+          "clipping": "Contributed 1944 newspaper game reports and Tontoquonian season recaps · Amesbury · 1945 Tontoquonian, Lynn Classical · IMG_3885, Wakefield · IMG_3887 · September 1944 game reports (Watertown)",
           "partial": true,
-          "note": "Three touchdown catches and two one-point conversion catches."
+          "note": "Three touchdown catches and three one-point conversion catches.",
+          "url": "sources/1944-september-october-clippings.txt"
         }
       }
     },
@@ -28615,13 +28628,21 @@
       "year": 1944,
       "schoolClass": "",
       "values": {
-        "Kickoff Return Yards": 80
+        "Kickoff Return Yards": 80,
+        "Kickoff Return Touchdowns": 1
       },
       "statSources": {
         "Kickoff Return Yards": {
           "partial": true,
-          "clipping": "1945 Tontoquonian Football Folio (contributed scans)",
-          "note": "Beverly; touchdown not explicitly stated"
+          "clipping": "1945 Tontoquonian Football Folio (contributed scans) · September 1944 game reports (Beverly)",
+          "note": "80-yard touchdown on the second-half kickoff.",
+          "url": "sources/1944-september-october-clippings.txt"
+        },
+        "Kickoff Return Touchdowns": {
+          "partial": true,
+          "clipping": "September and October 1944 newspaper clippings · September 1944 game reports (Beverly)",
+          "url": "sources/1944-september-october-clippings.txt",
+          "note": "80-yard touchdown on the second-half kickoff."
         }
       }
     },
@@ -29057,6 +29078,30 @@
           "partial": true,
           "clipping": "“Salem’s Passing Wrecks Saugus” (Nov. 12, 1960 game) and “Carr’s 2 TDs Lead Saugus Over Peabody” (Nov. 25 dateline, 1960)",
           "note": "Caught one two-point conversion pass in each game."
+        }
+      }
+    },
+    {
+      "category": "Scoring",
+      "year": 1944,
+      "name": "Charlie Sampson",
+      "schoolClass": "",
+      "values": {
+        "Total Touchdowns": 1,
+        "Points": 6
+      },
+      "statSources": {
+        "Total Touchdowns": {
+          "clipping": "September 1944 Beverly game report",
+          "partial": true,
+          "url": "sources/1944-september-october-clippings.txt",
+          "note": "80-yard kickoff return touchdown."
+        },
+        "Points": {
+          "clipping": "September 1944 Beverly game report",
+          "partial": true,
+          "url": "sources/1944-september-october-clippings.txt",
+          "note": "80-yard kickoff return touchdown."
         }
       }
     }
