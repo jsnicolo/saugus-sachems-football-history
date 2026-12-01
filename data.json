@@ -341,8 +341,8 @@
       "players": "Gibson, Knox, Downey, Flaherty, Gill, Fred Forristall, Carl Morse Knight, Douglass Evans, Chauncy Whittredge, Weeks, Dinsmore",
       "awards": null,
       "nickname": null,
-      "seasonNote": "The Gloucester box score lists Saugus’s eleven by surname: Gibson (left end), Knox (left tackle), Downey (left guard), Flaherty (center), Gill (right guard), Forestall (right tackle), Knight (right end), Evans (quarterback), Whittredge (right halfback), Weeks (left halfback) and Dinsmore (fullback). Gloucester won 53–0 at Stage Fort on Oct. 9 in its second game of the season. The box score credits Gloucester fullback Parmenter with three touchdowns and Cameron with two touchdowns and a field goal. The teams played periods of 20 and 15 minutes. The 1908 commencement list identifies Fred Edwin Forristall and Chauncy Vaughn Whittredge, and the 1909 list identifies Douglass Chapman Evans. The 1908 captaincy report names Carl Morse Knight and places him at Saugus High the previous season. The 1909 commencement program calls him Carroll Morse Knight. Other school records give possible matches for Gibson (Harry) and Flaherty (James Edward). Both William Nason Dinsmore and Royal Pillsbury Dinsmore appear in commencement records from the era, so the fullback’s first name is unresolved.",
-      "scheduleNote": "One game documented. The Oct. 9 dateline appears in the clipping, and Sal Nicolo identified the season as 1907.",
+      "seasonNote": "A “High School Notes” item reported plans for a fall baseball league in place of football and named Saugus High among the proposed participants. The Oct. 10 football report explicitly identifies Saugus High School and records its 53–0 loss to Gloucester High at Stage Fort on Oct. 9. The reports establish that a Saugus High eleven played, while the status of a regular varsity schedule remains unclear.\n\nThe Gloucester box score lists Saugus’s eleven by surname: Gibson (left end), Knox (left tackle), Downey (left guard), Flaherty (center), Gill (right guard), Forestall (right tackle), Knight (right end), Evans (quarterback), Whittredge (right halfback), Weeks (left halfback) and Dinsmore (fullback). It was Gloucester’s second game of the season. The box score credits Gloucester fullback Parmenter with three touchdowns and Cameron with two touchdowns and a field goal. The teams played periods of 20 and 15 minutes. The 1908 commencement list identifies Fred Edwin Forristall and Chauncy Vaughn Whittredge, and the 1909 list identifies Douglass Chapman Evans. A Dec. 24, 1907, report says Saugus High had organized its 1908 football team and unanimously elected Carl Morse Knight (Class of 1909) captain. The 1909 commencement program calls him Carroll Morse Knight. Other school records give possible matches for Gibson (Harry) and Flaherty (James Edward). Both William Nason Dinsmore and Royal Pillsbury Dinsmore appear in commencement records from the era, so the fullback’s first name is unresolved.",
+      "scheduleNote": "One football game is documented. The Oct. 10 report carries an Oct. 9 game dateline. A regular varsity schedule and full season record remain unverified.",
       "games": [
         {
           "date": "Oct. 9",
@@ -353,7 +353,7 @@
       ],
       "seasonSources": [
         {
-          "label": "Gloucester 53, Saugus 0 · game report and lineup",
+          "label": "Oct. 10, 1907 · Gloucester High 53, Saugus High 0 · Oct. 9 game report and lineups",
           "url": "documents/1907-gloucester-result-lineup.webp"
         },
         {
@@ -365,12 +365,15 @@
           "url": "https://ldsgenealogy.com/MA/books/Town-annual-report-of-Saugus-1909-part-18.htm"
         },
         {
-          "label": "1908 captaincy report · Carl Morse Knight",
+          "label": "Dec. 24, 1907 dateline · Carl Morse Knight elected 1908 captain",
           "url": "photos/contributed-2548.webp"
         },
         {
           "label": "1910 Saugus High commencement program · Flaherty and Royal Dinsmore",
           "url": "https://ldsgenealogy.com/MA/books/Town-annual-report-of-Saugus-1910-part-21.htm"
+        },
+        {
+          "label": "“High School Notes” · proposed fall baseball league including Saugus High · issue date unknown"
         }
       ]
     },
