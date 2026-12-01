@@ -60,40 +60,71 @@
     {
       "year": 1903,
       "coach": null,
-      "record": null,
+      "record": "0–1–1 (partial)",
       "league": "Middlesex Interscholastic League",
       "title": null,
-      "players": null,
-      "seasonNote": "Three home matchups appear in the surviving schedule notices. Reading High was listed for Tuesday in the Middlesex Interscholastic League. Revere High was listed for Wednesday in the same weekly schedule. Kenwood Academy was listed at Saugus on Thanksgiving Day, Nov. 26.",
-      "scheduleNote": "Two notices list Reading at Saugus, one in the weekly schedule and one in “Football Games Today.” They are grouped as one matchup in this log. The publication dates for the two Reading notices are unverified. The Thanksgiving listing is dated by the Dartmouth–Brown game at Manchester, N.H., which Brown’s record book places on Nov. 26, 1903. Results remain unknown for all three matchups.",
+      "players": "McCullough, Bryant, Curtis, Parker, Cheeney, Staples, Edmonds, Graves, Lyons, Milligan, Towle",
+      "recordNote": "Two scores are documented. The full season record is unknown.",
+      "seasonNote": "Saugus High played Swampscott High at Harris Field, as reported Oct. 10. Reading High was listed at Saugus for a Middlesex Interscholastic League game on Oct. 16. Swampscott High won 6–0 at Phillips Field on Oct. 24. Rolly Thomson scored the touchdown and Connors kicked the point after. In a separate game at Saugus, the Swampscott Athletics and Saugus High played to a scoreless tie. The report says neither team threatened to score and lists Graves at quarterback, Lyons and Milligan at halfback, and Towle at fullback for Saugus. A Nov. 23 preview listed Kenwood Academy at Saugus for Thanksgiving Day, Nov. 26.",
+      "scheduleNote": "The undated weekly schedule also listed Reading for a Tuesday and Revere for a Wednesday, both at Saugus. The Tuesday Reading notice may refer to the same matchup as the Oct. 16 listing. The Swampscott Athletics report places the tie on the preceding Saturday. Its issue date still needs confirmation, which would place the game on Oct. 31 or Nov. 7. Final scores are unknown for the Harris Field game and the Reading, Revere and Kenwood matchups.",
       "games": [
         {
-          "date": "Tuesday · date unknown",
+          "date": "Oct. 10",
+          "opponent": "Swampscott High",
+          "result": "—",
+          "status": "Played at Harris Field · score unknown"
+        },
+        {
+          "date": "Oct. 16",
           "opponent": "Reading High",
           "result": "—",
           "status": "Scheduled only · Middlesex Interscholastic League"
         },
         {
-          "date": "Wednesday · date unknown",
-          "opponent": "Revere High",
-          "result": "—",
-          "status": "Scheduled only"
+          "date": "Oct. 24",
+          "opponent": "at Swampscott High",
+          "result": "L 0–6",
+          "status": "Newspaper result · Phillips Field"
+        },
+        {
+          "date": "Oct. 31 or Nov. 7",
+          "opponent": "Swampscott Athletics",
+          "result": "T 0–0",
+          "status": "Newspaper result · played at Saugus · exact date unverified"
         },
         {
           "date": "Nov. 26",
           "opponent": "Kenwood Academy",
           "result": "—",
           "status": "Scheduled only · Thanksgiving"
+        },
+        {
+          "date": "Wednesday · date unknown",
+          "opponent": "Revere High",
+          "result": "—",
+          "status": "Scheduled only"
         }
       ],
       "seasonSources": [
         {
-          "label": "“In the Triangular” · weekly schedule for Reading and Revere · publication date unknown",
-          "url": "documents/1903-reading-revere-weekly-schedule.webp"
+          "label": "Oct. 10, 1903 · Swampscott High at Harris Field"
         },
         {
-          "label": "“Football Games Today” · Reading at Saugus · publication date unknown",
+          "label": "Oct. 16, 1903 · “Football Games Today” · Reading at Saugus",
           "url": "documents/1903-reading-game-day.webp"
+        },
+        {
+          "label": "Oct. 26, 1903 · “Football” · Swampscott High 6, Saugus High 0 at Phillips Field"
+        },
+        {
+          "label": "“Football” · Swampscott Athletics 0, Saugus High 0 · report and lineups · issue date unconfirmed"
+        },
+        {
+          "label": "Nov. 23, 1903 · “Thanksgiving Day Games” · Kenwood Academy at Saugus"
+        },
+        {
+          "label": "“In the Triangular” · weekly schedule for Reading and Revere · publication date unknown",
+          "url": "documents/1903-reading-revere-weekly-schedule.webp"
         },
         {
           "label": "Thanksgiving football listings · Nov. 26, 1903 schedule · issue date unverified",
