@@ -3020,16 +3020,17 @@
       {
         "player": "Steve Peach",
         "stats": {
-          "passingYards": 245,
+          "completions": 17,
+          "passingYards": 258,
           "passingTouchdowns": 2,
           "rushingTouchdowns": 2,
           "extraPoints": 1,
           "points": 13
         },
         "source": {
-          "label": "Boston Globe game report",
-          "url": "photos/1979-saugus-upsets-lynn-classical.webp"
-        }
+          "label": "Daily Evening Item, Dec. 29, 1999, p. E6 · Saugus–Classical Football: 1979"
+        },
+        "note": "The Item supplies the 17-of-28 passing line. The contemporary Boston Globe game report documents the two rushing touchdowns and the extra point."
       },
       {
         "player": "Joe Gillis",
