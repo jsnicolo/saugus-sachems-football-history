@@ -1538,19 +1538,35 @@
     },
     {
       "name": "Eugene Decereau",
-      "position": "OL",
+      "position": "Left tackle",
       "schoolClass": "Sr",
       "year": 1947,
       "publisher": "Lynn Item",
-      "row": 114
+      "row": 114,
+      "award": "Lynn Item All-Scholastic first team",
+      "sourceUrl": "photos/era-IMG_3339.webp",
+      "sourceLabel": "Daily Evening Item, Dec. 1, 1947, p. 10 · Classical Places Four on Item’s All-Scholastic"
     },
     {
       "name": "George Laskey",
-      "position": "FB",
+      "position": "Fullback",
       "schoolClass": "Sr",
       "year": 1947,
       "publisher": "Lynn Item",
-      "row": 115
+      "row": 115,
+      "award": "Lynn Item All-Scholastic first team",
+      "sourceUrl": "photos/era-IMG_3339.webp",
+      "sourceLabel": "Daily Evening Item, Dec. 1, 1947, p. 10 · Classical Places Four on Item’s All-Scholastic"
+    },
+    {
+      "name": "Alan Speak",
+      "position": "Center",
+      "schoolClass": "Sr",
+      "year": 1947,
+      "publisher": "Lynn Item",
+      "award": "Lynn Item All-Scholastic second team",
+      "sourceLabel": "Daily Evening Item, Dec. 1, 1947, p. 10 · Classical Places Four on Item’s All-Scholastic",
+      "sourceNote": "The Item printed his first name as Allen. The Saugus game archive uses Alan."
     },
     {
       "name": "Andy Forti",
@@ -4359,10 +4375,13 @@
       "name": "John “Iron Mike” Harrington",
       "position": "Halfback / Co-Captain",
       "schoolClass": "1942",
-      "bio": "The Boston Globe listed Harrington at quarterback in the 1937 Thanksgiving lineup as a freshman. As a sophomore in 1938, Harrington returned a kickoff 78 yards and scored the winning touchdown on a 24-yard interception return in the 12–8 upset of Melrose.\n\nJohn “Iron Mike” Harrington was a leading halfback and two-time co-captain during one of Saugus High’s strongest early eras. He contributed to the 1939 North Shore championship team and held the ball for Joseph Bucchiere’s decisive field goal in the 3–0 victory over Salem. The yearbooks identify him as a co-captain for both the 1940 and 1941 seasons. He scored two touchdowns in the 38–6 Thanksgiving win over Danvers in 1939. The yearbook describes him alternating between quarterback and halfback and running the offense in the Thanksgiving win.\n\nIn 1940 he scored three touchdowns against Revere, added a late rushing touchdown against Marblehead, and ran nine yards for a touchdown before throwing another to Francis Moorehouse in the final Thanksgiving meeting with Danvers.\n\nAs a senior in 1941, Harrington helped Henry Toczylowski’s Sachems finish 10–0–1 and win the Class C state championship. The season review pairs him with Ed Shipulski as the team’s “touchdown twins.” Harrington scored the tying touchdown in the closing minute against Leominster, broke scoring runs of 37 yards against Gloucester and 47 yards against Swampscott, and threw the late touchdown pass to Claude Collette that secured a 6–0 victory over Marblehead. In the 12–6 Thanksgiving finale over Wakefield, the Boston Globe credited Harrington with carrying much of the offensive load on the drives that set up Welcome Goss’s two touchdowns. His recognition included the Boston Globe’s 1941 All-Scholastic second team at back and its North Shore All-Scholastic eleven.\n\nHis 1942 senior biography records four years of football alongside participation in baseball, basketball, hockey and track. A later Saugus Advocate retrospective reports that a serious automobile accident after graduation curtailed his playing career and that he subsequently returned to Saugus as an assistant football coach.\n\nEddie Koschei chose Harrington as Saugus’s best all-around athlete in Bob Walsh’s Item retrospective, citing his work in football, baseball, track and basketball. He put Harrington at quarterback on his retrospective team because Harrington called plays and handled passing from halfback.\n\nThe Daily Evening Item ranked Harrington No. 62 among regional athletes of the 20th century, highlighting his football and baseball careers.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 1987.",
+      "bio": "The Boston Globe listed Harrington at quarterback in the 1937 Thanksgiving lineup as a freshman. The Item later credited coach Buzz Harvey with helping develop Harrington and Eddie Shipulski. As a sophomore in 1938, Harrington returned a kickoff 78 yards and scored the winning touchdown on a 24-yard interception return in the 12–8 upset of Melrose.\n\nJohn “Iron Mike” Harrington was a leading halfback and two-time co-captain during one of Saugus High’s strongest early eras. He contributed to the 1939 North Shore championship team and held the ball for Joseph Bucchiere’s decisive field goal in the 3–0 victory over Salem. The yearbooks identify him as a co-captain for both the 1940 and 1941 seasons. He scored two touchdowns in the 38–6 Thanksgiving win over Danvers in 1939. The yearbook describes him alternating between quarterback and halfback and running the offense in the Thanksgiving win.\n\nIn 1940 he scored three touchdowns against Revere, added a late rushing touchdown against Marblehead, and ran nine yards for a touchdown before throwing another to Francis Moorehouse in the final Thanksgiving meeting with Danvers.\n\nAs a senior in 1941, Harrington helped Henry Toczylowski’s Sachems finish 10–0–1 and win the Class C state championship. The season review pairs him with Ed Shipulski as the team’s “touchdown twins.” Harrington scored the tying touchdown in the closing minute against Leominster, broke scoring runs of 37 yards against Gloucester and 47 yards against Swampscott, and threw the late touchdown pass to Claude Collette that secured a 6–0 victory over Marblehead. In the 12–6 Thanksgiving finale over Wakefield, the Boston Globe credited Harrington with carrying much of the offensive load on the drives that set up Welcome Goss’s two touchdowns. His recognition included the Boston Globe’s 1941 All-Scholastic second team at back and its North Shore All-Scholastic eleven.\n\nHis 1942 senior biography records four years of football alongside participation in baseball, basketball, hockey and track. A later Saugus Advocate retrospective reports that a serious automobile accident after graduation curtailed his playing career and that he subsequently returned to Saugus as an assistant football coach.\n\nEddie Koschei chose Harrington as Saugus’s best all-around athlete in Bob Walsh’s Item retrospective, citing his work in football, baseball, track and basketball. He put Harrington at quarterback on his retrospective team because Harrington called plays and handled passing from halfback.\n\nThe Daily Evening Item ranked Harrington No. 62 among regional athletes of the 20th century, highlighting his football and baseball careers.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 1987.",
       "row": 4,
       "hallOfFameYear": 1987,
       "sources": [
+        {
+          "label": "Daily Evening Item, Dec. 1, 1947, p. 10 · Nashua Will Face Lynn Classical"
+        },
         {
           "label": "Daily Evening Item, Dec. 29, 1999, p. E6 · The Century’s Top 100 Players"
         },
@@ -4619,7 +4638,7 @@
       "name": "George Laskey",
       "position": "Halfback / Fullback",
       "schoolClass": "1948",
-      "bio": "George Laskey was a powerful runner whose football honors span both the 1946 and 1947 seasons. The preserved 1946 North Shore All-Star roster lists him at halfback. His 1946 honors also included Boston Globe All-Scholastic honorable mention at back. As a senior in 1947, he earned the Lynn Item’s All-Scholastic selection at fullback, recognition on the Boston Post’s All-Scholastic team and selection to the Globe’s Class B All-Star backfield.\n\nLaskey’s running figures prominently in the yearbooks’ game accounts. In 1946 he scored the touchdown and ran in the extra point in Saugus’ first win over Peabody, a 7–0 upset at Manning Bowl. He opened the winning 52-yard drive with a 20-yard run and finished it by diving over two defenders. He scored Saugus’s touchdown against Lynn Classical, ran 21 yards for a touchdown and added the extra point in a 13–0 win over Swampscott, then scored the only touchdown on a three-yard run in an 8–0 win over Marblehead. His running and all-around play stood out in John Janusas’s spring scrimmage against Lowell. Under Janusas that fall, he remained a central part of the attack alongside quarterback Earle Dudman and fellow backs Ernie Anganis and Frank Forti. On October 4, he helped erase a 13–0 deficit against Chelsea: his long kickoff return launched the rally, and his nine-yard touchdown run put Saugus ahead in the 21–13 win. A week later, he rushed for 102 yards on 13 carries and scored both touchdowns in a 14–6 victory over Amesbury—one on a pass from Sal Nicolo that covered 60 yards in all and the other on an eight-yard run. He caught a 20-yard touchdown pass from Ernie Anganis in the 14–0 win at Manning Bowl that ended Lynn English’s 11-game unbeaten streak. He then ran for touchdowns of three and 15 yards in the 20–0 win over Swampscott. The surviving reports account for six touchdowns for Saugus that fall, four rushing and two receiving, and an interception with a 12-yard return against Brookline. His North Shore All-Star touchdown was separate.\n\nLynn Classical standout George Bullard, a teammate of Harry Agganis, called Laskey the best individual player he faced. Laskey and Agganis shared the North Shore backfield in back-to-back all-star wins over the Suburban stars at Manning Bowl, 14–7 in 1946 and 19–6 in 1947.\n\nHe was selected for the Massachusetts All-Star team for the November 29, 1947 game in Dover, though he did not play. His recognition continued beyond the school schedule. A Boston Post photograph dated December 8, 1947 shows Laskey scoring on a two-yard plunge for the North Shore All-Stars at Manning Bowl in the 19–6 victory over Suburban Boston. A later awards report identifies him as the 1947 recipient of the Thomas R. Atkins Memorial Trophy. His 1948 senior biography records four years of football participation, preserving the school career behind those regional honors.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 1987.",
+      "bio": "George Laskey was a powerful runner whose football honors span both the 1946 and 1947 seasons. The preserved 1946 North Shore All-Star roster lists him at halfback. His 1946 honors also included Boston Globe All-Scholastic honorable mention at back. As a senior in 1947, he earned first-team Lynn Item All-Scholastic honors at fullback, recognition on the Boston Post’s All-Scholastic team and selection to the Globe’s Class B All-Star backfield.\n\nLaskey’s running figures prominently in the yearbooks’ game accounts. In 1946 he scored the touchdown and ran in the extra point in Saugus’ first win over Peabody, a 7–0 upset at Manning Bowl. He opened the winning 52-yard drive with a 20-yard run and finished it by diving over two defenders. He scored Saugus’s touchdown against Lynn Classical, ran 21 yards for a touchdown and added the extra point in a 13–0 win over Swampscott, then scored the only touchdown on a three-yard run in an 8–0 win over Marblehead. His running and all-around play stood out in John Janusas’s spring scrimmage against Lowell. Under Janusas that fall, he remained a central part of the attack alongside quarterback Earle Dudman and fellow backs Ernie Anganis and Frank Forti. On October 4, he helped erase a 13–0 deficit against Chelsea: his long kickoff return launched the rally, and his nine-yard touchdown run put Saugus ahead in the 21–13 win. A week later, he rushed for 102 yards on 13 carries and scored both touchdowns in a 14–6 victory over Amesbury—one on a pass from Sal Nicolo that covered 60 yards in all and the other on an eight-yard run. He caught a 20-yard touchdown pass from Ernie Anganis in the 14–0 win at Manning Bowl that ended Lynn English’s 11-game unbeaten streak. He then ran for touchdowns of three and 15 yards in the 20–0 win over Swampscott. The surviving reports account for six touchdowns for Saugus that fall, four rushing and two receiving, and an interception with a 12-yard return against Brookline. His North Shore All-Star touchdown was separate.\n\nLynn Classical standout George Bullard, a teammate of Harry Agganis, called Laskey the best individual player he faced. Laskey and Agganis shared the North Shore backfield in back-to-back all-star wins over the Suburban stars at Manning Bowl, 14–7 in 1946 and 19–6 in 1947.\n\nHe was selected for the Massachusetts All-Star team for the November 29, 1947 game in Dover, though he did not play. His recognition continued beyond the school schedule. A Boston Post photograph dated December 8, 1947 shows Laskey scoring on a two-yard plunge for the North Shore All-Stars at Manning Bowl in the 19–6 victory over Suburban Boston. A later awards report identifies him as the 1947 recipient of the Thomas R. Atkins Memorial Trophy. His 1948 senior biography records four years of football participation, preserving the school career behind those regional honors.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 1987.",
       "row": 8,
       "hallOfFameYear": 1987,
       "sources": [
@@ -5819,9 +5838,12 @@
       "name": "Edward “Eddie” Shipulski",
       "position": "Halfback",
       "schoolClass": "1942",
-      "bio": "Edward “Eddie” Shipulski, also known as “Shipwreck Eddie,” was a major backfield star during one of Saugus High's finest football eras. A three-season player, he helped the Sachems win the 1939 North Shore championship and the 1941 Class C state championship, finishing that fall unbeaten. The 1940 yearbook singled him out as a sophomore standout after he scored twice in a 26–0 victory over Gloucester. He also scored a touchdown in the 38–6 Thanksgiving win over Danvers that fall. By his senior season, Shipulski and John “Iron Mike” Harrington formed the backfield partnership the yearbook called its “touchdown twins.” Shipulski's 1941 highlights included touchdown runs of 70 yards against Gloucester, 57 yards against Amesbury, and 87 yards against Swampscott. A newspaper preview credited him with a team-leading 84 points entering Thanksgiving, despite an arm injury that limited his late-season action. He received Boston Globe All-Scholastic honorable mention and also played varsity baseball.\n\nIn 1940, Shipulski scored against Pawtucket and Woburn and threw touchdown passes to James Wilson against Revere and Swampscott, including a 63-yard scoring play against Revere.\n\nEddie Koschei chose Shipulski at fullback on his retrospective Saugus team and called him the hardest-running back he had watched, ahead of Ed Maguire and Tom Carr.\n\nThe Daily Evening Item ranked Shipulski No. 44 among regional athletes of the 20th century and highlighted his role on the 1941 Class C state champions.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 1988.",
+      "bio": "Edward “Eddie” Shipulski, also known as “Shipwreck Eddie,” was a major backfield star during one of Saugus High's finest football eras. A three-season player, he helped the Sachems win the 1939 North Shore championship and the 1941 Class C state championship, finishing that fall unbeaten. The Item later credited Buzz Harvey with helping develop him and teammate John “Iron Mike” Harrington. The 1940 yearbook singled him out as a sophomore standout after he scored twice in a 26–0 victory over Gloucester. He also scored a touchdown in the 38–6 Thanksgiving win over Danvers that fall. By his senior season, Shipulski and John “Iron Mike” Harrington formed the backfield partnership the yearbook called its “touchdown twins.” Shipulski's 1941 highlights included touchdown runs of 70 yards against Gloucester, 57 yards against Amesbury, and 87 yards against Swampscott. A newspaper preview credited him with a team-leading 84 points entering Thanksgiving, despite an arm injury that limited his late-season action. He received Boston Globe All-Scholastic honorable mention and also played varsity baseball.\n\nIn 1940, Shipulski scored against Pawtucket and Woburn and threw touchdown passes to James Wilson against Revere and Swampscott, including a 63-yard scoring play against Revere.\n\nEddie Koschei chose Shipulski at fullback on his retrospective Saugus team and called him the hardest-running back he had watched, ahead of Ed Maguire and Tom Carr.\n\nThe Daily Evening Item ranked Shipulski No. 44 among regional athletes of the 20th century and highlighted his role on the 1941 Class C state champions.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 1988.",
       "source": "Reviewed against contributed newspaper scans and yearbooks, existing honors records and applicable official college/professional sources, November 2026. “What’s in a Name” · Saugus football nickname retrospective.",
       "sources": [
+        {
+          "label": "Daily Evening Item, Dec. 1, 1947, p. 10 · Nashua Will Face Lynn Classical"
+        },
         {
           "label": "Daily Evening Item, Dec. 29, 1999, p. E5 · The Century’s Top 100 Players"
         },
@@ -8788,12 +8810,34 @@
       "hallOfFameYear": 1997
     },
     {
+      "name": "Alan Speak",
+      "schoolClass": "1948",
+      "position": "Center",
+      "bio": "Alan Speak played center on John Janusas’s first Saugus team. A spring scrimmage report credited Speak and guard Dan Murphy with controlling the middle against Lowell. In the 21–13 comeback over Chelsea, Speak returned an interception 28 yards to the Chelsea 19 to set up the final scoring drive. The Daily Evening Item listed him as Allen Speak when it named him second-team All-Scholastic at center in 1947.",
+      "sources": [
+        {
+          "label": "Daily Evening Item, Dec. 1, 1947, p. 10 · Classical Places Four on Item’s All-Scholastic"
+        },
+        {
+          "label": "1947 spring scrimmage against Lowell",
+          "url": "photos/1947-laskey-lowell-scrimmage.jpeg"
+        },
+        {
+          "label": "Boston Globe · Saugus’s comeback against Chelsea",
+          "url": "photos/1947-boston-globe-chelsea.webp"
+        }
+      ]
+    },
+    {
       "name": "Eugene “Gene” Decereau",
       "schoolClass": "1948",
       "position": "Tackle / kicker",
-      "bio": "Playing end in 1946, Decereau returned an interception 20 yards for Saugus’s only touchdown in a 6–6 tie with Revere. He recovered two fumbles in Saugus’s 7–0 win over Peabody, the second setting up the winning 52-yard drive. He kicked the extra point in a 7–0 win at Beverly in 1947, John Janusas’s first victory as head coach. In a 21–13 comeback against Chelsea, he recovered a fumble at the nine to set up a touchdown and kicked all three extra points. The Item selected him at left tackle on its 1947 All-Scholastic team. He also made the Boston Globe Class B team and kicked an extra point in the North Shore All-Stars’ 19–6 win over Suburban Boston at Manning Bowl. He won the Lawrence P. Daniels Memorial Trophy for the 1947 season.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 1988.",
+      "bio": "Playing end in 1946, Decereau returned an interception 20 yards for Saugus’s only touchdown in a 6–6 tie with Revere. He recovered two fumbles in Saugus’s 7–0 win over Peabody, the second setting up the winning 52-yard drive. He kicked the extra point in a 7–0 win at Beverly in 1947, John Janusas’s first victory as head coach. In a 21–13 comeback against Chelsea, he recovered a fumble at the nine to set up a touchdown and kicked all three extra points. The Item selected him at left tackle on its 1947 All-Scholastic first team and credited his work against Class A opponents as well as his skill on extra-point kicks. He also made the Boston Globe Class B team and kicked an extra point in the North Shore All-Stars’ 19–6 win over Suburban Boston at Manning Bowl. He won the Lawrence P. Daniels Memorial Trophy for the 1947 season.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 1988.",
       "source": "Daily Evening Item · 1947 football All-Stars; Boston Globe · Class B All-Stars; North Shore All-Stars coverage; Saugus football season and game archive.",
       "sources": [
+        {
+          "label": "Daily Evening Item, Dec. 1, 1947, p. 10 · Classical Places Four on Item’s All-Scholastic"
+        },
         {
           "label": "Daily Evening Item · 1947 football All-Stars",
           "url": "photos/era-IMG_3339.webp"
