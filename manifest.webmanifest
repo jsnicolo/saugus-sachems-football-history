@@ -1,14 +1,14 @@
 {
   "id": "./",
-  "name": "Sachems Football Archive",
+  "name": "Saugus Sachems Athletics",
   "short_name": "Sachems",
-  "description": "Saugus football history, championship seasons, player honors, records, and archival photographs.",
+  "description": "Saugus High School sports history, championship teams, and archival photos and records.",
   "lang": "en-US",
-  "start_url": "./football.html",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#f4f1ea",
-  "theme_color": "#b70c28",
+  "theme_color": "#781222",
   "icons": [
     {
       "src": "icons/sachems-headdress-192.png",
