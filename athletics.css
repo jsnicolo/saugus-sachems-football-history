@@ -55,3 +55,6 @@ footer a{text-decoration:none}
 @media(max-width:820px){.banners,.sport-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:600px){.wrap{width:calc(100% - 2rem)}.masthead-inner{align-items:flex-start;flex-direction:column;gap:.25rem;padding-block:.6rem}.hero-inner{grid-template-columns:1fr;gap:1.25rem}.hero img{width:min(55vw,220px);justify-self:start;grid-row:1}.banners,.sport-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.banner{min-height:134px}.record{grid-template-columns:1fr;gap:.35rem}.sport-grid a{font-size:.9rem;padding:.65rem}}
 
+.record-clipping{margin:1rem 0;max-width:340px}
+.record-clipping img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+.record-clipping figcaption{margin-top:.4rem;font-size:.85rem;color:var(--muted)}
