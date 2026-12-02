@@ -4,7 +4,7 @@
   "short_name": "Sachems",
   "description": "Saugus football history, championship seasons, player honors, records, and archival photographs.",
   "lang": "en-US",
-  "start_url": "./",
+  "start_url": "./football.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#f4f1ea",
@@ -31,15 +31,15 @@
   "shortcuts": [
     {
       "name": "Photo gallery",
-      "url": "./#gallery"
+      "url": "./football.html#gallery"
     },
     {
       "name": "Season records",
-      "url": "./#seasons"
+      "url": "./football.html#seasons"
     },
     {
       "name": "Player honors",
-      "url": "./#honors"
+      "url": "./football.html#honors"
     }
   ]
 }
