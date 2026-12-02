@@ -1417,19 +1417,32 @@
     },
     {
       "name": "Charles Murphy",
-      "position": "OL",
+      "position": "Guard",
       "schoolClass": "Sr",
       "year": 1951,
       "publisher": "Lynn Item",
-      "row": 107
+      "row": 107,
+      "award": "Lynn Item All-Scholastic first team",
+      "sourceLabel": "Daily Evening Item, Nov. 30, 1951, p. 12 · Three Lynn Boys On Item All-Stars"
     },
     {
       "name": "Tony Serino",
-      "position": "Utility",
+      "position": "Utility back",
       "schoolClass": "Sr",
       "year": 1951,
       "publisher": "Lynn Item",
-      "row": 108
+      "row": 108,
+      "award": "Lynn Item All-Scholastic first team",
+      "sourceLabel": "Daily Evening Item, Nov. 30, 1951, p. 12 · Three Lynn Boys On Item All-Stars"
+    },
+    {
+      "name": "Robert “Bob” Meagher",
+      "position": "End",
+      "schoolClass": "Sr",
+      "year": 1951,
+      "publisher": "Lynn Item",
+      "award": "Lynn Item All-Scholastic second team",
+      "sourceLabel": "Daily Evening Item, Nov. 30, 1951, p. 12 · Three Lynn Boys On Item All-Stars"
     },
     {
       "name": "Jim Driscoll",
@@ -1438,9 +1451,9 @@
       "year": 1950,
       "publisher": "Lynn Item",
       "row": 109,
-      "award": "Lynn Item All-Scholastic",
+      "award": "Lynn Item All-Scholastic first team",
       "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/era-IMG_3335.webp",
-      "sourceLabel": "1950 Item All-Scholastic scan"
+      "sourceLabel": "Daily Evening Item, Dec. 4, 1950, p. 9 · Seniors Dominate Item All-Stars"
     },
     {
       "name": "Richie Nicolo",
@@ -1449,9 +1462,46 @@
       "year": 1950,
       "publisher": "Lynn Item",
       "row": 110,
-      "award": "Lynn Item All-Scholastic",
+      "award": "Lynn Item All-Scholastic first team",
       "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/era-IMG_3335.webp",
-      "sourceLabel": "1950 Item All-Scholastic scan"
+      "sourceLabel": "Daily Evening Item, Dec. 4, 1950, p. 9 · Seniors Dominate Item All-Stars"
+    },
+    {
+      "name": "Jim Marano",
+      "position": "Center",
+      "schoolClass": "Sr",
+      "year": 1950,
+      "publisher": "Lynn Item",
+      "award": "Lynn Item All-Scholastic second team",
+      "sourceLabel": "Daily Evening Item, Dec. 4, 1950, p. 9 · Seniors Dominate Item All-Stars"
+    },
+    {
+      "name": "Charles “Charlie” Woodell",
+      "position": "End",
+      "schoolClass": "Sr",
+      "year": 1950,
+      "publisher": "Lynn Item",
+      "award": "Lynn Item All-Scholastic second team",
+      "sourceLabel": "Daily Evening Item, Dec. 4, 1950, p. 9 · Seniors Dominate Item All-Stars"
+    },
+    {
+      "name": "Leo Kane",
+      "position": "Utility lineman",
+      "schoolClass": "Sr",
+      "year": 1950,
+      "publisher": "Lynn Item",
+      "award": "Lynn Item All-Scholastic second team",
+      "sourceLabel": "Daily Evening Item, Dec. 4, 1950, p. 9 · Seniors Dominate Item All-Stars"
+    },
+    {
+      "name": "Ed Falasca",
+      "position": "Utility lineman",
+      "schoolClass": "Sr",
+      "year": 1948,
+      "publisher": "Lynn Item",
+      "award": "Lynn Item All-Scholastic first team",
+      "sourceLabel": "Daily Evening Item, Dec. 1, 1948, p. 12 · Beverly Places Three On All-Team",
+      "sourceNote": "The Dec. 1 article explicitly identifies the 1948 team and profiles Falasca as the first-team utility lineman. The display roster carries a 1947 heading."
     },
     {
       "name": "Dan Murphy",
@@ -3235,6 +3285,17 @@
       "sourceNote": "The clipping explicitly lists Ed Falasca, Saugus, under Reserves — Guards, above the separate Honorable Mention section. Season identified by Sal Nicolo."
     },
     {
+      "year": 1948,
+      "name": "Ed Falasca",
+      "position": "Guard",
+      "schoolClass": "Sr",
+      "publisher": "North Shore All-Star game",
+      "publication": "Daily Evening Item · Harvey Southward",
+      "award": "North Shore All-Star game selection",
+      "sourceLabel": "Daily Evening Item, Dec. 1, 1948, p. 13 · All-Star Schoolboy Game Will Draw Capacity Attendance Here Sunday",
+      "sourceNote": "The player-voted roster lists Falasca as Saugus’s sole representative for the Dec. 5 game at Manning Bowl."
+    },
+    {
       "year": 1949,
       "name": "Fred Quinlan",
       "position": "Back",
@@ -4042,7 +4103,7 @@
       "schoolClass": "1939",
       "position": "Fullback",
       "era": "1935–1938",
-      "bio": "Bob Burns played football all four years at Saugus High. Newspaper coverage called him both “Bazooka” and “Trigger.” The Globe identified him at fullback during Harvey’s first season in 1937, and a 1938 opener preview named him one of three returning veterans. As a senior in 1938, he scored the first touchdown at the new Saugus Memorial Stadium at Stackpole Field in a 12–8 upset of previously unbeaten Melrose. He scored twice in a 26–0 win over Woburn, ran for three touchdowns of at least 50 yards in a 26–0 win over Newburyport, and returned a kickoff 80 yards for a touchdown against Gloucester. The Boston Globe gave him All-Scholastic honorable mention as a back.\n\nA contemporary newspaper report identifies Burns as Boston College’s freshman fullback and says he was expected to help the Eagles in 1941. Boston College’s 1946 roster lists Robert D. Burns of Saugus as a junior back and gives Seton Hall as his last school. The name, hometown and position make him a likely match. His varsity game appearances and the intervening seasons remain unverified.",
+      "bio": "Bob Burns played football all four years at Saugus High. Newspaper coverage called him both “Bazooka” and “Trigger.” The Globe identified him at fullback during Harvey’s first season in 1937, and a 1938 opener preview named him one of three returning veterans. As a senior in 1938, he scored the first touchdown at the new Saugus Memorial Stadium at Stackpole Field in a 12–8 upset of previously unbeaten Melrose. He scored twice in a 26–0 win over Woburn, ran for three touchdowns of at least 50 yards, including a 66-yarder up the middle, in a 26–0 win over Newburyport, and returned a kickoff 80 yards for a touchdown against Gloucester. The Boston Globe gave him All-Scholastic honorable mention as a back.\n\nA contemporary newspaper report identifies Burns as Boston College’s freshman fullback and says he was expected to help the Eagles in 1941. Boston College’s 1946 roster lists Robert D. Burns of Saugus as a junior back and gives Seton Hall as his last school. The name, hometown and position make him a likely match. His varsity game appearances and the intervening seasons remain unverified.",
       "source": "1939 Saugus High yearbook, Boston Globe All-Scholastic list, contemporary newspaper coverage, and Boston College Athletics. “What’s in a Name” · Saugus football nickname retrospective.",
       "sources": [
         {
@@ -4052,6 +4113,9 @@
         {
           "label": "Boston Globe · 1938 All-Scholastic honorable mentions",
           "url": "documents/1938-globe-honorable-mentions.webp"
+        },
+        {
+          "label": "Contributed newspaper game report · Saugus 26, Newburyport 0 (Oct. 22, 1938)"
         },
         {
           "label": "Newspaper clipping · Harvey May Quit Saugus, Is Report",
@@ -4476,6 +4540,9 @@
           "url": "photos/highlights-IMG_5741.webp"
         },
         {
+          "label": "Daily Evening Item, Dec. 1, 1948, p. 13 · Spinney May Captain B.C."
+        },
+        {
           "label": "Art Spinney named Boston College captain",
           "url": "photos/IMG_4263.webp"
         },
@@ -4787,11 +4854,14 @@
       "name": "Nicolas “Richie” Nicolo",
       "position": "QB",
       "schoolClass": "1951",
-      "bio": "Nicolas “Richie” Nicolo, also known as Dickie, directed John Janusas’ T offense as a passer, runner and punter and helped Saugus win consecutive Exchange Bowl championships in 1949 and 1950. His 1950 Lynn Item All-Scholastic profile praised his ball handling and his ability to punish defenses either through the air or by running when defenders dropped into coverage. He also received Boston Globe All-Scholastic honorable mention at quarterback in 1950.\n\nOn Thanksgiving in 1949, he threw two touchdown passes to Charlie Woodell in the 26–6 win over Peabody. In the 1949 Exchange Bowl, his 50-yard touchdown pass to his brother Sardi tied Weymouth in the closing seconds; Leo Kane’s extra point completed the 7–6 victory. The following year, Richie accounted for all four Saugus touchdowns in the 30–12 Exchange Bowl win over Brockton, scoring on a five-yard run and a 60-yard interception return and passing for two. The game officials selected him for the Most Valuable Player trophy, presented at the postgame banquet. The victory completed an 8–2 season. An appendectomy kept Nicolo out of the opener. By October 7, he completed seven of eight passes in a 14–6 win that handed Marblehead its first loss.\n\nNicolo was also selected for the North Shore squad in the December 3, 1950 All-Star game against Suburban Boston, but a knee injury kept him on the bench. Boston College’s official lettermen directory confirms his 1951 football letter. A contemporary Globe practice report explains that BC tried the Saugus quarterback at halfback to take advantage of his sprinting ability while retaining the possibility of passes from that position.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 1988.",
+      "bio": "Nicolas “Richie” Nicolo, also known as Dickie, directed John Janusas’ T offense as a passer, runner and punter and helped Saugus win consecutive Exchange Bowl championships in 1949 and 1950. He missed a unanimous vote for first-team quarterback by just one first-place ballot. His 1950 Lynn Item All-Scholastic profile praised his ball handling and his ability to punish defenses either through the air or by running when defenders dropped into coverage. He also received Boston Globe All-Scholastic honorable mention at quarterback in 1950.\n\nOn Thanksgiving in 1949, he threw two touchdown passes to Charlie Woodell in the 26–6 win over Peabody. In the 1949 Exchange Bowl, his 50-yard touchdown pass to his brother Sardi tied Weymouth in the closing seconds; Leo Kane’s extra point completed the 7–6 victory. The following year, Richie accounted for all four Saugus touchdowns in the 30–12 Exchange Bowl win over Brockton, scoring on a five-yard run and a 60-yard interception return and passing for two. The game officials selected him for the Most Valuable Player trophy, presented at the postgame banquet. The victory completed an 8–2 season. An appendectomy kept Nicolo out of the opener. By October 7, he completed seven of eight passes in a 14–6 win that handed Marblehead its first loss.\n\nNicolo was also selected for the North Shore squad in the December 3, 1950 All-Star game against Suburban Boston, but a knee injury kept him on the bench. Boston College’s official lettermen directory confirms his 1951 football letter. A contemporary Globe practice report explains that BC tried the Saugus quarterback at halfback to take advantage of his sprinting ability while retaining the possibility of passes from that position.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 1988.",
       "row": 11,
       "source": "Reviewed against contributed newspaper scans and yearbooks, existing honors records and applicable official college/professional sources, November 2026.",
       "hallOfFameYear": 1988,
       "sources": [
+        {
+          "label": "Daily Evening Item, Dec. 4, 1950, p. 9 · Seniors Dominate Item All-Stars"
+        },
         {
           "label": "SHS Hall of Fame · induction class 1988",
           "url": "documents/shs-hall-of-fame-roster.pdf"
@@ -6037,7 +6107,7 @@
       "name": "Charles “Charlie” Murphy",
       "position": "Guard",
       "schoolClass": "1952",
-      "bio": "Charles “Charlie” Murphy, Class of 1952, was a standout two-way guard for three seasons and a member of Saugus’s 1949 and 1950 Exchange Bowl championship teams. He returned as a co-captain in 1951 and earned All-Scholastic selections from the Boston Globe, Boston Post, Lynn Item and R.A.A. The Globe named him to both its main All-Scholastic team and its Class A team, listing the senior at 5 feet 9 inches and 181 pounds.\n\nIn 1950, Murphy recovered a fumble that set up a touchdown in the 39–0 win over Lynn English. The Exchange Bowl report singled out Murphy and co-captain Leo Kane for leading a line that held Brockton to 36 rushing yards.\n\nOne of those kick-blocking scores came in the 24–6 opening win over Revere in September 1951: Murphy blocked a punt and returned it for a touchdown. His statewide recognition also extended back to 1950, when the Globe listed him among its All-Scholastic honorable mentions at guard.\n\nThe Globe’s 1951 profile describes Murphy repeatedly breaking into opposing backfields to disrupt T-formation handoffs, pressure passers and block kicks. He blocked four kicks that season and scored touchdowns on two of them. Coach John Janusas praised the many different methods Murphy used to penetrate an opposing line. An earlier Globe “Schoolboy Stars” feature also credited him with calling defensive signals and playing without missing a game over two seasons.\n\nCharlie followed his brother Dan Murphy, another accomplished Saugus lineman. The 1951 Globe profile identifies Dan as a former Globe honoree then playing at the University of Connecticut. Charlie had not yet selected a college when the profile appeared.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 1999.",
+      "bio": "Charles “Charlie” Murphy, Class of 1952, was a standout two-way guard for three seasons and a member of Saugus’s 1949 and 1950 Exchange Bowl championship teams. He returned as a co-captain in 1951 and earned All-Scholastic selections from the Boston Globe, Boston Post, Lynn Item and R.A.A. The Item named him a first-team guard, with all but one voting coach putting him on the first team. The Globe named him to both its main All-Scholastic team and its Class A team, listing the senior at 5 feet 9 inches and 181 pounds.\n\nIn 1950, Murphy recovered a fumble that set up a touchdown in the 39–0 win over Lynn English. The Exchange Bowl report singled out Murphy and co-captain Leo Kane for leading a line that held Brockton to 36 rushing yards.\n\nOne of those kick-blocking scores came in the 24–6 opening win over Revere in September 1951: Murphy blocked a punt and returned it for a touchdown. His statewide recognition also extended back to 1950, when the Globe listed him among its All-Scholastic honorable mentions at guard.\n\nThe Globe’s 1951 profile describes Murphy repeatedly breaking into opposing backfields to disrupt T-formation handoffs, pressure passers and block kicks. He blocked four kicks that season and scored touchdowns on two of them. Coach John Janusas praised the many different methods Murphy used to penetrate an opposing line. An earlier Globe “Schoolboy Stars” feature also credited him with calling defensive signals and playing without missing a game over two seasons.\n\nCharlie followed his brother Dan Murphy, another accomplished Saugus lineman. The 1951 Globe profile identifies Dan as a former Globe honoree then playing at the University of Connecticut. Charlie had not yet selected a college when the profile appeared.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 1999.",
       "source": "Contemporary newspaper clippings and Saugus yearbooks.",
       "sources": [
         {
@@ -6049,7 +6119,7 @@
           "url": "photos/contributed-2678.webp"
         },
         {
-          "label": "Item 1951",
+          "label": "Daily Evening Item, Nov. 30, 1951, p. 12 · Three Lynn Boys On Item All-Stars",
           "url": "photos/honors-IMG_3343.webp"
         },
         {
@@ -6100,9 +6170,12 @@
       "name": "Jim Driscoll",
       "position": "Halfback / Quarterback",
       "schoolClass": "1951",
-      "bio": "Jim Driscoll was a Lynn Item All-Scholastic halfback on Saugus High's 1950 Exchange Bowl championship team. His versatility helped the Sachems early in the season, when he moved to quarterback while Richie Nicolo was unavailable. The Football Folio records his passing connection with Charlie Woodell and his later contributions as a runner. Driscoll helped give the 8–2 Sachems an adaptable backfield during the season that ended with a 30–12 Exchange Bowl victory over Brockton.\n\nThe Football Folio gives specific examples of his versatility: against Brookline, Driscoll threw two touchdown passes to Charlie Woodell, with Woodell running the final 40 yards after the catch on the first score and the second play covering 22 yards, according to the Globe. Back at halfback against Lynn English, Driscoll scored on runs of 60, 44 and 22 yards in a 39–0 victory, as reported in the Globe’s game account. He also scored in the 41–6 win over Salem. The Globe named him an All-Scholastic honorable mention at halfback in 1950, and the North Shore roster for the December 1950 North Shore–Suburban all-star game included him at right halfback.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 2006.",
+      "bio": "Jim Driscoll was a first-team Lynn Item All-Scholastic halfback on Saugus High's 1950 Exchange Bowl championship team. His versatility helped the Sachems early in the season, when he moved to quarterback while Richie Nicolo was unavailable. The Football Folio records his passing connection with Charlie Woodell and his later contributions as a runner. Driscoll helped give the 8–2 Sachems an adaptable backfield during the season that ended with a 30–12 Exchange Bowl victory over Brockton.\n\nThe Football Folio gives specific examples of his versatility: against Brookline, Driscoll threw two touchdown passes to Charlie Woodell, with Woodell running the final 40 yards after the catch on the first score and the second play covering 22 yards, according to the Globe. Back at halfback against Lynn English, Driscoll scored on runs of 60, 44 and 22 yards in a 39–0 victory, as reported in the Globe’s game account. He also scored in the 41–6 win over Salem. The Item credited him with seven touchdowns and 42 points, describing most of his scoring runs as covering 40 yards or more. The Globe named him an All-Scholastic honorable mention at halfback in 1950, and the North Shore roster for the December 1950 North Shore–Suburban all-star game included him at right halfback.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 2006.",
       "source": "Contemporary newspaper clippings and Saugus yearbooks.",
       "sources": [
+        {
+          "label": "Daily Evening Item, Dec. 4, 1950, p. 9 · Seniors Dominate Item All-Stars"
+        },
         {
           "label": "1950 Item selection",
           "url": "photos/era-IMG_3335.webp"
@@ -6132,10 +6205,30 @@
       "hallOfFameYear": 2006
     },
     {
+      "name": "Robert “Bob” Meagher",
+      "position": "End",
+      "schoolClass": "1952",
+      "bio": "Bob Meagher made the Item’s All-Scholastic second team at end in 1951. He caught Tony Serino’s 58-yard go-ahead touchdown pass in the 24–6 opening win over Revere. Against Swampscott, he caught a touchdown pass from Dudman and returned an interception 25 yards for another score.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 1996.",
+      "hallOfFameYear": 1996,
+      "sources": [
+        {
+          "label": "Daily Evening Item, Nov. 30, 1951, p. 12 · Three Lynn Boys On Item All-Stars"
+        },
+        {
+          "label": "Saugus football · 1951 season notes",
+          "url": "#seasons"
+        },
+        {
+          "label": "SHS Hall of Fame · induction class 1996",
+          "url": "documents/shs-hall-of-fame-roster.pdf"
+        }
+      ]
+    },
+    {
       "name": "Tony Serino",
       "position": "Back",
       "schoolClass": "1952",
-      "bio": "Tony Serino contributed to the backfield during Saugus's successful transition from the Exchange Bowl years into the early 1950s. The 1950 Football Folio records two touchdown runs against Chelsea during the season that produced a second consecutive Exchange Bowl championship. In 1951, he shared the captaincy with Charlie Murphy and earned Lynn Item All-Scholastic recognition as a utility back. His scoring, leadership, and regional selection marked his contributions during these seasons.\n\nHe returned as Saugus’s quarterback in 1951, moving from fullback to direct the offense. In the 24–6 opening victory over Revere before approximately 4,000 spectators, Serino threw a 58-yard touchdown pass to Bob Meagher that put Saugus ahead 12–6. That passing play complemented the running and defensive scores in a win over a rival that had not beaten Saugus since 1920.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 2004.",
+      "bio": "Tony Serino contributed to the backfield during Saugus's successful transition from the Exchange Bowl years into the early 1950s. The 1950 Football Folio records two touchdown runs against Chelsea during the season that produced a second consecutive Exchange Bowl championship. In 1951, he shared the captaincy with Charlie Murphy and made the Lynn Item All-Scholastic first team as a utility back. The Item’s coaches singled out his defense as well as his scoring. His scoring, leadership, and regional selection marked his contributions during these seasons.\n\nHe returned as Saugus’s quarterback in 1951, moving from fullback to direct the offense. In the 24–6 opening victory over Revere before approximately 4,000 spectators, Serino threw a 58-yard touchdown pass to Bob Meagher that put Saugus ahead 12–6. That passing play complemented the running and defensive scores in a win over a rival that had not beaten Saugus since 1920.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 2004.",
       "source": "Contemporary newspaper clippings and Saugus yearbooks.",
       "sources": [
         {
@@ -6143,7 +6236,7 @@
           "url": "photos/contributed-2613.webp"
         },
         {
-          "label": "1951 Item selection",
+          "label": "Daily Evening Item, Nov. 30, 1951, p. 12 · Three Lynn Boys On Item All-Stars",
           "url": "photos/honors-IMG_3343.webp"
         },
         {
@@ -6552,7 +6645,7 @@
       "name": "Earl Hanson",
       "position": "Captain",
       "schoolClass": "1939",
-      "bio": "Earl Hanson was a three-season football participant and captain of Saugus High's 1938 team. His senior yearbook remembered a quiet leader whose courage helped set the tone for his teammates. The Sachems finished 6–4 and closed with a 6–0 Thanksgiving victory over Danvers. Hanson's captaincy links the early years of Buzz Harvey's program with the greater success that followed in 1939.",
+      "bio": "Earl Hanson was a three-season football participant and captain of Saugus High's 1938 team. His senior yearbook remembered a quiet leader whose courage helped set the tone for his teammates. Hanson kicked two extra points in the 26–0 shutout of Newburyport. The Sachems finished 6–4 and closed with a 6–0 Thanksgiving victory over Danvers. Hanson's captaincy links the early years of Buzz Harvey's program with the greater success that followed in 1939.",
       "source": "Contemporary newspaper clippings and Saugus yearbooks.",
       "sources": [
         {
@@ -6562,6 +6655,9 @@
         {
           "label": "1938 results",
           "url": "photos/zip-team-2730.webp"
+        },
+        {
+          "label": "Contributed newspaper game report · Saugus 26, Newburyport 0 (Oct. 22, 1938)"
         }
       ],
       "row": "Archive research, October 2026"
@@ -8234,12 +8330,56 @@
       "sortYear": 1944
     },
     {
+      "name": "Ed Falasca",
+      "schoolClass": "1949",
+      "position": "Guard",
+      "bio": "Ed Falasca captained Saugus in 1948. The Daily Evening Item selected him as its first-team All-Scholastic utility lineman and singled out his line play over the preceding two seasons. The Boston Globe listed him as an All-Scholastic reserve at guard, and opposing players voted him onto the North Shore squad at guard for the December all-star game at Manning Bowl. He was the only Saugus player selected. At the postseason banquet, the Saugus Lions Club honored Falasca and Salvatore “Sardi” Nicolo as the team’s outstanding players.",
+      "sources": [
+        {
+          "label": "Daily Evening Item, Dec. 1, 1948, p. 12 · Beverly Places Three On All-Team"
+        },
+        {
+          "label": "Daily Evening Item, Dec. 1, 1948, p. 13 · All-Star Schoolboy Game Will Draw Capacity Attendance Here Sunday"
+        },
+        {
+          "label": "Boston Globe · 1948 All-Scholastic reserves",
+          "url": "documents/1948-globe-ed-falasca.webp"
+        },
+        {
+          "label": "Saugus football · 1948 season notes",
+          "url": "#seasons"
+        }
+      ]
+    },
+    {
+      "name": "Jim Marano",
+      "schoolClass": "1951",
+      "position": "Center",
+      "bio": "The yearbook’s 1949 football review credits Jim Marano with four interceptions against Marblehead, including a touchdown return that broke a scoreless tie. He played center on the 1949 and 1950 Exchange Bowl championship teams. The Daily Evening Item named him its second-team All-Scholastic center in 1950, and he was selected for the North Shore squad for the December all-star game against Suburban Boston.",
+      "sources": [
+        {
+          "label": "Daily Evening Item, Dec. 4, 1950, p. 9 · Seniors Dominate Item All-Stars"
+        },
+        {
+          "label": "Saugus football · 1949 Marblehead game and 1950 season notes",
+          "url": "#seasons"
+        },
+        {
+          "label": "Boston Globe · Dec. 3, 1950 · All-Star roster clipping",
+          "url": "documents/1950-north-shore-suburban-all-star-game.webp"
+        }
+      ]
+    },
+    {
       "name": "Charles “Charlie” Woodell",
       "schoolClass": "1951",
       "position": "End",
-      "bio": "Woodell played four years of Saugus football and led the 1950 Sachems with 12 touchdowns. In 1949 he caught both of Richie Nicolo’s touchdown passes in the 26–6 Thanksgiving win over Peabody. In 1950 he caught the opening 24-yard touchdown pass against Chelsea, scored four times against Salem, twice on Thanksgiving against Peabody and caught a 38-yard touchdown from Richie Nicolo in the 30–12 Exchange Bowl win over Brockton. The Boston Globe gave him All-Scholastic honorable mention at end, and he was selected for the North Shore All-Star game.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 2004.",
+      "bio": "Woodell played four years of Saugus football and led the 1950 Sachems with 12 touchdowns. In 1949 he caught both of Richie Nicolo’s touchdown passes in the 26–6 Thanksgiving win over Peabody. In 1950 he caught the opening 24-yard touchdown pass against Chelsea, scored four times against Salem, twice on Thanksgiving against Peabody and caught a 38-yard touchdown from Richie Nicolo in the 30–12 Exchange Bowl win over Brockton. The Item named him second-team All-Scholastic at end, the Boston Globe gave him honorable mention, and he was selected for the North Shore All-Star game.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 2004.",
       "source": "Saugus season records, contemporary football coverage, and the honors archive.",
       "sources": [
+        {
+          "label": "Daily Evening Item, Dec. 4, 1950, p. 9 · Seniors Dominate Item All-Stars"
+        },
         {
           "label": "Saugus football · 1950 season records",
           "url": "#seasons"
@@ -8267,9 +8407,12 @@
       "name": "Leo Kane",
       "schoolClass": "1951",
       "position": "Lineman / kicker",
-      "bio": "Kane kicked the deciding extra point in Saugus’s 7–6 comeback win over previously unbeaten Weymouth in the 1949 Exchange Bowl. He co-captained the 1950 Exchange Bowl champions with Ted Frederick. He scored on blocked-kick returns against Chelsea and Lynn English, made five extra points apiece against Chelsea and Peabody on Thanksgiving and converted after all four Saugus touchdowns in the 30–12 bowl win over Brockton. He also helped hold Brockton to 36 rushing yards. Kane earned Boston Globe All-Scholastic honorable mention and North Shore All-Star game selection.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 2001.",
+      "bio": "Kane kicked the deciding extra point in Saugus’s 7–6 comeback win over previously unbeaten Weymouth in the 1949 Exchange Bowl. He co-captained the 1950 Exchange Bowl champions with Ted Frederick. He scored on blocked-kick returns against Chelsea and Lynn English, made five extra points apiece against Chelsea and Peabody on Thanksgiving and converted after all four Saugus touchdowns in the 30–12 bowl win over Brockton. He also helped hold Brockton to 36 rushing yards. Kane made the Item’s All-Scholastic second team as a utility lineman, earned Boston Globe honorable mention and was selected for the North Shore All-Star game.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 2001.",
       "source": "Saugus season records, contemporary football coverage, and the honors archive.",
       "sources": [
+        {
+          "label": "Daily Evening Item, Dec. 4, 1950, p. 9 · Seniors Dominate Item All-Stars"
+        },
         {
           "label": "Saugus football · 1950 season records",
           "url": "#seasons"
@@ -27263,18 +27406,18 @@
       "schoolClass": "",
       "values": {
         "Rushing Touchdowns": 5,
-        "Rushing Yards": 150
+        "Rushing Yards": 166
       },
       "statSources": {
         "Rushing Touchdowns": {
           "partial": true,
-          "clipping": "1939 Tontoquonian football review; contributed scans",
-          "note": "Three Newburyport runs from midfield or farther; two Plymouth short rushing touchdowns."
+          "clipping": "1939 Tontoquonian football review; Contributed newspaper game report · Saugus 26, Newburyport 0 (Oct. 22, 1938)",
+          "note": "Three Newburyport rushing touchdowns, including a 66-yarder and two runs of at least 50 yards, plus two short Plymouth rushing touchdowns. The yardage is a documented minimum."
         },
         "Rushing Yards": {
           "partial": true,
-          "clipping": "1939 Tontoquonian football review; contributed scans",
-          "note": "Three Newburyport runs from midfield or farther; two Plymouth short rushing touchdowns."
+          "clipping": "1939 Tontoquonian football review; Contributed newspaper game report · Saugus 26, Newburyport 0 (Oct. 22, 1938)",
+          "note": "Three Newburyport rushing touchdowns, including a 66-yarder and two runs of at least 50 yards, plus two short Plymouth rushing touchdowns. The yardage is a documented minimum."
         }
       }
     },
@@ -27394,13 +27537,13 @@
       "category": "Kicking",
       "schoolClass": "",
       "values": {
-        "Extra Points": 1
+        "Extra Points": 3
       },
       "statSources": {
         "Extra Points": {
           "partial": true,
-          "clipping": "1939 Tontoquonian football review; contributed scans",
-          "note": "Gloucester."
+          "clipping": "1939 Tontoquonian football review; Contributed newspaper game report · Saugus 26, Newburyport 0 (Oct. 22, 1938)",
+          "note": "Newburyport 2, Gloucester 1."
         }
       }
     },
@@ -27411,18 +27554,18 @@
       "schoolClass": "",
       "values": {
         "Total Touchdowns": 0,
-        "Points": 1
+        "Points": 3
       },
       "statSources": {
         "Total Touchdowns": {
           "partial": true,
-          "clipping": "1939 Tontoquonian football review; contributed scans",
-          "note": "Gloucester conversion."
+          "clipping": "1939 Tontoquonian football review; Contributed newspaper game report · Saugus 26, Newburyport 0 (Oct. 22, 1938)",
+          "note": "Two extra points against Newburyport and one against Gloucester."
         },
         "Points": {
           "partial": true,
-          "clipping": "1939 Tontoquonian football review; contributed scans",
-          "note": "Gloucester conversion."
+          "clipping": "1939 Tontoquonian football review; Contributed newspaper game report · Saugus 26, Newburyport 0 (Oct. 22, 1938)",
+          "note": "Two extra points against Newburyport and one against Gloucester."
         }
       }
     },

@@ -390,6 +390,57 @@
     ]
   },
   {
+    "season": 1938,
+    "opponent": "Newburyport",
+    "performances": [
+      {
+        "player": "Bob “Bazooka” Burns",
+        "stats": {
+          "rushingTouchdowns": 3,
+          "points": 18
+        },
+        "source": {
+          "label": "Contributed newspaper game report · Saugus 26, Newburyport 0 (Oct. 22, 1938)"
+        },
+        "note": "Scored on three runs through the line, including a 66-yarder. The game report gives no rushing total."
+      },
+      {
+        "player": "Charles “Charlie” Popp",
+        "stats": {
+          "receptions": 1,
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Contributed newspaper game report · Saugus 26, Newburyport 0 (Oct. 22, 1938)"
+        },
+        "note": "Caught the opening touchdown from Frank DeMaso and ran about half the field after the catch."
+      },
+      {
+        "player": "Frank DeMaso",
+        "stats": {
+          "completions": 1,
+          "passingTouchdowns": 1
+        },
+        "source": {
+          "label": "Contributed newspaper game report · Saugus 26, Newburyport 0 (Oct. 22, 1938)"
+        },
+        "note": "Threw the opening touchdown pass to Charlie Popp."
+      },
+      {
+        "player": "Earl Hanson",
+        "stats": {
+          "extraPoints": 2,
+          "points": 2
+        },
+        "source": {
+          "label": "Contributed newspaper game report · Saugus 26, Newburyport 0 (Oct. 22, 1938)"
+        },
+        "note": "Made two of four extra-point kicks."
+      }
+    ]
+  },
+  {
     "season": 1939,
     "opponent": "Danvers",
     "performances": [
