@@ -1277,20 +1277,35 @@
       "record": "3 - 5 - 2",
       "league": "North Shore League",
       "title": null,
-      "players": "Ernest Bellevue, Googie Amery",
+      "players": "Ernest Belliveau, Googie Amery",
       "awards": null,
       "nickname": "Warriors",
       "sourceRow": 17,
-      "seasonNote": "A year-end newspaper review reported that William Bangs drew a large turnout for football, although several veterans were ruled ineligible for academic or state-board reasons. The Warriors finished 3–5–2 in the season archive. The review described both ties as scoreless.\n\nThe newly organized Saugus Citizens’ Athletic Alliance worked with Bangs and school officials to equip the players and organize cheering sections. On the eve of the first home game, students and residents marched by torchlight to Stackpole’s Field, where several hundred people gathered for speeches and cheers around a bonfire. The Class of 1917 donated $150 for team blankets bearing the school emblem.\n\nThe Thanksgiving preview scheduled Manchester-by-the-Sea at Stackpole Field at 10 a.m. It named former Saugus coach Fred Beresford as referee and Mike Davis as umpire. Bangs expected to rely on speed against a heavier Manchester team. The preview also announced a Dec. 6 home postseason game against Essex Aggies.",
+      "seasonNote": "A year-end newspaper review reported that William Bangs drew a large turnout for football, although several veterans were ruled ineligible for academic or state-board reasons. The Warriors finished 3–5–2 in the season archive. The review described both ties as scoreless.\n\nThe newly organized Saugus Citizens’ Athletic Alliance worked with Bangs and school officials to equip the players and organize cheering sections. On the eve of the first home game, students and residents marched by torchlight to Stackpole’s Field, where several hundred people gathered for speeches and cheers around a bonfire. The Class of 1917 donated $150 for team blankets bearing the school emblem.\n\nOn November 1, Saugus and Essex Aggies played to a scoreless tie.\n\nThe Thanksgiving preview scheduled Manchester-by-the-Sea at Stackpole Field at 10 a.m. It named former Saugus coach Fred Beresford as referee and Mike Davis as umpire. Bangs expected to rely on speed against a heavier Manchester team.\n\nSaugus hosted Essex Aggies in a postseason rematch on December 6 at Stackpole Field. The previews expected Edward “Googie” Amery at right halfback and veteran transfer Veiner at guard. Left end McCarthy arranged to have someone cover his Saturday shift so he could play. The Aggies won 14–0 on a muddy field. Their heavier line helped set up a second-quarter rushing touchdown, and Hansen threw a 25-yard touchdown pass to Rippon after halftime. Saugus tried to rally through the air with Amery, who was later tackled for a safety after a bad snap on a punt attempt.",
       "seasonSources": [
         {
           "label": "Contributed year-end newspaper review · “Saugus Looking Over Year 1924”"
         },
         {
           "label": "Contributed newspaper clipping · “The Way Saugus and Manchester Are to Line Up” · Thanksgiving preview"
+        },
+        {
+          "label": "Contributed newspaper clipping · “Saugus to Meet Aggies on Saturday”"
+        },
+        {
+          "label": "Daily Evening Item · December 6, 1924 · Essex Aggies rematch preview"
+        },
+        {
+          "label": "Contributed newspaper clipping · “Essex ‘Aggies’ Plough and Farrow Field with Squad of Saugus High” · game recap"
         }
       ],
       "games": [
+        {
+          "date": "Nov. 1",
+          "opponent": "Essex Aggies",
+          "result": "T 0–0",
+          "status": "Score confirmed by contemporary rematch previews"
+        },
         {
           "date": "Nov. 27",
           "opponent": "Manchester-by-the-Sea",
@@ -1300,8 +1315,17 @@
         {
           "date": "Dec. 6",
           "opponent": "Essex Aggies",
-          "result": "—",
-          "status": "Announced postseason game · result unverified"
+          "result": "L 0–14",
+          "status": "Postseason rematch · home at Stackpole Field · contemporary game recap"
+        }
+      ],
+      "seasonPhotos": [
+        {
+          "file": "photos/era-IMG_4007.webp",
+          "width": 1162,
+          "height": 789,
+          "alt": "1924 Saugus High football eleven in striped jerseys",
+          "caption": "The 1924 Saugus High eleven pictured before the Essex Aggies rematch. Front row, from left: Belliveau, Perry, Hanson, Turner, Anderson, Stanley and McCarthy. Back row: Pinciss, Popp, Bjorkman and Willis."
         }
       ]
     },
