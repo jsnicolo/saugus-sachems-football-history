@@ -1505,36 +1505,45 @@
     },
     {
       "name": "Dan Murphy",
-      "position": "OL",
+      "position": "Guard",
       "schoolClass": "Sr",
       "year": 1949,
       "publisher": "Lynn Item",
       "row": 111,
-      "award": "Lynn Item All-Scholastic",
+      "award": "Lynn Item All-Scholastic first team",
       "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/era-IMG_3334.webp",
-      "sourceLabel": "1949 Item All-Scholastic scan"
+      "sourceLabel": "Daily Evening Item, Dec. 1, 1949, p. 33 · Sachems Win Three All-Star Berths"
     },
     {
       "name": "Salvatore 'Sardi' Nicolo",
-      "position": "HB",
+      "position": "Halfback",
       "schoolClass": "Sr",
       "year": 1949,
       "publisher": "Lynn Item",
       "row": 112,
-      "award": "Lynn Item All-Scholastic",
+      "award": "Lynn Item All-Scholastic first team",
       "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/era-IMG_3334.webp",
-      "sourceLabel": "1949 Item All-Scholastic scan"
+      "sourceLabel": "Daily Evening Item, Dec. 1, 1949, p. 33 · Sachems Win Three All-Star Berths"
     },
     {
       "name": "Fred Quinlan",
-      "position": "Utility",
+      "position": "Utility back",
       "schoolClass": "Sr",
       "year": 1949,
       "publisher": "Lynn Item",
       "row": 113,
-      "award": "Lynn Item All-Scholastic",
+      "award": "Lynn Item All-Scholastic first team",
       "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/era-IMG_3334.webp",
-      "sourceLabel": "1949 Item All-Scholastic scan"
+      "sourceLabel": "Daily Evening Item, Dec. 1, 1949, p. 33 · Sachems Win Three All-Star Berths"
+    },
+    {
+      "name": "Ted Frederick",
+      "position": "End",
+      "schoolClass": "Jr",
+      "year": 1949,
+      "publisher": "Lynn Item",
+      "award": "Lynn Item All-Scholastic second team",
+      "sourceLabel": "Daily Evening Item, Dec. 1, 1949, p. 33 · Sachems Win Three All-Star Berths"
     },
     {
       "name": "Eugene Decereau",
@@ -4737,10 +4746,13 @@
       "name": "Dan Murphy",
       "position": "Guard / Co-Captain",
       "schoolClass": "1950",
-      "bio": "Dan “Danny” Murphy was a guard and co-captain, alongside Salvatore “Sardi” Nicolo, on John Janusas’ 1949 North Shore co-championship and Exchange Bowl championship team. The Sachems finished 10–1, closing the season with their dramatic 7–6 victory over Weymouth. The 1949 awards report identifies Murphy as the team’s outstanding lineman and records that he and fellow captain Sardi Nicolo received memorial trophies at a school assembly. Murphy’s role at the line of scrimmage helped provide the foundation for a backfield featuring the Nicolo brothers and Fred Quinlan.\n\nHis senior season brought widespread recognition. His honors included a Boston Globe All-Scholastic reserve selection in 1949, along with Lynn Item and Boston Sunday Post selections at guard. The Post’s November 27, 1949 page includes his portrait among its All-Scholastic players. A separate school awards report identifies Murphy as the team’s outstanding lineman and the recipient of the Thomas R. Atkins Memorial Trophy.\n\nMurphy’s leadership extended beyond football. His 1950 senior biography identifies him as senior class president, a four-year football participant and senior co-captain, with additional participation in baseball, hockey and track. The 1949 “A family affair” clipping also pairs him with his younger brother Charlie among the six sets of brothers on the Sachems’ squad. Together, the yearbook and newspaper pages preserve a player who represented Saugus as a lineman, captain and student leader.\n\nA December 1951 Boston Globe feature on his younger brother Charlie identified Dan as playing football at the University of Connecticut. UConn’s official football record book lists Daniel Murphy of Saugus as a varsity letterwinner in 1952. His position at UConn and individual game appearances remain unverified.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 1994.",
+      "bio": "Dan “Danny” Murphy was a guard and co-captain, alongside Salvatore “Sardi” Nicolo, on John Janusas’ 1949 North Shore co-championship and Exchange Bowl championship team. The Sachems finished 10–1, closing the season with their dramatic 7–6 victory over Weymouth. The 1949 awards report identifies Murphy as the team’s outstanding lineman and records that he and fellow captain Sardi Nicolo received memorial trophies at a school assembly. Murphy’s role at the line of scrimmage helped provide the foundation for a backfield featuring the Nicolo brothers and Fred Quinlan.\n\nHis senior season brought widespread recognition. His honors included a Boston Globe All-Scholastic reserve selection in 1949, along with first-team recognition at guard from the Lynn Item and an All-Scholastic selection at guard from the Boston Sunday Post. The Item’s profile singled out his strength and noted that he trailed Gloucester’s John Misuraca only slightly in the coaches’ voting. The Post’s November 27, 1949 page includes his portrait among its All-Scholastic players. A separate school awards report identifies Murphy as the team’s outstanding lineman and the recipient of the Thomas R. Atkins Memorial Trophy.\n\nMurphy’s leadership extended beyond football. His 1950 senior biography identifies him as senior class president, a four-year football participant and senior co-captain, with additional participation in baseball, hockey and track. The 1949 “A family affair” clipping also pairs him with his younger brother Charlie among the six sets of brothers on the Sachems’ squad. Together, the yearbook and newspaper pages preserve a player who represented Saugus as a lineman, captain and student leader.\n\nA December 1951 Boston Globe feature on his younger brother Charlie identified Dan as playing football at the University of Connecticut. UConn’s official football record book lists Daniel Murphy of Saugus as a varsity letterwinner in 1952. His position at UConn and individual game appearances remain unverified.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 1994.",
       "row": 9,
       "hallOfFameYear": 1994,
       "sources": [
+        {
+          "label": "Daily Evening Item, Dec. 1, 1949, p. 35 · Item All-Stars continued"
+        },
         {
           "label": "SHS Hall of Fame · induction class 1994",
           "url": "documents/shs-hall-of-fame-roster.pdf"
@@ -4788,11 +4800,14 @@
       "name": "Salvatore 'Sardi' Nicolo",
       "position": "RB",
       "schoolClass": "1950",
-      "bio": "A three-year Sachems running back and co-captain with Dan Murphy in 1949, Salvatore “Sardi” Nicolo combined speed, power and elusive running to become Saugus’ leading ground gainer and the North Shore’s scoring champion.\n\nAs a sophomore in 1947, Nicolo backed up captain Ernie Anganis at left halfback, threw a touchdown pass to George Laskey against Amesbury and set up a touchdown with a long completion against Marblehead.\n\nIn 1948, the yearbook credits Nicolo with a 44-yard touchdown run and a scoring pass to Ken Neale in the 20–0 win over Revere. On Thanksgiving he accounted for all four Saugus touchdowns in a 27–13 win over Peabody, running for one and throwing two to Neale and one to Fred Quinlan. After the 1948 season, the Saugus Lions Club honored him and captain Ed Falasca as the team’s outstanding players. His teammates elected him and Dan Murphy co-captains for 1949. A three-touchdown game against Chelsea moved him into the North Shore scoring lead with nine touchdowns and 54 points through five games in 1949. In the 25–7 victory over Marblehead on November 12, 1949, he broke a 69-yard touchdown run on a triple reverse. Saugus ultimately shared the North Shore championship with Gloucester and finished 10–1. In the Exchange Bowl against Weymouth, Sardi caught the decisive 50-yard, over-the-shoulder touchdown pass from his brother Richie; Leo Kane’s extra point completed the 7–6 championship victory. The postgame column reported that Sardi played most of the game with a double dislocation of his thumb. Including the bowl, Sardi scored 17 touchdowns and 105 points. The previous fall, Sardi had scored on runs of 14 and 12 yards in a 14–0 upset of Swampscott.\n\nHarvey L. Southward’s regular-season wrap-up credits him with 16 touchdowns and three extra points for 99 points, ahead of Beverly’s Bill Ransom with 84. Sardi finished that race with two touchdowns and a rushing extra point against Peabody on Thanksgiving. His 1949 honors included Lynn Item, Boston Globe and Boston Sunday Post All-Scholastic selections, R.A.A. All-Scholastic recognition, and high-school All-America honorable mention from the Wigwam Wisemen of America.\n\nA Louisiana newspaper reported that Nicolo spent a short time at Wake Forest before joining LSU, where he earned varsity letters from 1952 through 1954. At LSU, Sardi produced a play that remained in the school record book for decades: a 94-yard touchdown run against Rice on October 4, 1952. LSU’s contemporary record guides and later game notes credit it as a share of the school’s longest rushing play and offensive play from scrimmage. That mark stood until Derrius Guice’s 96-yard touchdown against Arkansas on November 12, 2016—more than 64 years later.\n\nEddie Koschei chose Sardi and his son John as the two halfbacks on his retrospective Saugus team in Bob Walsh’s Item article.\n\nThe Daily Evening Item ranked him No. 56 among regional athletes of the 20th century, highlighting his Exchange Bowl touchdown catch and his baseball All-Star recognition.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 1987.\n\nSardi’s son John (Saugus Class of 1976) followed him as an All-Scholastic running back, then won football and baseball national championships at Ithaca College. Sardi’s son Peter “Pete” Nicolo also played for the Sachems as a wide receiver from 1976 to 1979. John’s sons Sal and Mike continued the family tradition: Sal started at fullback and linebacker in 2001 and 2002, while Mike earned multiple All-Scholastic honors and set a then-school single-game rushing record. Sardi, his son John and grandson Mike became the second three-generation family inducted into the Saugus High School Athletic Hall of Fame, following the Quinlans, and the first in which all three inductees played football for the Sachems.",
+      "bio": "A three-year Sachems running back and co-captain with Dan Murphy in 1949, Salvatore “Sardi” Nicolo combined speed, power and elusive running to become Saugus’ leading ground gainer and the North Shore’s scoring champion.\n\nAs a sophomore in 1947, Nicolo backed up captain Ernie Anganis at left halfback, threw a touchdown pass to George Laskey against Amesbury and set up a touchdown with a long completion against Marblehead.\n\nIn 1948, the yearbook credits Nicolo with a 44-yard touchdown run and a scoring pass to Ken Neale in the 20–0 win over Revere. On Thanksgiving he accounted for all four Saugus touchdowns in a 27–13 win over Peabody, running for one and throwing two to Neale and one to Fred Quinlan. After the 1948 season, the Saugus Lions Club honored him and captain Ed Falasca as the team’s outstanding players. His teammates elected him and Dan Murphy co-captains for 1949. A three-touchdown game against Chelsea moved him into the North Shore scoring lead with nine touchdowns and 54 points through five games in 1949. In the 25–7 victory over Marblehead on November 12, 1949, he broke a 69-yard touchdown run on a triple reverse. Saugus ultimately shared the North Shore championship with Gloucester and finished 10–1. In the Exchange Bowl against Weymouth, Sardi caught the decisive 50-yard, over-the-shoulder touchdown pass from his brother Richie; Leo Kane’s extra point completed the 7–6 championship victory. The postgame column reported that Sardi played most of the game with a double dislocation of his thumb. Including the bowl, Sardi scored 17 touchdowns and 105 points. The previous fall, Sardi had scored on runs of 14 and 12 yards in a 14–0 upset of Swampscott.\n\nHarvey L. Southward’s regular-season wrap-up credits him with 16 touchdowns and three extra points for 99 points, ahead of Beverly’s Bill Ransom with 84. Sardi finished that race with two touchdowns and a rushing extra point against Peabody on Thanksgiving. The Lynn Item named him a first-team halfback and praised his open-field running and receiving. His other 1949 honors included Boston Globe and Boston Sunday Post All-Scholastic selections, R.A.A. All-Scholastic recognition, and high-school All-America honorable mention from the Wigwam Wisemen of America.\n\nA Louisiana newspaper reported that Nicolo spent a short time at Wake Forest before joining LSU, where he earned varsity letters from 1952 through 1954. At LSU, Sardi produced a play that remained in the school record book for decades: a 94-yard touchdown run against Rice on October 4, 1952. LSU’s contemporary record guides and later game notes credit it as a share of the school’s longest rushing play and offensive play from scrimmage. That mark stood until Derrius Guice’s 96-yard touchdown against Arkansas on November 12, 2016—more than 64 years later.\n\nEddie Koschei chose Sardi and his son John as the two halfbacks on his retrospective Saugus team in Bob Walsh’s Item article.\n\nThe Daily Evening Item ranked him No. 56 among regional athletes of the 20th century, highlighting his Exchange Bowl touchdown catch and his baseball All-Star recognition.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 1987.\n\nSardi’s son John (Saugus Class of 1976) followed him as an All-Scholastic running back, then won football and baseball national championships at Ithaca College. Sardi’s son Peter “Pete” Nicolo also played for the Sachems as a wide receiver from 1976 to 1979. John’s sons Sal and Mike continued the family tradition: Sal started at fullback and linebacker in 2001 and 2002, while Mike earned multiple All-Scholastic honors and set a then-school single-game rushing record. Sardi, his son John and grandson Mike became the second three-generation family inducted into the Saugus High School Athletic Hall of Fame, following the Quinlans, and the first in which all three inductees played football for the Sachems.",
       "row": 10,
       "source": "Contemporary newspaper clippings in the gallery; LSU official record guide and November 12, 2016 postgame notes; school Hall of Fame roster. The contributed 1979 Saugus preseason preview lists Pete Nicolo as a returning senior letterman at halfback. The Nicolo family scrapbook includes the 1948 Saugus football banquet report, the Exchange Bowl postgame column and Louisiana newspaper coverage.",
       "hallOfFameYear": 1987,
       "sources": [
+        {
+          "label": "Daily Evening Item, Dec. 1, 1949, p. 35 · Item All-Stars continued"
+        },
         {
           "label": "Daily Evening Item, Dec. 29, 1999, p. E6 · The Century’s Top 100 Players"
         },
@@ -7480,9 +7495,12 @@
       "name": "Fred Quinlan",
       "schoolClass": "1950",
       "position": "Running back",
-      "bio": "A running back in football and a catcher in baseball, Fred Quinlan made his mark at Saugus High in both sports. In 1947, he broke a 66-yard touchdown run in a 14–6 win over Marblehead. Two years later, he scored 10 regular-season touchdowns for John Janusas’s Sachems, who shared the North Shore title with Gloucester and finished 10–1 after beating Weymouth 7–6 in the Exchange Bowl. The Lynn Item named him All-Scholastic as a utility player, and the Boston Globe gave him All-Scholastic honorable mention as a back.\n\nIn the 27–13 Thanksgiving win over Peabody in 1948, Quinlan caught Sardi Nicolo’s pass after defender Andy Thain deflected it near the goal line. The Item published Tex Austin’s photo of the play.\n\nHis older brother John Quinlan (Class of 1946) played on Saugus’s unbeaten 1944 football team and was inducted into the Saugus High Athletic Hall of Fame in 1991. Two of Fred’s sons carried on the family’s athletic tradition at Saugus High. Fred “Freddie” Quinlan (Class of 1972) played on the football line and went on to earn All-American honors at Plymouth State. James “Jimmy” Quinlan returned to his alma mater as boys’ hockey head coach and led the Sachems to back-to-back Massachusetts Division 2 state championships in 2002–03 and 2003–04. At Bishop Fenwick, Jimmy later coached the Crusaders to their first state tournament win and a share of their first Division 1 conference title with Austin Prep.\n\nSaugus High inducted him into its Athletic Hall of Fame in 1995. Fred’s grandsons made their own marks in both sports. Pat Quinlan (Class of 2002) captained the football teams at Saugus High and Plymouth State. Eric Quinlan (Class of 2004) helped lead the Sachems’ defense on both of Jimmy’s state championship teams. Eric earned a spot on the 2004 Massachusetts Public/Catholic All-Star roster and was inducted into the Saugus High Athletic Hall of Fame in 2018. Jimmy and Eric are both individual Hall of Fame inductees and were also honored with the 2002–03 and 2003–04 state championship hockey teams. Together, Fred, Jimmy and Eric became the first three-generation family inducted into the Saugus High School Athletic Hall of Fame.",
+      "bio": "A running back in football and a catcher in baseball, Fred Quinlan made his mark at Saugus High in both sports. In 1947, he broke a 66-yard touchdown run in a 14–6 win over Marblehead. Two years later, he scored 10 regular-season touchdowns for John Janusas’s Sachems, who shared the North Shore title with Gloucester and finished 10–1 after beating Weymouth 7–6 in the Exchange Bowl. The Lynn Item named him first-team All-Scholastic at utility back and highlighted his hard running when Saugus needed a first down. The Boston Globe gave him All-Scholastic honorable mention as a back.\n\nIn the 27–13 Thanksgiving win over Peabody in 1948, Quinlan caught Sardi Nicolo’s pass after defender Andy Thain deflected it near the goal line. The Item published Tex Austin’s photo of the play.\n\nHis older brother John Quinlan (Class of 1946) played on Saugus’s unbeaten 1944 football team and was inducted into the Saugus High Athletic Hall of Fame in 1991. Two of Fred’s sons carried on the family’s athletic tradition at Saugus High. Fred “Freddie” Quinlan (Class of 1972) played on the football line and went on to earn All-American honors at Plymouth State. James “Jimmy” Quinlan returned to his alma mater as boys’ hockey head coach and led the Sachems to back-to-back Massachusetts Division 2 state championships in 2002–03 and 2003–04. At Bishop Fenwick, Jimmy later coached the Crusaders to their first state tournament win and a share of their first Division 1 conference title with Austin Prep.\n\nSaugus High inducted him into its Athletic Hall of Fame in 1995. Fred’s grandsons made their own marks in both sports. Pat Quinlan (Class of 2002) captained the football teams at Saugus High and Plymouth State. Eric Quinlan (Class of 2004) helped lead the Sachems’ defense on both of Jimmy’s state championship teams. Eric earned a spot on the 2004 Massachusetts Public/Catholic All-Star roster and was inducted into the Saugus High Athletic Hall of Fame in 2018. Jimmy and Eric are both individual Hall of Fame inductees and were also honored with the 2002–03 and 2003–04 state championship hockey teams. Together, Fred, Jimmy and Eric became the first three-generation family inducted into the Saugus High School Athletic Hall of Fame.",
       "source": "Contemporary newspaper clippings, the Saugus season archive, Boston Globe family feature and school Hall of Fame list, family details provided by Sal Nicolo and published hockey coverage.",
       "sources": [
+        {
+          "label": "Daily Evening Item, Dec. 1, 1949, p. 35 · Item All-Stars continued"
+        },
         {
           "label": "Boston Globe · 1947 Marblehead game",
           "url": "photos/1947-boston-globe-quinlan-marblehead.webp"
@@ -8456,6 +8474,29 @@
         }
       ],
       "hallOfFameYear": 2004
+    },
+    {
+      "name": "Ted Frederick",
+      "schoolClass": "1951",
+      "position": "End",
+      "bio": "Ted Frederick made the Lynn Item’s All-Scholastic second team at end as a junior in 1949. He caught a touchdown pass from Richie Nicolo in Saugus’s 40–0 win over Chelsea. As a senior, he co-captained the 1950 Sachems with Leo Kane and caught Nicolo’s 21-yard touchdown pass in the 30–12 win over Brockton, which secured Saugus’s second straight Exchange Bowl championship.",
+      "sources": [
+        {
+          "label": "Daily Evening Item, Dec. 1, 1949, p. 33 · Sachems Win Three All-Star Berths"
+        },
+        {
+          "label": "Boston Globe · 1949 Chelsea game report",
+          "url": "sources/1949-chelsea.webp"
+        },
+        {
+          "label": "1951 Tontoquonian · squad and Football Folio",
+          "url": "photos/contributed-2612.webp"
+        },
+        {
+          "label": "Boston Globe · 1950 Exchange Bowl game report",
+          "url": "sources/1950-exchange-bowl.webp"
+        }
+      ]
     },
     {
       "name": "Leo Kane",
