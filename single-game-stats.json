@@ -3030,6 +3030,17 @@
           "label": "Boston Globe game report",
           "url": "photos/1979-saugus-upsets-lynn-classical.webp"
         }
+      },
+      {
+        "player": "Joe Gillis",
+        "stats": {
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Daily Evening Item, Dec. 29, 1999, p. E6 · Saugus–Classical Football: 1979"
+        },
+        "note": "The Item reported that Gillis moved from tackle to tight end because of injuries and caught a 34-yard touchdown."
       }
     ]
   },
