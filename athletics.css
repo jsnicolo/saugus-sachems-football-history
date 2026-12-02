@@ -75,3 +75,48 @@ footer a{text-decoration:none}
 .clipping-grid figure:target,.archive-entry:target{outline:2px solid var(--red)}
 .clipping-grid img{width:100%;height:190px;object-fit:contain;background:var(--paper)}
 .clipping-grid figcaption{font-size:.9rem;margin-top:.4rem}
+
+@media (min-width: 900px) {
+  .hero-inner { grid-template-columns: minmax(0, 1fr) minmax(0, 452px); }
+  .hero img { width: 100%; border: 2px solid #f2d8a98a; border-radius: 20px; }
+}
+
+.app-promo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .75rem 1rem;
+  padding-block: 1.15rem;
+  border-bottom: 1px solid var(--line);
+}
+.app-promo[hidden] { display: none; }
+.app-promo img, .install-dialog img { border-radius: 12px; }
+.app-promo div { flex: 1 1 13rem; }
+.app-promo p { margin: 0; color: var(--muted); }
+.app-button, .app-close {
+  font: inherit;
+  font-weight: 700;
+  padding: .5rem .8rem;
+  border: 1px solid var(--red);
+  cursor: pointer;
+}
+.app-button { background: var(--red); color: var(--white); }
+.app-button:hover { background: var(--dark); }
+.app-close { float: right; background: var(--white); color: var(--red); }
+.install-dialog {
+  width: min(520px, calc(100% - 2rem));
+  max-height: 85dvh;
+  padding: 1.5rem;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink);
+}
+.install-dialog::backdrop { background: #0008; }
+.install-dialog img { display: block; width: 64px; height: 64px; margin-bottom: .75rem; }
+.install-dialog h3 { margin-bottom: .25rem; }
+.install-dialog ol { margin-top: 0; padding-left: 1.4rem; }
+.install-dialog li + li { margin-top: .4rem; }
+.app-status { color: var(--muted); }
+@media (display-mode: standalone) {
+  .app-promo { display: none; }
+}
