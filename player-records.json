@@ -1632,59 +1632,60 @@
       "schoolClass": "",
       "publisher": "North Shore All-Star game",
       "award": "North Shore All-Star game selection",
-      "sourceUrl": "https://archive.org/details/tontoquonian1945saug",
-      "sourceLabel": "1945 Tontoquonian · post-season games",
+      "sourceUrl": "sources/1944-december-honors-and-all-star-game.txt",
+      "sourceLabel": "Daily Evening Item · Dec. 8, 1944, p. 31",
       "sourceNote": "Captain of the North Shore All-Stars."
     },
     {
       "year": 1944,
       "name": "Dick Allen",
-      "position": "—",
+      "position": "Tackle",
       "schoolClass": "",
       "publisher": "North Shore All-Star game",
       "award": "North Shore All-Star game selection",
-      "sourceUrl": "https://archive.org/details/tontoquonian1945saug",
-      "sourceLabel": "1945 Tontoquonian · post-season games"
+      "sourceUrl": "sources/1944-december-honors-and-all-star-game.txt",
+      "sourceLabel": "Daily Evening Item · Dec. 8, 1944, p. 31"
     },
     {
       "year": 1944,
       "name": "Don Reiniger",
-      "position": "Linebacker",
+      "position": "Center",
       "schoolClass": "",
       "publisher": "North Shore All-Star game",
       "award": "North Shore All-Star game selection",
-      "sourceUrl": "https://archive.org/details/tontoquonian1945saug",
-      "sourceLabel": "1945 Tontoquonian · post-season games"
+      "sourceUrl": "sources/1944-december-honors-and-all-star-game.txt",
+      "sourceLabel": "Daily Evening Item · Dec. 8, 1944, p. 31"
     },
     {
       "year": 1944,
       "name": "John Quinlan",
-      "position": "—",
+      "position": "Guard",
       "schoolClass": "",
       "publisher": "North Shore All-Star game",
       "award": "North Shore All-Star game selection",
-      "sourceUrl": "https://archive.org/details/tontoquonian1945saug",
-      "sourceLabel": "1945 Tontoquonian · post-season games"
+      "sourceUrl": "sources/1944-december-honors-and-all-star-game.txt",
+      "sourceLabel": "Daily Evening Item · Dec. 8, 1944, p. 31",
+      "sourceNote": "Named by the Item as a late addition after the team photograph."
     },
     {
       "year": 1944,
       "name": "Bob Thurell",
-      "position": "Punter",
+      "position": "Tackle",
       "schoolClass": "",
       "publisher": "North Shore All-Star game",
       "award": "North Shore All-Star game selection",
-      "sourceUrl": "https://archive.org/details/tontoquonian1945saug",
-      "sourceLabel": "1945 Tontoquonian · post-season games"
+      "sourceUrl": "sources/1944-december-honors-and-all-star-game.txt",
+      "sourceLabel": "Daily Evening Item · Dec. 8, 1944, p. 31"
     },
     {
       "year": 1944,
       "name": "Bruce Waybright",
-      "position": "—",
+      "position": "Back",
       "schoolClass": "",
       "publisher": "North Shore All-Star game",
       "award": "North Shore All-Star game selection",
-      "sourceUrl": "https://archive.org/details/tontoquonian1945saug",
-      "sourceLabel": "1945 Tontoquonian · post-season games"
+      "sourceUrl": "sources/1944-december-honors-and-all-star-game.txt",
+      "sourceLabel": "Daily Evening Item · Dec. 8, 1944, p. 31"
     },
     {
       "year": 1944,
@@ -1693,8 +1694,8 @@
       "schoolClass": "",
       "publisher": "North Shore All-Star game",
       "award": "North Shore All-Star game selection",
-      "sourceUrl": "https://archive.org/details/tontoquonian1945saug",
-      "sourceLabel": "1945 Tontoquonian · post-season games"
+      "sourceUrl": "sources/1944-december-honors-and-all-star-game.txt",
+      "sourceLabel": "Daily Evening Item · Dec. 8, 1944, p. 31"
     },
     {
       "year": 1944,
@@ -1703,9 +1704,9 @@
       "schoolClass": "",
       "publisher": "North Shore All-Star game",
       "award": "North Shore All-Star game selection",
-      "sourceUrl": "https://archive.org/details/tontoquonian1945saug",
-      "sourceLabel": "1945 Tontoquonian · post-season games",
-      "sourceNote": "Chosen but unable to play because of an ankle injury."
+      "sourceUrl": "sources/1944-december-honors-and-all-star-game.txt",
+      "sourceLabel": "Daily Evening Item · Dec. 8, 1944, p. 31",
+      "sourceNote": "Selected and pictured with the squad, then withdrew because of an injury."
     },
     {
       "year": 1969,
@@ -3868,6 +3869,76 @@
       "sourceUrl": "documents/1980-lynn-english-division-2-defense.webp",
       "sourceLabel": "Division 2 defensive honors · Lynn English upset (newspaper clipping)",
       "sourceNote": "18 unassisted tackles and a forced fumble that set up Saugus’s first touchdown."
+    },
+    {
+      "year": 1944,
+      "name": "Art Spinney",
+      "position": "End",
+      "schoolClass": "",
+      "publisher": "Daily Evening Item",
+      "award": "North Shore All-Star · Team A",
+      "sourceUrl": "sources/1944-december-honors-and-all-star-game.txt",
+      "sourceLabel": "Daily Evening Item · Item North Shore Grid Selections"
+    },
+    {
+      "year": 1944,
+      "name": "Don Reiniger",
+      "position": "Center",
+      "schoolClass": "",
+      "publisher": "Daily Evening Item",
+      "award": "North Shore All-Star · Team A",
+      "sourceUrl": "sources/1944-december-honors-and-all-star-game.txt",
+      "sourceLabel": "Daily Evening Item · Item North Shore Grid Selections"
+    },
+    {
+      "year": 1944,
+      "name": "Frank Pyzsko",
+      "position": "Back",
+      "schoolClass": "",
+      "publisher": "Daily Evening Item",
+      "award": "North Shore All-Star · Team A",
+      "sourceUrl": "sources/1944-december-honors-and-all-star-game.txt",
+      "sourceLabel": "Daily Evening Item · Item North Shore Grid Selections"
+    },
+    {
+      "year": 1944,
+      "name": "Bob Thurell",
+      "position": "Tackle",
+      "schoolClass": "",
+      "publisher": "Daily Evening Item",
+      "award": "North Shore All-Star · Team B",
+      "sourceUrl": "sources/1944-december-honors-and-all-star-game.txt",
+      "sourceLabel": "Daily Evening Item · Item North Shore Grid Selections"
+    },
+    {
+      "year": 1944,
+      "name": "Bruce Waybright",
+      "position": "Back",
+      "schoolClass": "",
+      "publisher": "Daily Evening Item",
+      "award": "North Shore All-Star · Team B",
+      "sourceUrl": "sources/1944-december-honors-and-all-star-game.txt",
+      "sourceLabel": "Daily Evening Item · Item North Shore Grid Selections"
+    },
+    {
+      "year": 1944,
+      "name": "Dick Allen",
+      "position": "Tackle",
+      "schoolClass": "",
+      "publisher": "Daily Evening Item",
+      "award": "North Shore All-Star · Team C",
+      "sourceUrl": "sources/1944-december-honors-and-all-star-game.txt",
+      "sourceLabel": "Daily Evening Item · Item North Shore Grid Selections"
+    },
+    {
+      "year": 1944,
+      "name": "Bob Kane",
+      "position": "Back",
+      "schoolClass": "",
+      "publisher": "Daily Evening Item",
+      "award": "North Shore All-Star · Team C",
+      "sourceUrl": "sources/1944-december-honors-and-all-star-game.txt",
+      "sourceLabel": "Daily Evening Item · Item North Shore Grid Selections"
     }
   ],
   "alumni": [
@@ -4327,7 +4398,7 @@
       "name": "Art Spinney",
       "position": "OL/End",
       "schoolClass": "1945",
-      "bio": "Art Spinney captained Saugus’ unbeaten 1944 Class B state championship team and earned Boston Globe All-Scholastic first-team recognition at end. The Sachems went 10–0 in the regular season, posted eight shutouts and clinched the class title with a 26–0 Thanksgiving win at Wakefield. Spinney returned an interception to the Wakefield 10, caught a touchdown pass from Frank Pyszko and caught both extra-point passes in the title clincher. He had received Globe honorable mention the previous season and was selected for the 1944 North Shore All-Stars. His size, blocking and play on both sides of the line helped make him one of the outstanding Sachems of that era. The 1945 yearbook describes him as a unanimous All-Scholastic end and captain of the North Shore All-Stars. He caught the deciding 40-yard touchdown pass at Amesbury in 1944 and added a 21-yard touchdown catch against Lynn Classical and was praised for punt coverage against Chelsea in 1943.\n\nAt Boston College (Class of 1950), Spinney was a four-year starting end and captain of the 1949 Eagles. BC’s Hall of Fame biography credits him with two All-New England selections for his blocking and receiving. His 24 catches in 1948 set a school single-season record at the time. His college achievements earned induction into the Boston College Varsity Club Athletic Hall of Fame in 1972.\n\nHe played professionally for the Baltimore Colts in 1950 and from 1953 through 1960, developing into a standout offensive guard after beginning at end. He entered the U.S. Army after playing two league games in 1950, with former Saugus teammate Thomas Sheehan among the same group of draftees. Baltimore’s 1960 team guide praised his pulling and his range of blocking skills after his return from a 1957 leg injury. He earned All-Pro recognition and Pro Bowl selections for the 1959 and 1960 seasons and helped the Colts win consecutive NFL championships in 1958 and 1959. He later coached the Boston Patriots’ offensive line from 1962 through 1968. His son Steve also became a Saugus football captain and All-Star.\n\nIn Bob Walsh’s Item retrospective, Eddie Koschei chose Spinney alongside Stan Green as one of the two best ends he had watched at Saugus.\n\nAcross nine NFL seasons, Spinney played 94 regular-season games and started 87.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 1987.",
+      "bio": "Art Spinney captained Saugus’ unbeaten 1944 Class B state championship team and earned Boston Globe All-Scholastic first-team recognition at end. The Sachems went 10–0 in the regular season, posted eight shutouts and clinched the class title with a 26–0 Thanksgiving win at Wakefield. Spinney returned an interception to the Wakefield 10, caught a touchdown pass from Frank Pyszko and caught both extra-point passes in the title clincher. He had received Globe honorable mention the previous season and was selected for the 1944 North Shore All-Stars. His size, blocking and play on both sides of the line helped make him one of the outstanding Sachems of that era. The 1945 yearbook describes him as a unanimous All-Scholastic end and captain of the North Shore All-Stars. He caught the deciding 40-yard touchdown pass at Amesbury in 1944 and added a 21-yard touchdown catch against Lynn Classical and was praised for punt coverage against Chelsea in 1943. The Daily Evening Item selected him at end on its Team A.\n\nAt Boston College (Class of 1950), Spinney was a four-year starting end and captain of the 1949 Eagles. BC’s Hall of Fame biography credits him with two All-New England selections for his blocking and receiving. His 24 catches in 1948 set a school single-season record at the time. His college achievements earned induction into the Boston College Varsity Club Athletic Hall of Fame in 1972.\n\nHe played professionally for the Baltimore Colts in 1950 and from 1953 through 1960, developing into a standout offensive guard after beginning at end. He entered the U.S. Army after playing two league games in 1950, with former Saugus teammate Thomas Sheehan among the same group of draftees. Baltimore’s 1960 team guide praised his pulling and his range of blocking skills after his return from a 1957 leg injury. He earned All-Pro recognition and Pro Bowl selections for the 1959 and 1960 seasons and helped the Colts win consecutive NFL championships in 1958 and 1959. He later coached the Boston Patriots’ offensive line from 1962 through 1968. His son Steve also became a Saugus football captain and All-Star.\n\nIn Bob Walsh’s Item retrospective, Eddie Koschei chose Spinney alongside Stan Green as one of the two best ends he had watched at Saugus.\n\nAcross nine NFL seasons, Spinney played 94 regular-season games and started 87.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 1987.",
       "row": 7,
       "hallOfFameYear": 1987,
       "sources": [
@@ -4398,6 +4469,10 @@
         {
           "label": "November 1944 newspaper coverage · closing games, scoring and Class B honors",
           "url": "sources/1944-closing-games-and-class-b-title.txt"
+        },
+        {
+          "label": "December 1944 · Item selections, All-Star Game and 1945 captaincy",
+          "url": "sources/1944-december-honors-and-all-star-game.txt"
         }
       ],
       "source": "Reviewed against contributed newspaper scans and yearbooks, existing honors records and applicable official college/professional sources, November 2026."
@@ -7851,7 +7926,7 @@
       "name": "Richard “Dick” Allen",
       "schoolClass": "1945",
       "position": "Tackle",
-      "bio": "Allen played tackle on Dave Lucey’s 1944 Class B state champions, who went 10–0 in the regular season and posted eight shutouts. He earned Boston Globe All-Scholastic honorable mention, received Class B and Suburban recognition in the season records, and was selected for the North Shore All-Star game.",
+      "bio": "Allen played tackle on Dave Lucey’s 1944 Class B state champions, who went 10–0 in the regular season and posted eight shutouts. He earned Boston Globe All-Scholastic honorable mention, received Class B and Suburban recognition in the season records, and was selected for the North Shore All-Star game. The Daily Evening Item selected him at tackle on its Team C.",
       "source": "Saugus season records, contemporary football coverage, and the honors archive.",
       "sources": [
         {
@@ -7861,6 +7936,10 @@
         {
           "label": "1945 Tontoquonian · post-season games",
           "url": "https://archive.org/details/tontoquonian1945saug"
+        },
+        {
+          "label": "December 1944 · Item selections, All-Star Game and 1945 captaincy",
+          "url": "sources/1944-december-honors-and-all-star-game.txt"
         }
       ]
     },
@@ -7868,7 +7947,7 @@
       "name": "Donald “Don” Reiniger",
       "schoolClass": "1945",
       "position": "Center / linebacker",
-      "bio": "Reiniger played for the 1944 Class B state champions, who allowed just 19 regular-season points. He earned Boston Globe All-Scholastic honorable mention at center and was selected at linebacker for the North Shore All-Star game. The 1945 yearbook highlighted his linebacker play throughout the championship season.",
+      "bio": "Reiniger played for the 1944 Class B state champions, who allowed just 19 regular-season points. He earned Boston Globe All-Scholastic honorable mention at center and was selected at linebacker for the North Shore All-Star game. The 1945 yearbook highlighted his linebacker play throughout the championship season. The Daily Evening Item selected him at center on its Team A.",
       "source": "Saugus season records, contemporary football coverage, and the honors archive.",
       "sources": [
         {
@@ -7882,6 +7961,10 @@
         {
           "label": "1944–1945 Tontoquonian · Football Folio (contributed scans)",
           "url": "https://archive.org/details/tontoquonian1945saug"
+        },
+        {
+          "label": "December 1944 · Item selections, All-Star Game and 1945 captaincy",
+          "url": "sources/1944-december-honors-and-all-star-game.txt"
         }
       ]
     },
@@ -7889,7 +7972,7 @@
       "name": "John Quinlan",
       "schoolClass": "1946",
       "position": "Lineman",
-      "bio": "Quinlan’s senior yearbook records four years of Saugus football. He helped the 1944 Sachems complete a 10–0 regular season and win the Class B title, and the postseason yearbook account lists him among the North Shore All-Star game selections. The 1945 yearbook singled out his tackling throughout the championship season.\n\nHis younger brother Fred Quinlan (Class of 1950) also played football for Saugus and earned induction into the school’s Athletic Hall of Fame.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 1991.",
+      "bio": "Quinlan’s senior yearbook records four years of Saugus football. He helped the 1944 Sachems complete a 10–0 regular season and win the Class B title, and the postseason yearbook account lists him among the North Shore All-Star game selections. The 1945 yearbook singled out his tackling throughout the championship season. The Daily Evening Item reported that he was added to the North Shore All-Star Game roster after the squad photograph. Its December 1944 outlook named him as a returning guard for 1945.\n\nHis younger brother Fred Quinlan (Class of 1950) also played football for Saugus and earned induction into the school’s Athletic Hall of Fame.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 1991.",
       "source": "Saugus season records, contemporary football coverage, and the honors archive.",
       "sources": [
         {
@@ -7911,6 +7994,10 @@
         {
           "label": "1944–1945 Tontoquonian · Football Folio (contributed scans)",
           "url": "https://archive.org/details/tontoquonian1945saug"
+        },
+        {
+          "label": "December 1944 · Item selections, All-Star Game and 1945 captaincy",
+          "url": "sources/1944-december-honors-and-all-star-game.txt"
         }
       ],
       "hallOfFameYear": 1991
@@ -7919,7 +8006,7 @@
       "name": "Bob Thurell",
       "schoolClass": "",
       "position": "Punter",
-      "bio": "Thurell was selected as a punter for the North Shore All-Star game following Saugus’s 1944 Class B championship season. The 1945 yearbook’s postseason account lists him among the Sachems chosen from a team that went 10–0 in the regular season. The 1943 yearbook praised his line play and punting against Beverly and Swampscott; the 1944 review singled out his punting throughout the championship season. He intercepted a pass against Lynn Classical, blocked a punt and recovered a fumble at Marblehead, and placed fourth in a Fenway Park kicking contest with a 53-yard kick.",
+      "bio": "Thurell was selected as a punter for the North Shore All-Star game following Saugus’s 1944 Class B championship season. The 1945 yearbook’s postseason account lists him among the Sachems chosen from a team that went 10–0 in the regular season. The 1943 yearbook praised his line play and punting against Beverly and Swampscott; the 1944 review singled out his punting throughout the championship season. He intercepted a pass against Lynn Classical, blocked a punt and recovered a fumble at Marblehead, and placed fourth in a Fenway Park kicking contest with a 53-yard kick. The Daily Evening Item selected him at tackle on its Team B.",
       "source": "Saugus season records, contemporary football coverage, and the honors archive.",
       "sources": [
         {
@@ -7941,6 +8028,10 @@
         {
           "label": "November 1944 newspaper coverage · closing games, scoring and Class B honors",
           "url": "sources/1944-closing-games-and-class-b-title.txt"
+        },
+        {
+          "label": "December 1944 · Item selections, All-Star Game and 1945 captaincy",
+          "url": "sources/1944-december-honors-and-all-star-game.txt"
         }
       ],
       "era": "1944 season",
@@ -7950,7 +8041,7 @@
       "name": "Bruce Waybright",
       "schoolClass": "1948",
       "position": "Football",
-      "bio": "Waybright played for Saugus during its 1944 Class B championship season and the yearbook lists him among the North Shore All-Star game selections. Dave Lucey’s team posted eight shutouts and capped its 10–0 regular season with a 26–0 Thanksgiving win over Wakefield, where Waybright blocked a punt and closed the scoring with a short touchdown run. The 1945 yearbook singled out his blocking and team spirit, and the Daily Evening Item highlighted his blocking in the 13–0 win over Melrose.\n\nHis brother Doug Waybright (Class of 1944) co-captained the 1943 Sachems and went on to play football at Notre Dame.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 1997.",
+      "bio": "Waybright played for Saugus during its 1944 Class B championship season and the yearbook lists him among the North Shore All-Star game selections. Dave Lucey’s team posted eight shutouts and capped its 10–0 regular season with a 26–0 Thanksgiving win over Wakefield, where Waybright blocked a punt and closed the scoring with a short touchdown run. The 1945 yearbook singled out his blocking and team spirit, and the Daily Evening Item highlighted his blocking in the 13–0 win over Melrose. The Daily Evening Item selected him as a Team B back. He called signals for Saugus and was elected captain for 1945.\n\nHis brother Doug Waybright (Class of 1944) co-captained the 1943 Sachems and went on to play football at Notre Dame.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 1997.",
       "source": "Saugus season records, contemporary football coverage, and the honors archive.",
       "sources": [
         {
@@ -7980,6 +8071,10 @@
         {
           "label": "November 1944 newspaper coverage · closing games, scoring and Class B honors",
           "url": "sources/1944-closing-games-and-class-b-title.txt"
+        },
+        {
+          "label": "December 1944 · Item selections, All-Star Game and 1945 captaincy",
+          "url": "sources/1944-december-honors-and-all-star-game.txt"
         }
       ],
       "hallOfFameYear": 1997
@@ -7988,7 +8083,7 @@
       "name": "Frank Pyszko",
       "schoolClass": "1945",
       "position": "Running back",
-      "bio": "Pyszko was a back on Dave Lucey’s 1944 Class B state champions. He earned Boston Globe second-team All-Scholastic honors and selection to the North Shore All-Star game after Saugus went 10–0 in the regular season. The Hall of Fame roster lists his surname as Pysko, and the Globe honors record renders it Pyzsko. In 1943 he ran 65 yards for a touchdown against Woburn and threw a touchdown pass to Dan Sharp against Beverly, where he also scored on the ground. His 1944 highlights included the winning 40-yard touchdown pass to Spinney at Amesbury, five interceptions against Melrose, three rushing touchdowns apiece against Beverly and Swampscott, and a 90-yard kickoff return touchdown against Peabody in the postseason. He led Essex County scoring after the Swampscott game and finished the regular season with 85 points on 14 touchdowns and a conversion. In the 26–0 Thanksgiving title clincher at Wakefield, Pyszko scored on a short plunge, threw a touchdown pass to Art Spinney and found him for both extra points.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 1993.",
+      "bio": "Pyszko was a back on Dave Lucey’s 1944 Class B state champions. He earned Boston Globe second-team All-Scholastic honors and selection to the North Shore All-Star game after Saugus went 10–0 in the regular season. The Hall of Fame roster lists his surname as Pysko, and the Globe honors record renders it Pyzsko. In 1943 he ran 65 yards for a touchdown against Woburn and threw a touchdown pass to Dan Sharp against Beverly, where he also scored on the ground. His 1944 highlights included the winning 40-yard touchdown pass to Spinney at Amesbury, five interceptions against Melrose, three rushing touchdowns apiece against Beverly and Swampscott, and a 90-yard kickoff return touchdown against Peabody in the postseason. He led Essex County scoring after the Swampscott game and finished the regular season with 85 points on 14 touchdowns and a conversion. In the 26–0 Thanksgiving title clincher at Wakefield, Pyszko scored on a short plunge, threw a touchdown pass to Art Spinney and found him for both extra points. He was an Item Team A back and finished second in Essex County scoring with 91 points including the Peabody postseason game, three behind Dick Keon. On Dec. 10 he scored on runs of 3 and 62 yards and set up another touchdown as the North Shore beat Greater Boston 19–6 at Manning Bowl.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 1993.",
       "source": "Saugus season records, contemporary football coverage, and the honors archive.",
       "sources": [
         {
@@ -8022,6 +8117,10 @@
         {
           "label": "November 1944 newspaper coverage · closing games, scoring and Class B honors",
           "url": "sources/1944-closing-games-and-class-b-title.txt"
+        },
+        {
+          "label": "December 1944 · Item selections, All-Star Game and 1945 captaincy",
+          "url": "sources/1944-december-honors-and-all-star-game.txt"
         }
       ],
       "hallOfFameYear": 1993
@@ -8030,7 +8129,7 @@
       "name": "Bob Kane",
       "schoolClass": "",
       "position": "Back",
-      "bio": "Kane was a back on Saugus’s undefeated regular-season Class B champions. He received Suburban recognition and Boston Globe All-Scholastic honorable mention. He was selected for the North Shore All-Star game, but an ankle injury kept him from playing. In 1943 he scored from three yards against Woburn and four yards against Marblehead. He scored twice on the ground in the 1944 opener against Watertown and again in the 32–0 win over Swampscott. He ran for a touchdown and intercepted a pass against Melrose, a game the yearbook also singled out for his tackling. His 11 touchdowns and three extra points accounted for 69 regular-season points. In the 26–0 Thanksgiving title clincher at Wakefield, Kane scored from two yards out after a Saugus interception.",
+      "bio": "Kane was a back on Saugus’s undefeated regular-season Class B champions. He received Suburban recognition and Boston Globe All-Scholastic honorable mention. He was selected for the North Shore All-Star game, but an ankle injury kept him from playing. In 1943 he scored from three yards against Woburn and four yards against Marblehead. He scored twice on the ground in the 1944 opener against Watertown and again in the 32–0 win over Swampscott. He ran for a touchdown and intercepted a pass against Melrose, a game the yearbook also singled out for his tackling. His 11 touchdowns and three extra points accounted for 69 regular-season points. In the 26–0 Thanksgiving title clincher at Wakefield, Kane scored from two yards out after a Saugus interception. The Daily Evening Item selected him as a Team C back.",
       "source": "Saugus season records, contemporary football coverage, and the honors archive.",
       "sources": [
         {
@@ -8060,6 +8159,10 @@
         {
           "label": "November 1944 newspaper coverage · closing games, scoring and Class B honors",
           "url": "sources/1944-closing-games-and-class-b-title.txt"
+        },
+        {
+          "label": "December 1944 · Item selections, All-Star Game and 1945 captaincy",
+          "url": "sources/1944-december-honors-and-all-star-game.txt"
         }
       ],
       "era": "1944 season",
@@ -9386,6 +9489,28 @@
         {
           "label": "1938 Tontoquonian · senior biographies and 1937 football review",
           "url": "https://archive.org/details/tontoquonian1938saug"
+        }
+      ]
+    },
+    {
+      "name": "Charlie Sampson",
+      "schoolClass": "",
+      "position": "Back",
+      "era": "1944–1945",
+      "sortYear": 1944,
+      "bio": "Charlie Sampson scored twice for Saugus’s 10–0 regular-season Class B co-champions in 1944. He returned the second-half kickoff 80 yards for a touchdown in the 31–0 win over Beverly and scored the final touchdown in the 25–0 win at Marblehead. He caught Saugus’s extra-point pass in the November 28 postseason game against Peabody. The Daily Evening Item’s December outlook identified him as an experienced returning back for 1945.",
+      "sources": [
+        {
+          "label": "December 1944 · Item selections, All-Star Game and 1945 captaincy",
+          "url": "sources/1944-december-honors-and-all-star-game.txt"
+        },
+        {
+          "label": "Beverly game report notes",
+          "url": "sources/1944-september-october-clippings.txt"
+        },
+        {
+          "label": "Marblehead and Peabody game report notes",
+          "url": "sources/1944-closing-games-and-class-b-title.txt"
         }
       ]
     }
