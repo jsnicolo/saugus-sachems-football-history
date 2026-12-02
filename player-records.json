@@ -6282,7 +6282,7 @@
       "name": "Robert “Bob” Meagher",
       "position": "End",
       "schoolClass": "1952",
-      "bio": "Bob Meagher made the Item’s All-Scholastic second team at end in 1951. He caught Tony Serino’s 58-yard go-ahead touchdown pass in the 24–6 opening win over Revere. Against Swampscott, he caught a touchdown pass from Dudman and returned an interception 25 yards for another score.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 1996.",
+      "bio": "Bob Meagher made the Item’s All-Scholastic second team at end in 1951. He caught Tony Serino’s 58-yard go-ahead touchdown pass in the 24–6 opening win over Revere. Against Swampscott, he caught a touchdown pass from Dudman and returned an interception 25 yards for another score.\n\nMeagher was a four-sport athlete at Saugus. He pitched and played the outfield in baseball, played defense in hockey and was a varsity guard in basketball. After graduating in 1952, the 17-year-old right-hander signed with the Philadelphia Athletics for an undisclosed bonus. The Daily Evening Item reported that his initial assignment was Fayetteville, North Carolina, in the Class B Carolina League. His documented professional appearances came in 1953 with Philadelphia’s Cordele A’s in the Class D Georgia-Florida League. He pitched in 32 games, started 22 and struck out 88 in 170 innings, finishing 3–15 with a 4.39 ERA.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 1996.",
       "hallOfFameYear": 1996,
       "sources": [
         {
@@ -6295,8 +6295,27 @@
         {
           "label": "SHS Hall of Fame · induction class 1996",
           "url": "documents/shs-hall-of-fame-roster.pdf"
+        },
+        {
+          "label": "Daily Evening Item · Ed Cahill on Meagher’s Athletics signing, 1952",
+          "url": "sources/1952-bob-meagher-athletics-signing.webp"
+        },
+        {
+          "label": "StatsCrew · Robert D. Meagher’s 1953 minor-league pitching record",
+          "url": "https://www.statscrew.com/minorbaseball/stats/p-4bc2060c"
+        },
+        {
+          "label": "Baseball-Reference · 1953 Cordele A’s",
+          "url": "https://www.baseball-reference.com/register/team.cgi?id=fde1966e"
         }
-      ]
+      ],
+      "clipping": {
+        "url": "sources/1952-bob-meagher-athletics-signing.webp",
+        "alt": "Daily Evening Item clipping showing Bob Meagher signing with the Philadelphia Athletics",
+        "width": 760,
+        "height": 1335,
+        "caption": "Bob Meagher signs with the Philadelphia Athletics after graduating from Saugus High in 1952. His mother and scout Thomas J. Whelan are pictured with him."
+      }
     },
     {
       "name": "Tony Serino",
