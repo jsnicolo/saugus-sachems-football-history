@@ -3943,6 +3943,33 @@
   ],
   "alumni": [
     {
+      "name": "Arthur “Art” Goodhue",
+      "schoolClass": "",
+      "era": "1922",
+      "sortYear": 1922,
+      "position": "Guard / Center",
+      "bio": "Arthur Archibald Goodhue played guard and center for Fred Beresford’s unbeaten 1922 Saugus High football team, which finished 9–0–2. An in-season Lynn Item feature placed him at both positions, and the December recap named him at center in the regular eleven. A 1932 newspaper profile reported that he also played varsity baseball at Saugus High. His Saugus graduation year and full football seasons remain unconfirmed.\n\nGoodhue enlisted in the U.S. Navy and trained at Hampton Roads, Virginia, before earning a presidential appointment to the U.S. Naval Academy. He entered Annapolis in June 1928 and graduated with the Class of 1932. The academy’s yearbook credits him with class football. He was commissioned as an ensign on June 2, 1932, and assigned to USS Pensacola.",
+      "source": "Lynn Item coverage of the 1922 Saugus team, June 2, 1932 newspaper clipping supplied by Sal Nicolo, and U.S. Naval Academy records.",
+      "sources": [
+        {
+          "label": "Lynn Item · Franklin Pike and the 1922 Saugus lineup",
+          "url": "photos/contributed-2750-1.webp"
+        },
+        {
+          "label": "1922 Saugus season records",
+          "url": "#seasons"
+        },
+        {
+          "label": "U.S. Naval Academy annual register · 1928 admission",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Annual_register_of_the_United_States_Naval_Academy._Annapolis%2C_Md_%28IA_annualregiste19291930unse%29.pdf#page=96"
+        },
+        {
+          "label": "1932 Lucky Bag · Arthur Archibald Goodhue",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Lucky_Bag_%28IA_luckybag1932unse%29.pdf#page=194"
+        }
+      ]
+    },
+    {
       "name": "John Fox",
       "schoolClass": "",
       "sortYear": 1914,
