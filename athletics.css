@@ -120,3 +120,21 @@ footer a{text-decoration:none}
 @media (display-mode: standalone) {
   .app-promo { display: none; }
 }
+
+
+/* Sport archives share the football header geometry; homepage and football stay independent. */
+html:has(.sport-archive){scroll-padding-top:var(--archive-nav-height,96px)}
+.sport-archive .sport-masthead{background:#fff;border-bottom:1px solid #d9d5cd;padding:20px 5%;color:#211918}
+.sport-archive .brand{font:900 16px/1.6 system-ui,sans-serif;letter-spacing:.04em;display:inline-flex;align-items:center;gap:12px;text-decoration:none}
+.sport-archive .brand-emblem{width:58px;height:58px;object-fit:contain;flex:none}
+.sport-archive>.archive-nav{position:sticky;top:0;z-index:10;justify-content:center;gap:0 18px;padding:4px 5%;background:#fff;border-bottom:1px solid #d9d5cd}
+.sport-archive>.archive-nav a{display:flex;align-items:center;min-height:44px;white-space:nowrap;font-size:13px;font-weight:700;color:#211918}
+.sport-archive>.archive-nav a:hover,.sport-archive>.archive-nav a:focus-visible{color:var(--red);text-decoration:underline}
+.sport-archive .skip:focus{z-index:20}
+.coach-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.coach-cards .archive-entry{margin-top:0}.coach-years{color:var(--red);font-weight:700}
+#history.archive-section{max-width:850px}#history .archive-entry p{font-family:Georgia,serif;font-size:17px;line-height:1.7}
+.stats-filters{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}.stats-filters button{font:inherit;cursor:pointer;padding:.55rem .8rem;border:1px solid var(--red);background:#fff;color:var(--red)}
+.stats-filters button[aria-pressed="true"]{color:#fff;background:var(--red)}
+[hidden]{display:none!important}
+@media(max-width:760px){.sport-archive .brand{font-size:13px}.sport-archive .brand-emblem{width:46px;height:46px}.sport-archive>.archive-nav{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;gap:18px}.sport-archive>.archive-nav a{flex:none}.coach-cards{grid-template-columns:1fr}}
