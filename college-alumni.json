@@ -391,17 +391,25 @@
       ]
     },
     {
-      "name": "Nicolas “Richie” Nicolo",
+      "name": "Richard “Richie” Nicolo",
       "gradYear": 1951,
       "college": "Boston College",
       "position": "QB",
       "rosterYears": "1951",
       "professional": "",
-      "notes": "BC’s official football lettermen directory confirms 1951. A reported LSU connection requires separate roster verification.",
+      "notes": "BC’s official football lettermen directory confirms 1951. A reported LSU connection requires separate roster verification. Boston College’s 2025 letterwinner register confirms the name Richard Nicolo. The Saugus Hall of Fame register lists his class as 1950, conflicting with the historical season chronology and the existing 1951 graduation year; 1951 is retained pending yearbook verification. QB refers to his Saugus position; his college position is not specified in the BC register.",
       "sources": [
         {
           "label": "BC football record book",
           "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/bceagles.com/documents/2022/7/18/2022_BC_Football_Media_Guide.pdf"
+        },
+        {
+          "label": "Boston College 2025 football media guide · all-time letterwinners",
+          "url": "https://bceagles.com/documents/download/2025/9/9/RecordBookFootball.pdf#page=25"
+        },
+        {
+          "label": "Saugus High School Hall of Fame · 1988 inductees (graduation-year discrepancy)",
+          "url": "https://middlehigh.saugus.k12.ma.us/ourpages/auto/2025/1/17/53447519/SHS%20HOF.pdf?rnd=1737643905477#page=2"
         }
       ]
     },
