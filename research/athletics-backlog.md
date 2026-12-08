@@ -1,4 +1,4 @@
-# Athletics progress — December 6, 2026
+# Athletics progress — December 7, 2026
 
 ## Published (verified live in run reports)
 - December 2: 18 sport headers and hockey Hall of Fame, stats scopes, coach cards, 1948 display-image removal; preserved on current main.
@@ -14,7 +14,7 @@
 None once the December 6 batch is published and verified.
 
 ## Research underway
-December 6 selected All Stars archive verification, hockey integration, softball correction and browser validation in this run only. No continuing background work is implied.
+December 7 basketball standings correction and Carol Banks Dixon biography source checks, integration and validation in this run only. No continuing background work is implied.
 
 ## Queued
 1. Structural consistency beyond shared headers: football is master for season/team photos, championships, captains, honors, coaches, player stats, alumni, College & Beyond, Hall of Fame, history and chronological clippings. Preserve sport-specific exceptions.
@@ -41,3 +41,7 @@ Next small batch: remaining structural gaps and cross-sport HOF biographies, the
 Hall of Fame research log — December 5: PARTIAL. School roster freshly downloaded and byte-matched to existing repository PDF; 259 entries transcribed with page references. Advocate Nov. 12 and Dec. 3 establish 2026 class. Remaining: full biographies, Bob Sacco sketches, complete sport mapping, roster/class conflicts, exact 2026 ceremony date. Do not describe the Hall of Fame project as complete.
 
 December 6 research log — hockey: VERIFIED for contemporary 237-point Sullivan career total and five newly scoped player-stat entries; PARTIAL for the complete program archive. Primary scans: IMG_3744 2.jpg (Globe 2000–01), IMG_3646 4.jpg (Globe 2002–03), IMG_3650 4.jpg (Item 2003 Winter All-Stars). Exact print dates/pages absent. Softball: VERIFIED MIAA 1979/1980/1981 North results; contributor-corrected 1979 NEC claim removed. Next: original Nigro/Parrott 1978 clippings, remaining 97 All Stars images, baseball links/coach correction and softball detailed source batch. No continuing work outside actual runs is implied.
+
+December 7 batch: replace the 1984 basketball banner-level placeholder with 8–10 overall / 7–9 NEC, seventh of ten as printed; remove any inference of an NEC title; add Mike Soper 18 GP / 406 P / 22.6 PPG and baseball cross-link. Contributor supplies 1983–84 season identification; exact clipping masthead/date/page still required. Add Carol Ann Banks Dixon multi-sport HOF biography from IMG_2666, cross-checked for class/induction against school roster p. 1; omit uncorroborated sprint timing. No football, shared-navigation or 1984 baseball statistics changes. Deployment/live verification belongs to the run report.
+
+Next batch: expand 1987–2004 HOF biographies from original pages (Chris Serino and Mike Soper next); remaining original All Stars/yearbook review; hockey coach/stat/tournament gaps; full 1984 batting reconciliation. New 1973–74 basketball standings/team photo, Bontempo appointment sources, Tringale correction and college baseball links remain queued.
