@@ -303,11 +303,21 @@
     "year": 1940,
     "opponent": "Danvers",
     "result": "W 13–0",
-    "status": "Source supported",
-    "note": "Yearbook account explicitly describes Thanksgiving/Turkey Day game; text checked via source OCR inventory. Boston Globe 1940 preview independently confirms the Thanksgiving matchup; it does not report the final score.",
+    "status": "Contemporary box score · visually checked",
+    "note": "Saugus won 13–0 at Saugus, its fourth consecutive shutout. Harrington scored on a 10-yard end run, then threw a 15-yard touchdown pass to Moorehouse; Connell kicked the extra point. The contemporary box score confirms the final; the Globe preview independently establishes the matchup.",
     "sourceFile": "IMG_2741.jpg",
-    "sourceUrl": "",
-    "previewSourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/1940-globe-thanksgiving-preview.webp"
+    "sourceUrl": "documents/1940-danvers-thanksgiving-box-score.webp",
+    "previewSourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/1940-globe-thanksgiving-preview.webp",
+    "sources": [
+      {
+        "label": "Contemporary newspaper box score · Saugus 13, Danvers 0 (publication date/page not visible in crop)",
+        "url": "documents/1940-danvers-thanksgiving-box-score.webp"
+      },
+      {
+        "label": "Boston Globe · 1940 Thanksgiving preview",
+        "url": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/1940-globe-thanksgiving-preview.webp"
+      }
+    ]
   },
   {
     "year": 1941,

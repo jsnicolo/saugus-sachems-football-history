@@ -1,4 +1,4 @@
-# Athletics progress — December 7, 2026
+# Athletics progress — December 8, 2026
 
 ## Published (verified live in run reports)
 - December 2: 18 sport headers and hockey Hall of Fame, stats scopes, coach cards, 1948 display-image removal; preserved on current main.
@@ -49,3 +49,8 @@ Next batch: expand 1987–2004 HOF biographies from original pages (Chris Serino
 ## December 7 follow-on batch
 Published content prepared: Chris Serino detailed 1987 HOF biography, cross-linked hockey/baseball bios, 1967 hockey honors, and coaching-source discrepancy note. Source IMG_2670 original visually reviewed; school roster p.1, AIC official bio, Merrimack season archive and UNH chronology cross-checked. No football files or existing basketball/Dixon updates changed. Publication/live verification recorded in run report.
 Completed — awaiting publication: none after this batch publishes. Research underway: this run’s Serino verification and validation only; no ongoing background work. Queued: Mike Soper detailed main HOF biography next, remaining 1987–2004 biographies and yearbooks, original All Stars review, hockey/1984 baseball reconciliation and other sports. Needs evidence: exact full SHS coaching appointment timeline, program date/page, uncorroborated passing total. AIC retrospective’s conflicting coaching durations/Frozen Four year not adopted. Full athletics and 1984 baseball projects remain partial.
+
+## December 8 consistency and layout batch
+Published content prepared: 1940 football Thanksgiving caveat removed; 13–0 Danvers/fourth shutout/5–3–2 cross-checked; box-score source added directly to schedule and Thanksgiving table. Same stale preview wording removed for1934/1936 while retaining their source qualifications. 1973–74 boys basketball second-place14–4 NEC replaces possible-title placeholder; no1984 basketball title credited. 2003–04 hockey NEC disputed card removed; state-title anchor preserved, Winthrop NEC noted. HOF biographies moved below complete table; names with individual sourced bios linked directly, with back-to-directory links.
+Completed — awaiting publication: none after deployment. Research underway: this run’s cross-section audit and validation only. Queued: combined clickable season-table/detail structure across sports; remaining hockey/HOF/yearbook work;1991/2012 basketball archives;Kosmas/Navarro/Quealy baseball material;1972softball;full1984batting reconciliation. No football honors/alumni automation is paused.
+Needs evidence:1906Revere0–12 narrative versus0–18schedule;1936record2–7–1versus nine listed results2–6–1 and Barnstable18–7yearbookversus18–0preview;1959missing sixth win;JackPrentice1949graduation yearbook original needs locating despite contributor confirmation. Do not silently resolve these from a search scan. Full-site manual source verification remains incomplete. Audit report: research/consistency-audit-2026-12-08.md.
