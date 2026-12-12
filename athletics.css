@@ -138,3 +138,8 @@ html:has(.sport-archive){scroll-padding-top:var(--archive-nav-height,96px)}
 .stats-filters button[aria-pressed="true"]{color:#fff;background:var(--red)}
 [hidden]{display:none!important}
 @media(max-width:760px){.sport-archive .brand{font-size:13px}.sport-archive .brand-emblem{width:46px;height:46px}.sport-archive>.archive-nav{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;gap:18px}.sport-archive>.archive-nav a{flex:none}.coach-cards{grid-template-columns:1fr}}
+
+/* Keep original season photographs within the shared sport content column. */
+.season-team-photo{margin:1rem 0}
+.season-team-photo img{display:block;max-width:100%;height:auto}
+
