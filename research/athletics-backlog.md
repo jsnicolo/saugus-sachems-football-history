@@ -96,3 +96,8 @@ Published batch prepared from contributor-submitted clipping summaries and corre
 ## December 18 — dated backlog recovery and Item register
 
 See [contributor backlog day-by-day audit](contributor-backlog-audit-2026-12-18.md) for the October 1–December 18 evidence recovery. Older conversation search did not return transcripts; Library and commit history were checked, not equated with complete coverage. The December 12 Item workbook has 145 selection rows (26 original scan reviewed); the register and per-sport source tables preserve pending verification status and were prepared for publication. Gregory Richards's two bios expanded from December 16 nomination. Further original scans, full award biographies and galleries remain open.
+
+
+## December 18 — original ZIP review, 1932 baseball and 1999 softball
+
+Downloaded and OCR-processed 24 images from 1932 Baseball Season.zip and 55 from 1999 Saugus Softball.zip; relevant scores, honors and title accounts compared with current sport pages. Detailed season pages linked from both archives. 1932 full record and previous title year conflict remain open; 1999 final 19–2 confirmed, two regular-season results and exact final NEC record open. Also OCR-processed 13 images from 1944 Saugus Sachems.zip and 50 readable images from SHS HOF.zip (three HEIC files need conversion); their full reconciliation and publication are not represented as completed. Football.zip, Saugus All Stars.zip, and 1986-field-hockey-additional-crops.zip downloaded but not fully reviewed in this pass. No independent outside historical research.
