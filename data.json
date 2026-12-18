@@ -2,23 +2,35 @@
   "seasons": [
     {
       "year": 1895,
-      "record": "1 loss documented; other results under review",
+      "record": "0–1 (partial)",
       "coach": null,
       "league": null,
       "title": null,
       "players": "Willis, Winchester, Osgood, Tebbetts, Geery, Emery, Dame, Haskell, Wilkins, Sweetser, Higgins",
       "awards": null,
-      "seasonNote": "Saugus High fielded a football team in 1895. A November 29 Daily Evening Item report documents the Thanksgiving morning game against the Holyokes at Stone’s Field, Cliftondale, a 4–0 loss. The game was scoreless at halftime; the Holyokes scored a touchdown in the second half. Sweetser was singled out for timely tackles. The starting lineup was Willis (LE), Winchester (LT), Osgood (LG), Tebbetts (C), Geery (RG), Emery (RT), Dame (RE), Haskell (QB), Wilkins (LH), Sweetser (RH) and Higgins (FB). The October 21 report also documents an October 19 game; earlier transcriptions disagree on the opponent and score, so that result is not entered until the original is reconciled.",
+      "seasonNote": "Saugus High fielded a football team in 1895. A November 29 Daily Evening Item report documents the Thanksgiving morning game against the Holyokes at Stone’s Field, Cliftondale, a 4–0 loss. The game was scoreless at halftime; the Holyokes scored a touchdown in the second half. Sweetser was singled out for timely tackles. The starting lineup was Willis (LE), Winchester (LT), Osgood (LG), Tebbetts (C), Geery (RG), Emery (RT), Dame (RE), Haskell (QB), Wilkins (LH), Sweetser (RH) and Higgins (FB). The October 21 report also documents an October 19 game; earlier transcriptions disagree on the opponent and score, so that result is not entered until the original is reconciled. A November 19 notice scheduled Saugus against Everett High at Mount Washington Field in Everett the following Wednesday (Nov. 20); the result is not established.",
       "seasonSources": [
         {
           "label": "Daily Evening Item, Oct. 21, 1895 (contributor IMG_8431.webp; original result under review)"
         },
         {
           "label": "Daily Evening Item, Nov. 29, 1895, p. 6 (contributor IMG_8437/IMG_8438; original game report reviewed)"
+        },
+        {
+          "label": "Daily Evening Item, Nov. 19, 1895, “Football” (IMG_8436.jpeg; original notice reviewed)"
+        },
+        {
+          "label": "Daily Evening Item, Oct. 31, Nov. 9 and Nov. 11, 1895 (IMG_8432.jpeg, IMG_8433.jpeg, IMG_8434.webp; recovered pages; extraction pending)"
         }
       ],
       "recordNote": "Partial documentation; the complete schedule remains unknown.",
       "games": [
+        {
+          "date": "Nov. 20",
+          "opponent": "at Everett High",
+          "result": "—",
+          "status": "Scheduled only · Mount Washington Field"
+        },
         {
           "date": "Nov. 28",
           "opponent": "Holyokes",
@@ -38,7 +50,7 @@
       "seasonNote": "A November 24 newspaper notice from the supplied collection documents football activity involving Saugus High. Exact result and complete schedule are not established.",
       "seasonSources": [
         {
-          "label": "Contributor-supplied November 24, 1896 newspaper notice · prior transcription; original comparison pending"
+          "label": "Daily Evening Item, Nov. 24, 1896 (IMG_8439.jpeg; original issue header verified; notice from previous transcription)"
         }
       ]
     },
@@ -53,7 +65,7 @@
       "seasonNote": "The Daily Evening Item reports Saugus High first and second elevens and play at Stackpole’s Field. The full schedule and game results remain to be verified from the original pages.",
       "seasonSources": [
         {
-          "label": "Contributor-supplied 1898 Daily Evening Item notices · prior transcription; original comparison pending"
+          "label": "Daily Evening Item, Oct. 29, Nov. 5, Nov. 8 and Nov. 11, 1898 (IMG_8440.webp, IMG_8443.webp, IMG_8445.webp, IMG_8446.jpeg; original issue headers verified; article details from earlier transcription)"
         }
       ]
     },
@@ -76,7 +88,7 @@
       ],
       "seasonSources": [
         {
-          "label": "Daily Evening Item and Boston Globe, Dec. 1, 1899 · contributor-supplied reports; prior transcription; original comparison pending"
+          "label": "Daily Evening Item, Dec. 1, 1899, p. 6 (IMG_8441.jpeg / IMG_8448.jpeg); Boston Globe, Dec. 1, 1899, p. 4 (IMG_8442.jpeg / IMG_8450.jpeg) · issue headers verified, result from prior transcription"
         }
       ]
     },
