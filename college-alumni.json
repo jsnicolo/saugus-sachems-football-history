@@ -1,9 +1,26 @@
 {
   "title": "Sachems Who Played in College & Beyond",
-  "updated": "2026-12-01",
+  "updated": "2026-12-18",
   "status": "Research in progress; additions require verified college or professional football roster evidence. Saugus, Massachusetts, not Saugus, California.",
   "eligibility": "A documented college or professional roster spot qualifies even without game appearances; redshirts, reserves, and practice squads count. Being drafted or invited to a tryout does not alone establish a professional roster spot.",
   "entries": [
+    {
+      "name": "Fred R. Mackenzie",
+      "gradYear": null,
+      "college": "Tufts College",
+      "position": "",
+      "rosterYears": "1902",
+      "professional": "",
+      "footballAccolades": [
+        "Varsity football letter, 1902"
+      ],
+      "notes": "The supplied 1902 newspaper clipping credits Fred R. Mackenzie of Saugus with a Tufts varsity football letter. The letter required participation in at least three college games. The high-school archive identifies Fred MacKenzie as a 1901 Saugus halfback and postgraduate in the 1901–02 school year; exact graduation year remains open.",
+      "sources": [
+        {
+          "label": "IMG_8429.jpeg · 1902, “Have Won Their T’s”."
+        }
+      ]
+    },
     {
       "name": "Carl O. Lundholm",
       "gradYear": 1916,
@@ -613,7 +630,9 @@
       "rosterYears": "1976–1979 (contributor-confirmed)",
       "footballAccolades": [
         "All-New England",
-        "1979 first-team All-ECAC and Holy Cross Davitt Award"
+        "1979 first-team All-ECAC and Holy Cross Davitt Award",
+        "1979 UPI first-team All-New England",
+        "1979 AP second-team All-New England"
       ],
       "professional": "Cincinnati Bengals (signed and released in 1980); New York Giants (claimed on waivers and released in 1980)",
       "notes": "All-New England defensive end at Holy Cross; 1975 Lynn Item All-Star at Saugus. In 1980 he signed as an NFL free agent with Cincinnati, was released, joined the New York Giants on waivers, and was subsequently released during preseason roster cuts. Contemporary newspaper clippings document both NFL transactions. Holy Cross Hall of Fame inductee (2020). As a senior in 1979, he led Holy Cross with a then-school-record 143 tackles, earned first-team All-ECAC honors and received the Davitt Award as the team’s top defensive lineman.",
@@ -625,6 +644,9 @@
         {
           "label": "Cincinnati Bengals · 1980 media guide",
           "url": "https://library.sfo2.cdn.digitaloceanspaces.com/publications/football/yearbooks/FCINBMG-1980-cincinnati-bengals-media-guide.pdf"
+        },
+        {
+          "label": "Contributor-supplied 1979 Holy Cross honors records."
         }
       ]
     },
@@ -773,7 +795,7 @@
         "1990 Yankee Conference Rookie of the Week"
       ],
       "professional": "",
-      "notes": "Boston University defensive standout (1990–1993), initially a strong safety and later a middle linebacker. He made his first start at safety against Delaware. As a freshman he made 11 tackles, an interception and two pass breakups against Rhode Island, earning Yankee Conference Rookie of the Week. A two-time BU captain, he led the team in tackles as a junior with 90 (also leading the defensive backfield in fumble recoveries) and was selected by his teammates as a tri-captain for the following season. He transitioned to middle linebacker as a senior, helping the 1993 Terriers finish 12–1, win the Yankee Conference and Lambert Cup, and reach the Division I-AA playoffs. His 1993 honors included first-team All-Yankee Conference, second-team All-ECAC and Associated Press third-team Division I-AA All-American. Boston University Athletics Hall of Fame inductee (2010). These details are documented by five original Boston Globe clippings provided by the archive contributor. BU’s Hall of Fame credits him with second-team All-America honors from The Sports Network and National Weekly Football Gazette, and ranks him in the program’s career top five for solo, assisted and total tackles.",
+      "notes": "Boston University defensive standout (1990–1993), initially a strong safety and later a middle linebacker. He made his first start at safety against Delaware. As a freshman he made 11 tackles, an interception and two pass breakups against Rhode Island, earning Yankee Conference Rookie of the Week. A two-time BU captain, he led the team in tackles as a junior with 90 (also leading the defensive backfield in fumble recoveries) and was selected by his teammates as a tri-captain for the following season. He transitioned to middle linebacker as a senior, helping the 1993 Terriers finish 12–1, win the Yankee Conference and Lambert Cup, and reach the Division I-AA playoffs. His 1993 honors included first-team All-Yankee Conference, second-team All-ECAC and Associated Press third-team Division I-AA All-American. Boston University Athletics Hall of Fame inductee (2010). These details are documented by five original Boston Globe clippings provided by the archive contributor. BU’s Hall of Fame credits him with second-team All-America honors from The Sports Network and National Weekly Football Gazette, and ranks him in the program’s career top five for solo, assisted and total tackles. The contributor’s supplied BU career statistics credit him with 130 tackles in 1993 and 377 career tackles (fifth in BU history).",
       "sources": [
         {
           "label": "Boston Globe · Joe Burris on Fauci’s freshman year",
@@ -782,6 +804,9 @@
         {
           "label": "BU Athletic Hall of Fame",
           "url": "https://goterriers.com/honors/boston-university-athletic-hall-of-fame/marc--fauci/68"
+        },
+        {
+          "label": "Contributor-supplied Boston University career statistics."
         }
       ]
     },
