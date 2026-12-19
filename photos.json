@@ -1,5 +1,23 @@
 [
   {
+    "file": "photos/1947-laskey-amesbury-touchdown.webp",
+    "thumb": "photos/thumb-1947-laskey-amesbury-touchdown.webp",
+    "title": "George Laskey clinches the 1947 Amesbury victory",
+    "caption": "George Laskey (No. 48) scores his second touchdown in Saugus’s 14–6 comeback on Oct. 11 at Stackpole Field. Daily Evening Item, Oct. 13, 1947, p. 10.",
+    "year": 1947,
+    "category": "Action",
+    "golden": true
+  },
+  {
+    "file": "photos/1947-sardi-nicolo-classical-action.webp",
+    "thumb": "photos/thumb-1947-sardi-nicolo-classical-action.webp",
+    "title": "Sardi Nicolo (No. 33) in action against Lynn Classical",
+    "caption": "Saugus captain Ernie Anganis and Classical captain Nils Strom contest a pass, with sophomore Sardi Nicolo (No. 33) in the background. Daily Evening Item, Nov. 3, 1947, p. 10.",
+    "year": 1947,
+    "category": "Action",
+    "golden": true
+  },
+  {
     "file": "sources/1950-spinney-sheehan-draft.webp",
     "thumb": "sources/1950-spinney-sheehan-draft.webp",
     "title": "Art Spinney and Tom Sheehan report for Army induction",
