@@ -2,7 +2,7 @@
 
 75 actual images (Mac resource forks excluded); 64 distinct decoded images, including 11 duplicate pixel pairs. Different crops and overlapping articles can still document the same game; game results are consolidated. Reviewed against baseball.html and baseball-1932.html. No outside historical research.
 
-The 1970 Tontoquonian PDF p. 64 identifies Robert William Osgood in the graduating class. The 1969 state tournament recaps call him a junior, while the Newburyport clincher calls him a senior. The 1984 site’s cited May 22 retrospective also names 1970 as the previous NEC title. The 1970 date was inferred, not printed on the scan, and is not accepted: subsequent May 1970 reports refute a 1970 Saugus title. The 1969 opening-round preview reports 10–4. The newly supplied May 22, 1969, Item reports 9–3 and a scheduled May 23 Newburyport game, but the undated 5–2 Newburyport clincher at 10–3 calls Osgood a senior; do not assign the game to 1969 or 1970 without stronger evidence.
+The 1970 Tontoquonian PDF p. 64 identifies Robert William Osgood in the graduating class. The 1969 state tournament recaps call him a junior, while the Newburyport clincher calls him a senior. The 1984 site’s cited May 22 retrospective also names 1970 as the previous NEC title. The supplied dated May 24, 1969 Item clipping now confirms the 5–2 Newburyport clincher on May 23, 1969 at 10–3; its description of Osgood as a senior was an error. The May 31 preview explicitly identifies him as a junior and gives 10–4 entering the tournament; the documented 2–1 tournament record gives a reconstructed 12–5 overall. The 1970 title was erroneous.
 
 | Original filename(s) | Finding / disposition |
 |---|---|
@@ -57,7 +57,7 @@ The 1970 Tontoquonian PDF p. 64 identifies Robert William Osgood in the graduati
 | IMG_5440 2.jpg | 1965 tournament retrospective, 12–3 at invitation; first ECL title since joining. |
 | IMG_5441 2.jpg | State opener preview, 12–3 standings. |
 | IMG_5442 2.jpg; IMG_5939.JPG | Malden Catholic 7–2 state opener loss; duplicate IMG_5939. |
-| IMG_5445.jpg | Newburyport 5–2 NEC clincher; senior Bob Osgood and 10–3; inferred 1970, separate from junior 1969 tournament. |
+| IMG_5445.jpg | Newburyport 5–2 NEC clincher, 10–3; newly supplied dated May 24, 1969 copy establishes May 23, 1969; erroneous senior designation corrected. |
 | IMG_5446.jpg | Marblehead–Saugus undefeated matchup preview; both 3–0. Year not printed; not silently assigned. |
 | IMG_5447.jpg | Marblehead matchup preview; Saugus 7–3, previous 13–6 win. Year not printed. |
 | IMG_5448.jpg | Peabody and Marblehead preview; conference standings context; year not established. |
@@ -79,3 +79,7 @@ The 1970 Tontoquonian PDF p. 64 identifies Robert William Osgood in the graduati
 - Daily Evening Item, June 2, 1969, p. 13: May 31 Saugus 5, Billerica 4 (11 innings). NEC winner Saugus; runner-up Danvers. June 3 pp. 13–14 confirm title and quarterfinal pairing and identify team photograph; June 6 p. 15 confirms Tuesday's 19-inning Danvers victory and June 5 East Boston 12–4 semifinal loss.
 - Boston Sunday Globe, June 15, 1969, p. 76: junior pitcher Bob Osgood selected to Class B and All-Scholastic bench (not first team). Other small-print honorable mentions were not sufficiently legible to add.
 - Daily Evening Item, September 27, 1969, p. 9: football team and captain photographs, head coach Paul Maguire and assistants Ron Ahearn, Dick Salerno, Kevin Ward and John Serino; football season data updated separately.
+
+- Daily Evening Item, May 14, 1968, p. 13: May 13, 1968 3–1 win over Gloucester (11 innings); sophomore Bob Osgood 20 K before exiting the mound in the tenth.
+- Daily Evening Item, May 24, 1969: May 23, 1969, Saugus 5–2 Newburyport, outright NEC championship; Bob Osgood 15 K, 1 H.
+- Daily Evening Item, May 31, 1969, p. 8: 10–4 regular-season record; Osgood junior; George “Buddy” McKay coach.
