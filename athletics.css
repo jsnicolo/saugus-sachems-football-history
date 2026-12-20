@@ -160,3 +160,16 @@ dialog .app-close, dialog .close { position:sticky; top:0; z-index:30; float:rig
 .season-summary-list dt { font-size:.85rem; font-weight:700; } .season-summary-list dd { margin:3px 0 0; }
 .season-detailed-notes { margin-top:1rem; }
 #archiveImageContent img { display:block; max-width:100%; width:auto; height:auto; margin:auto; } 
+
+/* Football-style searchable season archive, shared across the sports. */
+.season-browser-tools{display:grid;grid-template-columns:minmax(190px,2fr) 1fr 1fr;gap:10px;margin:1rem 0 .6rem}
+.season-browser-tools input,.season-browser-tools select{font:inherit;color:var(--ink);background:var(--white);padding:10px 12px;border:1px solid var(--line);border-radius:3px;min-width:0;width:100%;min-height:44px}
+.season-browser-tools input:focus-visible,.season-browser-tools select:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.season-browser-count,.season-browser-explanation,.season-source-label{color:var(--muted);font-size:.875rem}
+.season-browser-count{margin:.5rem 0}.season-source-label{display:block;line-height:1.25;max-width:12rem}
+[data-season-browser] .archive-table{overflow-x:auto}[data-season-browser] table{min-width:770px;width:100%}
+[data-season-browser] th:first-child{white-space:nowrap}[data-season-browser] td{vertical-align:top}
+.season-original-notes{margin-top:1rem;padding:1rem;border:1px solid var(--line);background:var(--white)}
+.season-original-notes>summary{font-weight:700;color:var(--red);cursor:pointer}
+.season-browser-content{padding:18px}.season-browser-content>h3{margin-top:1.2rem}.season-browser-content .archive-entry{margin-top:1rem}.season-browser-content .record{margin-top:1rem}.season-browser-content img{max-width:100%;height:auto}
+@media(max-width:660px){.season-browser-tools{grid-template-columns:1fr 1fr}.season-browser-tools input{grid-column:1/-1}.season-browser-content{padding:12px}}
