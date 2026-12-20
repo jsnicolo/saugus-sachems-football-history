@@ -2,7 +2,7 @@
 
 75 actual images (Mac resource forks excluded); 64 distinct decoded images, including 11 duplicate pixel pairs. Different crops and overlapping articles can still document the same game; game results are consolidated. Reviewed against baseball.html and baseball-1932.html. No outside historical research.
 
-The 1970 Tontoquonian PDF p. 64 identifies Robert William Osgood in the graduating class. The 1969 state tournament recaps call him a junior, while the Newburyport clincher calls him a senior. The 1984 site’s cited May 22 retrospective also names 1970 as the previous NEC title. The 1970 date is inferred, not printed on the new scan. The 1969 opening-round preview reports 10–4; the 1970 likely clincher reports 10–3 at that point. Not merged.
+The 1970 Tontoquonian PDF p. 64 identifies Robert William Osgood in the graduating class. The 1969 state tournament recaps call him a junior, while the Newburyport clincher calls him a senior. The 1984 site’s cited May 22 retrospective also names 1970 as the previous NEC title. The 1970 date was inferred, not printed on the scan, and is not accepted: subsequent May 1970 reports refute a 1970 Saugus title. The 1969 opening-round preview reports 10–4. The newly supplied May 22, 1969, Item reports 9–3 and a scheduled May 23 Newburyport game, but the undated 5–2 Newburyport clincher at 10–3 calls Osgood a senior; do not assign the game to 1969 or 1970 without stronger evidence.
 
 | Original filename(s) | Finding / disposition |
 |---|---|
@@ -70,3 +70,12 @@ The 1970 Tontoquonian PDF p. 64 identifies Robert William Osgood in the graduati
 | IMG_5459.jpg | East Boston 12–4 semifinal loss at Natick, newly included. |
 | IMG_5460.jpg | East Boston continuation and box score; same game. |
 | IMG_5971.JPG | June 21 George Woodman elected 1933 captain; 1903 previous-title wording conflicts with independently identified 1906 title. |
+
+## December 20, 2026 — dated 1969 baseball source reconciliation
+
+- Daily Evening Item, April 17, 1969, p. 18: April 15 NEC opener, Saugus 8, Gloucester 2; Bob Osgood 13 strikeouts.
+- Boston Globe, May 14, 1969: May 13 Saugus 9, Swampscott 2; Osgood 10 K, two-run HR, 5–1 pitching record; first-place tie with Marblehead.
+- Daily Evening Item, May 22, 1969, p. 19: May 21 Saugus 7, Danvers 1, 9–3 NEC record and at least a title share; Bill Babcock 7 K, Bob Lovell 3 RBI; Newburyport scheduled May 23.
+- Daily Evening Item, June 2, 1969, p. 13: May 31 Saugus 5, Billerica 4 (11 innings). NEC winner Saugus; runner-up Danvers. June 3 pp. 13–14 confirm title and quarterfinal pairing and identify team photograph; June 6 p. 15 confirms Tuesday's 19-inning Danvers victory and June 5 East Boston 12–4 semifinal loss.
+- Boston Sunday Globe, June 15, 1969, p. 76: junior pitcher Bob Osgood selected to Class B and All-Scholastic bench (not first team). Other small-print honorable mentions were not sufficiently legible to add.
+- Daily Evening Item, September 27, 1969, p. 9: football team and captain photographs, head coach Paul Maguire and assistants Ron Ahearn, Dick Salerno, Kevin Ward and John Serino; football season data updated separately.
