@@ -2933,6 +2933,26 @@
     "dateSource": "Year printed in the clipping or matched to the supplied player workbook."
   },
   {
+    "file": "gallery-assets/football/1969-football-thanksgiving-starters.webp",
+    "title": "1969 Thanksgiving starters",
+    "caption": "Saugus offensive and defensive starters before facing unbeaten Peabody. Daily Item, November 26, 1969, p. 34 (Smith photograph).",
+    "year": 1969,
+    "category": "Teams",
+    "golden": false,
+    "dateSource": "Daily Item, November 26, 1969",
+    "thumb": "gallery-assets/football/1969-football-thanksgiving-starters.webp"
+  },
+  {
+    "file": "gallery-assets/football/1969-item-all-star-dinner.webp",
+    "title": "1969 Item All-Star football banquet",
+    "caption": "Bob Osgood and Richie DeSisto were among the first-team selections honored at the Item’s 24th All-Star football dinner. Daily Item, December 11, 1969, p. 37.",
+    "year": 1969,
+    "category": "All-Star & All-Scholastic",
+    "golden": false,
+    "dateSource": "Daily Item, December 11, 1969",
+    "thumb": "gallery-assets/football/1969-item-all-star-dinner.webp"
+  },
+  {
     "file": "photos/1969-09-30-boston-evening-globe-chris-serino-aic.webp",
     "thumb": "photos/thumb-1969-09-30-boston-evening-globe-chris-serino-aic.webp",
     "title": "Three Aces · Chris Serino and the AIC quarterbacks",

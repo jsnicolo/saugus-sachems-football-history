@@ -2279,10 +2279,11 @@
         "player": "Bob Osgood",
         "stats": {
           "completions": 5,
-          "passingYards": 200
+          "passingYards": 200,
+          "passingTouchdowns": 1
         },
         "source": {
-          "label": "Daily Evening Item Thanksgiving retrospective",
+          "label": "Daily Item, November 26, 1969, p. 34 · 1968 Thanksgiving game; Daily Evening Item Thanksgiving retrospective",
           "url": "photos/thanksgiving-IMG_3288.webp"
         }
       }
@@ -2299,6 +2300,15 @@
         },
         "source": {
           "label": "Boston Globe game report summarized in the 1969 season notes"
+        }
+      },
+      {
+        "player": "Bob Osgood",
+        "stats": {
+          "passingTouchdowns": 3
+        },
+        "source": {
+          "label": "Boston Sunday Globe, October 5, 1969, p. 101 · Saugus Trips Beverly"
         }
       }
     ]

@@ -1214,7 +1214,10 @@
       "schoolClass": "Sr",
       "year": 1969,
       "publisher": "Lynn Item",
-      "row": 83
+      "row": 83,
+      "award": "First-team Item All-Star",
+      "sourceLabel": "Daily Item, December 11, 1969, p. 37 · 24th annual All-Star dinner",
+      "sourceUrl": "gallery-assets/football/1969-item-all-star-dinner.webp"
     },
     {
       "name": "Bob Osgood",
@@ -1222,7 +1225,10 @@
       "schoolClass": "Sr",
       "year": 1969,
       "publisher": "Lynn Item",
-      "row": 84
+      "row": 84,
+      "award": "First-team Item All-Star",
+      "sourceLabel": "Daily Item, December 11, 1969, p. 37 · 24th annual All-Star dinner",
+      "sourceUrl": "gallery-assets/football/1969-item-all-star-dinner.webp"
     },
     {
       "name": "Jim Canole",
@@ -6909,7 +6915,7 @@
       "position": "QB",
       "schoolClass": "1970",
       "hallOfFameYear": 1990,
-      "bio": "At Saugus, Osgood earned first-team Lynn Item All-Star recognition at back and first-team Northeastern Conference offensive honors in 1969. He completed 54 passes for 1,157 yards and eight touchdowns and earned Boston Globe Class B All-Star and All-Scholastic bench recognition. In a 28–26 win over Newburyport that moved Saugus to 5–0, he completed six passes for 259 yards and three touchdowns. In a 30–6 win over Winthrop, he threw a 99-yard touchdown to John Richard. Against Watertown, he passed for a touchdown and two conversions to Greg Manship and ran for another score. He quarterbacked a 7–2 team whose only losses came against Class A champion Peabody and Class B champion Swampscott. He was then selected as one of the North squad’s quarterbacks for the 1970 Harry Agganis All-Star game. A Globe pregame feature described him as a drop-back passer being coached to add roll-out plays against the South’s heavier defensive line.\n\nBob Osgood, Saugus High Class of 1970, quarterbacked the Sachems before continuing his football career at the University of New Hampshire. The Saugus Advocate’s retrospective describes him as heavily recruited and identifies him as a starting quarterback at UNH. The university’s own archives confirm his membership on the 1973 football team under head coach Bill Bowes, identifying him by name in the team photograph. His complete college football seasons, individual statistics and starting assignments remain to be established from contemporary records.\n\nOsgood was also an accomplished basketball and baseball player at Saugus. He played three years of high-school basketball and was a right-handed pitcher on Saugus’s 1970 state-tournament baseball team. His two-sport college career is supported by UNH’s archives, which identify him in both the 1971 and 1972 baseball team photographs. The Advocate remembers him as an outstanding pitcher at UNH as well as a college quarterback.\n\nHe was inducted into the Saugus High School Athletic Hall of Fame in 1990. The Saugus Advocate later included him among its “Terrific Twenty-Five” Saugus Hall of Famers.",
+      "bio": "At Saugus, Osgood earned first-team Lynn Item All-Star recognition at back and first-team Northeastern Conference offensive honors in 1969. He completed 54 of 148 passes (attempts reconstructed from two contemporary reports) for 1,157 yards and eight touchdowns and earned Boston Globe Class B All-Star and All-Scholastic bench recognition. In a 28–26 win over Newburyport that moved Saugus to 5–0, he completed six passes for 259 yards and three touchdowns. In a 30–6 win over Winthrop, he threw a 99-yard touchdown to John Richard. Against Watertown, he passed for a touchdown and two conversions to Greg Manship and ran for another score. He quarterbacked a 7–2 team whose only losses came against Class A champion Peabody and Class B champion Swampscott. He was then selected as one of the North squad’s quarterbacks for the 1970 Harry Agganis All-Star game. A Globe pregame feature described him as a drop-back passer being coached to add roll-out plays against the South’s heavier defensive line.\n\nBob Osgood, Saugus High Class of 1970, quarterbacked the Sachems before continuing his football career at the University of New Hampshire. The Saugus Advocate’s retrospective describes him as heavily recruited and identifies him as a starting quarterback at UNH. The university’s own archives confirm his membership on the 1973 football team under head coach Bill Bowes, identifying him by name in the team photograph. His complete college football seasons, individual statistics and starting assignments remain to be established from contemporary records.\n\nOsgood was also an accomplished basketball and baseball player at Saugus. He played three years of high-school basketball, averaging 12.4 points as a senior according to the 1970 yearbook and scoring 13 against Swampscott on January 6, 1970. As a sophomore pitcher he struck out 20 Gloucester batters in an 11-inning victory on May 13, 1968. In 1969 he went 9–1 according to the April 30, 1970 Item cartoon, struck out 15 in a May 23 one-hit championship clincher against Newburyport, and helped Saugus reach the Class B state semifinals. He pitched another one-hitter in the 2–1 Swampscott win on April 27, 1970. Saugus did not qualify for the 1970 state tournament. On April 24, 1970 the Item reported his intention to attend UNH and professional scouting interest, but no draft selection was established. His two-sport college career is supported by UNH’s archives, which identify him in both the 1971 and 1972 baseball team photographs. The Advocate remembers him as an outstanding pitcher at UNH as well as a college quarterback.\n\nHe was inducted into the Saugus High School Athletic Hall of Fame in 1990. The Saugus Advocate later included him among its “Terrific Twenty-Five” Saugus Hall of Famers.",
       "source": "UNH archival football and baseball team photographs; Saugus Advocate retrospective; Saugus High Athletic Hall of Fame roster.",
       "sources": [
         {
@@ -6950,6 +6956,31 @@
         {
           "label": "Tontoquonian yearbook · 1969 season results",
           "url": "photos/season1969-2797.webp"
+        },
+        {
+          "label": "Daily Evening Item, May 14, 1968, p. 13 · 20 strikeouts"
+        },
+        {
+          "label": "Daily Evening Item, May 24, 1969 · NEC baseball championship clincher"
+        },
+        {
+          "label": "Daily Item, November 26, 1969, p. 34 · Thanksgiving preview"
+        },
+        {
+          "label": "Boston Globe, November 28, 1969, p. 55 · Thanksgiving game report"
+        },
+        {
+          "label": "Daily Item, December 11, 1969, p. 37 · All-Star dinner"
+        },
+        {
+          "label": "Daily Item, January 7, 1970, p. 29 · basketball"
+        },
+        {
+          "label": "Daily Evening Item, April 24, 1970, p. 14 · UNH commitment"
+        },
+        {
+          "label": "Daily Evening Item, April 30, 1970, p. 23 · Hank Collins cartoon",
+          "url": "gallery-assets/baseball/1970-bob-osgood-cartoon.webp"
         }
       ]
     },
@@ -21035,7 +21066,7 @@
         "Passing Yards": 1157,
         "Completions": 54,
         "Passing Touchdowns": 8,
-        "Passing Attempts": 40,
+        "Passing Attempts": 148,
         "Conversion Passes": 5
       },
       "statSources": {
@@ -21055,9 +21086,9 @@
           "clipping": "1969 Boston Globe coverage"
         },
         "Passing Attempts": {
-          "partial": true,
-          "note": "Attempts from the Swampscott and Peabody box scores. Successful conversion passes against B.C. High, Beverly, Newburyport and Watertown.",
-          "clipping": "1969 Boston Globe coverage"
+          "partial": false,
+          "note": "Reconstructed from 124 attempts through eight games and 24 against Peabody.",
+          "clipping": "Daily Item, November 26, 1969, p. 34; Boston Globe, November 28, 1969, p. 55"
         },
         "Conversion Passes": {
           "partial": true,
@@ -21073,7 +21104,7 @@
       "schoolClass": "Sr.",
       "values": {
         "Rushing Touchdowns": 2,
-        "Rushing Yards": 12
+        "Rushing Yards": 156
       },
       "statSources": {
         "Rushing Touchdowns": {
@@ -21083,8 +21114,8 @@
         },
         "Rushing Yards": {
           "partial": true,
-          "note": "Seven-yard run against Watertown and five-yard scramble against Peabody.",
-          "clipping": "1969 Boston Globe coverage"
+          "note": "Through eight games, before Thanksgiving; final total not yet established.",
+          "clipping": "Daily Item, November 26, 1969, p. 34 · Thanksgiving preview"
         }
       }
     },
@@ -21116,19 +21147,25 @@
       "name": "John Richard",
       "schoolClass": "Sr.",
       "values": {
-        "Rushing Yards": 248,
-        "Rushing Touchdowns": 5
+        "Rushing Yards": 657,
+        "Rushing Touchdowns": 5,
+        "Rushing Attempts": 124
       },
       "statSources": {
         "Rushing Yards": {
           "partial": true,
-          "note": "128 against B.C. High and 115 against Beverly, plus documented scoring runs of two yards against Newburyport, one against Swampscott and two against Winthrop.",
-          "clipping": "1969 Boston Globe coverage"
+          "note": "Through eight games, before Thanksgiving; final total not yet established.",
+          "clipping": "Daily Item, November 26, 1969, p. 34 · Thanksgiving preview"
         },
         "Rushing Touchdowns": {
           "partial": true,
           "note": "Full yardage reported against B.C. High and Beverly. Touchdowns counted against B.C. High, Newburyport, Swampscott and Winthrop.",
           "clipping": "1969 Boston Globe coverage"
+        },
+        "Rushing Attempts": {
+          "partial": true,
+          "note": "Through eight games, before Thanksgiving; final total not yet established.",
+          "clipping": "Daily Item, November 26, 1969, p. 34 · Thanksgiving preview"
         }
       }
     },
@@ -21138,20 +21175,20 @@
       "name": "John Richard",
       "schoolClass": "Sr.",
       "values": {
-        "Receptions": 4,
-        "Receiving Yards": 218,
+        "Receptions": 15,
+        "Receiving Yards": 341,
         "Receiving Touchdowns": 3
       },
       "statSources": {
         "Receptions": {
           "partial": true,
-          "note": "Two Newburyport touchdown catches and a 99-yard touchdown against Winthrop. Also caught the initial pass on the Beverly touchdown lateral, which is excluded from this yardage sum.",
-          "clipping": "1969 Boston Globe coverage"
+          "note": "Through eight games, before Thanksgiving; final total not yet established.",
+          "clipping": "Daily Item, November 26, 1969, p. 34 · Thanksgiving preview"
         },
         "Receiving Yards": {
           "partial": true,
-          "note": "Two Newburyport touchdown catches and a 99-yard touchdown against Winthrop. Also caught the initial pass on the Beverly touchdown lateral, which is excluded from this yardage sum.",
-          "clipping": "1969 Boston Globe coverage"
+          "note": "Through eight games, before Thanksgiving; final total not yet established.",
+          "clipping": "Daily Item, November 26, 1969, p. 34 · Thanksgiving preview"
         },
         "Receiving Touchdowns": {
           "partial": true,

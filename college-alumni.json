@@ -516,7 +516,7 @@
       "position": "QB",
       "rosterYears": "1973 confirmed; additional years pending",
       "professional": "",
-      "notes": "Named in the University of New Hampshire's official 1973 football team photograph. Saugus retrospective identifies him as a UNH quarterback; exact position and additional seasons require roster corroboration.",
+      "notes": "Named in the University of New Hampshire's official 1973 football team photograph. Saugus retrospective identifies him as a UNH quarterback; exact position and additional seasons require roster corroboration. The Daily Evening Item on April 24, 1970, reported his intention to enroll at UNH. University archives also identify him in the 1971 and 1972 baseball team photographs.",
       "sources": [
         {
           "label": "Saugus Advocate retrospective",
@@ -525,6 +525,17 @@
         {
           "label": "UNH 1973 team photograph and identified roster",
           "url": "https://scholars.unh.edu/team_photos/506/"
+        },
+        {
+          "label": "Daily Evening Item, April 24, 1970, p. 14 · college commitment"
+        },
+        {
+          "label": "UNH 1971 baseball team photograph",
+          "url": "https://scholars.unh.edu/team_photos/478/"
+        },
+        {
+          "label": "UNH 1972 baseball team photograph",
+          "url": "https://scholars.unh.edu/team_photos/491/"
         }
       ]
     },
