@@ -1597,10 +1597,10 @@
     {
       "year": 1927,
       "coach": "Albion Rice",
-      "record": "7 - 4",
+      "record": "5 - 5",
       "league": "North Shore League",
       "title": null,
-      "players": "John Leahy (Captain), Wally Gautreau, Arthur Martin, Stuart Kidder",
+      "players": "John “Jack” Leahy (captain, fullback), Walter “Wally” Gautreau (quarterback), Arthur Martin, Reginald “Reggie” Goss (left end), Gilman Cann (right end), Carroll Freeman (substitute left tackle)",
       "awards": null,
       "nickname": "Warriors",
       "sourceRow": 20,
@@ -1617,10 +1617,94 @@
           "label": "Contributed newspaper clipping · “Grid Letters Are Awarded at Saugus High” · 1927 letter recipients and election of the 1928 captain"
         },
         {
-          "label": "Daily Evening Item, Nov. 22, 23 and 25, 1927, plus undated season recap · supplied F543EA81-676D-48DF-B4CA-5F00B16D594D.webp, D3070D3F-80B2-4EB5-ACEB-E9A25FEFFC56.png and A7638422-ED7C-4859-B760-A2CABB4DE034.webp"
+          "label": "Daily Evening Item, October 10, 1927 · “Saugus High Wins Second Game of Season”"
+        },
+        {
+          "label": "Daily Evening Item, October 11, 1927, p. 4 · “Swampscott High Hopes to Hand Saugus First Defeat of 1927 Season”"
+        },
+        {
+          "label": "Daily Evening Item, November 22, 1927, p. 4 · “Saugus High Prospects Bright for Next Season”"
+        },
+        {
+          "label": "Daily Evening Item, November 23 and 25, 1927 · contemporary Thanksgiving preview and report"
+        },
+        {
+          "label": "Daily Evening Item, November 30, 1927 · “Saugus Did Well in 1927 Grid Season”"
+        },
+        {
+          "label": "Local newspaper clipping, 1927 · “Saugus Grid Team to Open Season Oct. 1” (preseason schedule; publication unidentified)"
+        },
+        {
+          "label": "1929 Tontoquonian, PDF p. 43 · retrospective of the 1927 season (conflicting overall record)",
+          "url": "photos/yearbook-1928-2767.webp"
         }
       ],
-      "seasonNote": "Albion Rice’s Warriors won seven of eleven games. At a postseason school assembly, Rice awarded football letters and announced that junior Reginald “Reggie” Goss had been elected captain for 1928. Goss was a regular at end in 1927 and missed time only after suffering injuries late in the season. Wally Gautreau, Arthur Martin and Stuart Kidder also appear in the season records.\n\nThe newspaper listed 20 letter recipients: captain John Leahy, Eric Swenson, Chester Anderson, Fred Neale, Arthur Martin, Danton Sawyer, Arthur Bryer, Walter Gautreau, Arthur Wilkins, Reginald Goss, Gilman Cann, Benjamin Hamlin, Ernest Castle, Carroll Greeman, Herbert Walsh, Chester Sproul, William Hanlon, James Delaney, Albert Day and Laurence Templeton. Rice also announced that six players had received membership in the National Athletic Scholastic Association. The visible portion of the clipping does not name those six.\n\nThe 1929 Tontoquonian (PDF p. 43) confirms seven wins in eleven games and identifies Goss and Cann at end, Carroll Freeman at tackle, and pass touchdowns by Goss and Cann against Hyannis.\n\nThe contemporary postseason newspaper recap lists ten games (five wins and five losses): Stoneham W 7–6, Essex Aggies W 13–0, Swampscott L 0–12, Methuen W 13–12, Gloucester L 6–31, Reading W 25–14, Winchester L 0–14, Hyannis W 12–0, Danvers L 5–24, St. Mary’s of Salem L 7–12. This conflicts with the existing 7–4 record supported by the 1929 yearbook; the yearbook total is retained pending reconciliation. The Nov. 22 preview expected 17 players back; the Nov. 25 Thanksgiving recap reported a 12–7 St. Mary’s win and captain John Leahy’s injury. The season recap singled out Leahy and quarterback Walter Gautreau as standouts."
+      "seasonNote": "Coach Albion R. Rice’s light 1927 squad began with victories over Stoneham and Essex Aggies. On Oct. 8, captain John Leahy scored both touchdowns in the 13–0 home win over Essex County Agricultural School; Walter Gautreau added the extra point after the second touchdown. The Oct. 11 preview described Leahy as a triple-threat and scholastic standout. Swampscott handed Saugus its first defeat on the Columbus Day fixture. The November season recap singled out fullback Leahy and quarterback Walter Gautreau as the two leading players. Gautreau played the final games with a fractured little finger and a bruised collarbone. The Warriors also defeated former coach William P. Bangs’s Hyannis team, with touchdown receptions by Goss and Cann noted in the later yearbook. The Nov. 22 preview expected 17 members of the squad to return for 1928; the Nov. 30 recap projected 20, including 12 lettermen. Both Leahy and Gautreau were expected to leave the team.\n\nAt a postseason school assembly, Rice awarded football letters and announced that junior Reginald “Reggie” Goss had been elected captain for 1928. Goss was a regular at end in 1927 and missed time only after suffering injuries late in the season.\n\nThe newspaper listed 20 letter recipients: captain John Leahy, Eric Swenson, Chester Anderson, Fred Neale, Arthur Martin, Danton Sawyer, Arthur Bryer, Walter Gautreau, Arthur Wilkins, Reginald Goss, Gilman Cann, Benjamin Hamlin, Ernest Castle, Carroll Greeman, Herbert Walsh, Chester Sproul, William Hanlon, James Delaney, Albert Day and Laurence Templeton. Rice also announced that six players had received membership in the National Athletic Scholastic Association. The visible portion of the clipping does not name those six.\n\nThe contemporary Nov. 30 recap describes the team as breaking even and prints ten game results. The best reading of the faint Methuen score is 13–12 (rather than 12–12), supporting a provisional 5–5 record. The yearbook's 1927 retrospective instead says seven wins in eleven games but does not supply a complete opponent/result list. The newspaper's printed aggregate points do not reconcile with the legible individual scores, so no season scoring totals are asserted. The yearbook’s differing record and the ambiguous scores remain open for reconciliation. The yearbook identifies Goss at left end, Cann at right end and Carroll Freeman as a substitute left tackle.",
+      "recordSource": "Daily Evening Item, November 30, 1927 · season recap and ten-game scorecard (provisional; see season notes)",
+      "recordNote": "Provisional 5–5, based on the contemporary ten-game scorecard. The later 1929 yearbook reports seven wins in eleven games without listing results; the two sources remain unreconciled. The Methuen score is faint but appears to be a 13–12 win.",
+      "games": [
+        {
+          "date": "Oct. 1 (scheduled)",
+          "opponent": "at Stoneham",
+          "result": "W 7–6",
+          "status": "Daily Evening Item, Nov. 30, 1927 · season scorecard"
+        },
+        {
+          "date": "1927-10-08",
+          "opponent": "Essex Aggies",
+          "result": "W 13–0",
+          "status": "Daily Evening Item, Oct. 10, 1927 · game report; two Leahy touchdowns"
+        },
+        {
+          "date": "Oct. 12 (scheduled)",
+          "opponent": "at Swampscott",
+          "result": "L 0–12",
+          "status": "Oct. 11 preview confirms Columbus Day fixture; Nov. 30 scorecard"
+        },
+        {
+          "date": "—",
+          "opponent": "Methuen",
+          "result": "W 13–12",
+          "status": "Nov. 30 scorecard · faint score; provisional reading"
+        },
+        {
+          "date": "—",
+          "opponent": "Gloucester",
+          "result": "L 6–31",
+          "status": "Daily Evening Item, Nov. 30, 1927 · season scorecard"
+        },
+        {
+          "date": "—",
+          "opponent": "Reading",
+          "result": "W 25–14",
+          "status": "Daily Evening Item, Nov. 30, 1927 · season scorecard"
+        },
+        {
+          "date": "—",
+          "opponent": "Winchester",
+          "result": "L 0–14",
+          "status": "Daily Evening Item, Nov. 30, 1927 · season scorecard"
+        },
+        {
+          "date": "—",
+          "opponent": "Hyannis",
+          "result": "W 12–6",
+          "status": "Daily Evening Item, Nov. 30, 1927 · season scorecard · opponent score faint"
+        },
+        {
+          "date": "—",
+          "opponent": "Danvers",
+          "result": "L 6–24",
+          "status": "Daily Evening Item, Nov. 30, 1927 · season scorecard"
+        },
+        {
+          "date": "1927-11-24",
+          "opponent": "St. Mary’s (Salem)",
+          "result": "L 7–12",
+          "status": "Thanksgiving · Nov. 25 game report and Nov. 30 scorecard"
+        }
+      ],
+      "scheduleNote": "Results are in the order printed in the Nov. 30 contemporary recap. Oct. 8 and Thanksgiving are corroborated by dated reports; the Stoneham and Swampscott dates come from previews. Dates are not assigned to the remaining games based solely on a preseason schedule. Newspaper scorecard takes precedence over the earlier 7–4 yearbook-derived record, with uncertainty disclosed."
     },
     {
       "year": 1928,
@@ -11848,7 +11932,7 @@
     "Fred Beresford, William Bangs and Albion Rice · 1920–1934",
     "Fred Beresford took over in 1920. His first team, captained by Tim Bannon, shut out Danvers, Belmont and Manchester. Two years later captain Edward “Googie” Amery and fullback Franklin “Ooze” Pike led a team the Daily Evening Item put at an average of 142 pounds. In a scoreless game against Wellesley, Amery ran 95 yards with about a minute left and Pike took the ball over for a 6–0 win. The Warriors shut out Somersworth 32–0 and beat Danvers 24–6 on Thanksgiving. Nearly 2,000 saw them close the season with a 20–9 win over Woburn at Stackpole Field after Woburn had cut a 13-point deficit to four.",
     "Championship spotlight — 1922: The Warriors finished 9–0–2, the first unbeaten Saugus High football team. One tie came against Coburn Classical Institute of Maine before a reported 7,000 at Stackpole Field. No opponent accepted a postseason challenge. The 1942 Tontoquonian later credited the team with a Class C title, a distinction that contemporary records have yet to confirm.",
-    "William Bangs succeeded Beresford in 1923. His final team went 6–6 in 1925 with players including Ernest Belliveau, Homer McNutt and Wally Gautreau. Albion Rice took over in 1926 and went 7–4 in 1927. Beresford returned for the 1928 season, and Rice resumed coaching in 1929. Rice’s 1931 team, captained by George Riley, went 7–2 in the season register. At Stackpole Field, Harry Gates scored four touchdowns in a 52–0 win over Hamilton, and fullback Edward Oljey finished long drives with touchdowns in each of the first three quarters of an 18–7 Thanksgiving win over Mission High.",
+    "William Bangs succeeded Beresford in 1923. His final team went 6–6 in 1925 with players including Ernest Belliveau, Homer McNutt and Wally Gautreau. Albion Rice took over in 1926; the contemporary 1927 season scorecard supports a provisional 5–5 record (the later yearbook reports seven wins in eleven games). Beresford returned for the 1928 season, and Rice resumed coaching in 1929. Rice’s 1931 team, captained by George Riley, went 7–2 in the season register. At Stackpole Field, Harry Gates scored four touchdowns in a 52–0 win over Hamilton, and fullback Edward Oljey finished long drives with touchdowns in each of the first three quarters of an 18–7 Thanksgiving win over Mission High.",
     "Jack Leahy and Charles “Buzz” Harvey · 1935–1940",
     "Former Saugus captain John “Jack” Leahy took over in 1935. His first team went 7–3, with a one-point win over Stoneham and back-to-back shutouts of Amesbury and Swampscott. It closed by beating Danvers 18–12 on Thanksgiving. The following year’s Tontoquonian called it the school’s best team since 1922, and end Gerard Brazis received votes for the All-Eastern State eleven. The Sachems nickname took hold during Leahy’s tenure.",
     "Charles “Buzz” Harvey arrived in 1937 after coaching Northbridge to a title the previous fall. Captain Jim Fauci led a team that beat Marblehead for the first time, 13–6, and knocked unbeaten Gloucester out of the Class C race with a 13–7 win. Saugus opened 5–0 with three shutouts and finished 7–2–1. The Boston Globe gave center Russell “Russ” Collamore and backs George “Bud” McKay and Wendell Brooks All-Scholastic honorable mention. Previewing Harvey’s return to Lynn with New Hampshire champion Nashua in 1947, the Daily Evening Item credited him with raising Saugus’s football profile and developing Ed Shipulski and John “Iron Mike” Harrington.",
