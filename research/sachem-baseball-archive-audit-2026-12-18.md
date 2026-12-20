@@ -6,7 +6,7 @@ The 1970 Tontoquonian PDF p. 64 identifies Robert William Osgood in the graduati
 
 | Original filename(s) | Finding / disposition |
 |---|---|
-| 577F4FBA-DF2F-415A-9AAF-2EA56904995E 2.PNG | 1906 Stoneham 8–7 title, team photo and names; existing site corroborated. |
+| 577F4FBA-DF2F-415A-9AAF-2EA56904995E 2.PNG | 1906 Stoneham 8–7 title, team photo and names; publication confirmed by contributor’s full-page screenshot: The Boston Globe, June 19, 1906. Deciding game June 17 (inferred from preceding Sunday); 6–2 league series. |
 | 60B13D3B-3F32-467B-8781-073F7FC3F649 3.PNG | 1932 school assembly to honor championship; existing page; previous title 1906. |
 | B007AA0D-1AC2-4623-9CD6-57CE3AD4337B.PNG | 1969 quarterfinal team photo; roster added, no full scan embedded. |
 | D7C1AE4E-EF52-4DBE-A081-520489A3A191 2.PNG | June 11, 1906: Reading 21–16 in 11 innings; year confirmed Dec. 20, 2026 by contributor and Boston Globe June 12, 1906, p. 9 screenshot. |
