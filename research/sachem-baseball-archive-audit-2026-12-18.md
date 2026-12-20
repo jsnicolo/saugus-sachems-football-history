@@ -9,7 +9,7 @@ The 1970 Tontoquonian PDF p. 64 identifies Robert William Osgood in the graduati
 | 577F4FBA-DF2F-415A-9AAF-2EA56904995E 2.PNG | 1906 Stoneham 8–7 title, team photo and names; existing site corroborated. |
 | 60B13D3B-3F32-467B-8781-073F7FC3F649 3.PNG | 1932 school assembly to honor championship; existing page; previous title 1906. |
 | B007AA0D-1AC2-4623-9CD6-57CE3AD4337B.PNG | 1969 quarterfinal team photo; roster added, no full scan embedded. |
-| D7C1AE4E-EF52-4DBE-A081-520489A3A191 2.PNG | Early Reading 21–16 in 11 innings; existing entry. |
+| D7C1AE4E-EF52-4DBE-A081-520489A3A191 2.PNG | June 11, 1906: Reading 21–16 in 11 innings; year confirmed Dec. 20, 2026 by contributor and Boston Globe June 12, 1906, p. 9 screenshot. |
 | IMG_5372 2.jpg | 1965 champion team photo; 11–3 snapshot; existing entry corroborated. |
 | IMG_5374 3.jpg; IMG_6033.JPG | 1932 Rockport championship recap; existing season page; duplicate with IMG_6033. |
 | IMG_5379 2.jpg | Early Revere win 15–7; newly included; exact year absent. |
@@ -17,9 +17,9 @@ The 1970 Tontoquonian PDF p. 64 identifies Robert William Osgood in the graduati
 | IMG_5381 2.jpg | Early Peabody comeback; exact year absent; score typography unclear, result only. |
 | IMG_5382 2.jpg | April 2 Woburn 9–4; exact year unprinted; included. |
 | IMG_5383 2.jpg | May 2 Beverly 2–1; exact year unprinted; included. |
-| IMG_5384 2.jpg | May 4 Woburn 9–8 (11 innings); already on site. |
+| IMG_5384 2.jpg | May 4, 1906: Woburn 9–8 (11 innings); confirmed by contributor’s Daily Item May 5, 1906, p. 4 screenshot. |
 | IMG_5385 2.jpg | May 11 Quincy 12–10; exact year unprinted; included. |
-| IMG_5386 2.jpg | May 18 Stoneham 8–5 (16 innings); already on site. |
+| IMG_5386 2.jpg | May 18, 1906: Stoneham 8–5 (16 innings); confirmed by contributor’s Boston Globe May 19, 1906, p. 2 screenshot. |
 | IMG_5387 2.jpg | June 5 Quincy 10–3 loss; exact year unprinted; included. |
 | IMG_5390 2.jpg | June 1906 reception; explicit 1906 Middlesex League championship and captain Brady confirmed. |
 | IMG_5391 3.jpg | 1932 Lynn Classical 12–7; existing 1932 page. |
