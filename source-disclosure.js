@@ -202,7 +202,16 @@ window.SaugusSourceLabels = {"IMG_2478":"Daily Evening Item · Oct. 29, 1914 · 
       observer.disconnect();
       const scopes=new Set();
       for(const r of records) for(const el of r.addedNodes) {
-        if(el.nodeType===Node.ELEMENT_NODE) scopes.add(el.closest('table,dialog,.photoCard,.memorable-card')||el);
+        if(el.nodeType===Node.ELEMENT_NODE) {
+          // Old cached season scripts may open cloned archival notes. Cite fields
+          // must start closed in a newly inserted modal, without affecting a
+          // source that a visitor deliberately expanded afterwards.
+          if(el.closest('dialog')) {
+            if(isDisclosure(el)) el.open=false;
+            el.querySelectorAll('details.source-disclosure[open]').forEach(d=>d.open=false);
+          }
+          scopes.add(el.closest('table,dialog,.photoCard,.memorable-card')||el);
+        }
         else if(el.nodeType===Node.TEXT_NODE && el.parentElement) scopes.add(el.parentElement);
       }
       for(const el of scopes) if(el.isConnected) process(el);
