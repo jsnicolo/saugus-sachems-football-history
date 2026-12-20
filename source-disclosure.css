@@ -1,0 +1,21 @@
+/* Compact, native disclosure controls; preserve the site's maroon archive theme. */
+details.source-disclosure {
+  display: block; max-width: 100%; min-width: 0; margin: .3rem 0;
+  padding: 0; border: 0; background: transparent; box-shadow:none;
+  color: inherit; font: inherit; text-align: left; white-space: normal;
+}
+details.source-disclosure > summary {
+  display: list-item; list-style: revert; cursor: pointer; width: fit-content;
+  color: #781222; font-size: .875rem; line-height: 1.45; font-weight: 650;
+  padding: .3rem .15rem; text-decoration: underline; text-underline-offset: .15em;
+}
+details.source-disclosure > summary:focus-visible { outline: 2px solid #781222; outline-offset: 3px; }
+details.source-disclosure > .source-disclosure-content,
+details.source-disclosure[open] > :not(summary) { overflow-wrap: anywhere; white-space: normal; }
+.source-disclosure-content { padding: .25rem .2rem .45rem .65rem; border-left: 2px solid #ded2c5; font-size: .875rem; }
+.source-disclosure-content > :first-child { margin-top: 0; }
+.source-disclosure-content > :last-child { margin-bottom: 0; }
+.memorable-links .source-disclosure { flex: 1 1 100%; }
+.memorable-links .source-disclosure-content a { display: block; }
+td > .source-disclosure > summary { white-space: nowrap; }
+@media (max-width: 600px) { details.source-disclosure > summary { padding: .45rem .15rem; } }

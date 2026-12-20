@@ -67,7 +67,8 @@
         const copy=article.cloneNode(true);
         copy.removeAttribute("id");
         copy.querySelectorAll("[id]").forEach(el=>el.removeAttribute("id"));
-        copy.querySelectorAll("details").forEach(el=>el.open=true);
+        copy.querySelectorAll("details:not(.source-disclosure)").forEach(el=>el.open=true);
+        copy.querySelectorAll("details.source-disclosure").forEach(el=>el.open=false);
         content.append(copy);
       });
     }
