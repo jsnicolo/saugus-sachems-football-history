@@ -1334,6 +1334,71 @@
   },
   {
     "season": 1948,
+    "opponent": "Revere",
+    "performances": [
+      {
+        "player": "Salvatore “Sardi” Nicolo",
+        "stats": {
+          "rushingYards": 44,
+          "rushingTouchdowns": 1,
+          "completions": 1,
+          "passingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "1949 Tontoquonian, p. 63; Daily Evening Item, Nov. 1, 1948",
+          "url": "documents/1949-tontoquonian-1948-football-finale.webp"
+        },
+        "note": "Documented 44-yard touchdown run and scoring pass to Ken Neale; partial game totals."
+      },
+      {
+        "player": "Ken Neale",
+        "stats": {
+          "receptions": 1,
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "1949 Tontoquonian, p. 63; Daily Evening Item, Nov. 1, 1948",
+          "url": "documents/1949-tontoquonian-1948-football-finale.webp"
+        }
+      },
+      {
+        "player": "Fred Quinlan",
+        "stats": {
+          "interceptions": 1
+        },
+        "source": {
+          "label": "1949 Tontoquonian, p. 63; Daily Evening Item, Nov. 1, 1948",
+          "url": "documents/1949-tontoquonian-1948-football-finale.webp"
+        }
+      },
+      {
+        "player": "Don Junkins",
+        "stats": {
+          "interceptions": 1,
+          "defensiveTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "1949 Tontoquonian, p. 63; Daily Evening Item, Nov. 1, 1948",
+          "url": "documents/1949-tontoquonian-1948-football-finale.webp"
+        }
+      },
+      {
+        "player": "Hogle",
+        "stats": {
+          "extraPoints": 2,
+          "points": 2
+        },
+        "source": {
+          "label": "Daily Evening Item, Nov. 1, 1948"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1948,
     "opponent": "Swampscott",
     "performances": [
       {

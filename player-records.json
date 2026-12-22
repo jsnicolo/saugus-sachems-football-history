@@ -16943,21 +16943,21 @@
       "name": "Sardi Nicolo",
       "schoolClass": "Jr.",
       "values": {
-        "Rushing Yards": 70,
-        "Rushing Touchdowns": 3
+        "Rushing Yards": 114,
+        "Rushing Touchdowns": 4
       },
       "statSources": {
         "Rushing Yards": {
           "partial": true,
-          "clipping": "Boston Globe · 1948 game reports; Daily Evening Item · Rolly Charest’s 1948 Thanksgiving report",
-          "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/contributed-2685.webp",
-          "note": "Swampscott scoring runs of 14 and 12 yards plus documented Peabody gains of 7, 3 (touchdown), 2, 7 and 25 yards in the Item. The Globe reports the Peabody touchdown from the 19."
+          "clipping": "Boston Globe · 1948 game reports; Daily Evening Item · Rolly Charest’s 1948 Thanksgiving report; 1949 Tontoquonian, p. 63; Daily Evening Item, Nov. 1, 1948",
+          "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/documents/1949-tontoquonian-1948-football-finale.webp",
+          "note": "Swampscott scoring runs of 14 and 12 yards plus documented Peabody gains of 7, 3 (touchdown), 2, 7 and 25 yards in the Item. The Globe reports the Peabody touchdown from the 19. Added the 44-yard Revere touchdown confirmed in the yearbook and Nov. 1 Item. The Swampscott second scoring run is retained at the Globe’s shorter 12 yards (Item gives 24); the documented total remains partial."
         },
         "Rushing Touchdowns": {
           "partial": true,
-          "clipping": "Boston Globe · 1948 game reports; Daily Evening Item · Rolly Charest’s 1948 Thanksgiving report",
-          "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/contributed-2685.webp",
-          "note": "Two against Swampscott and one against Peabody. His Revere touchdown is included in scoring, with the method unreported."
+          "clipping": "Boston Globe · 1948 game reports; Daily Evening Item · Rolly Charest’s 1948 Thanksgiving report; 1949 Tontoquonian, p. 63; Daily Evening Item, Nov. 1, 1948",
+          "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/documents/1949-tontoquonian-1948-football-finale.webp",
+          "note": "Two against Swampscott, one against Peabody and one against Revere (44-yard run)."
         }
       }
     },
@@ -16968,27 +16968,27 @@
       "schoolClass": "Jr.",
       "values": {
         "Passing Yards": 106,
-        "Completions": 5,
-        "Passing Touchdowns": 4
+        "Completions": 6,
+        "Passing Touchdowns": 5
       },
       "statSources": {
         "Passing Yards": {
           "partial": true,
-          "clipping": "Boston Globe · 1948 game reports; Daily Evening Item · Rolly Charest’s 1948 Thanksgiving report",
-          "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/contributed-2685.webp",
-          "note": "69 yards to Ken Neale at Salem and touchdowns of 20 to Neale and 17 to Fred Quinlan against Peabody. The other Neale touchdown and Charlie Woodell catch lack an explicit distance. Salem’s 170 passing yards are a team total."
+          "clipping": "Boston Globe · 1948 game reports; Daily Evening Item · Rolly Charest’s 1948 Thanksgiving report; 1949 Tontoquonian, p. 63; Daily Evening Item, Nov. 1, 1948",
+          "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/documents/1949-tontoquonian-1948-football-finale.webp",
+          "note": "69 yards to Ken Neale at Salem and touchdowns of 20 to Neale and 17 to Fred Quinlan against Peabody. The other Neale touchdown and Charlie Woodell catch lack an explicit distance. Salem’s 170 passing yards are a team total. The Revere touchdown pass to Neale has no confirmed distance, so the documented yardage does not change."
         },
         "Completions": {
           "partial": true,
-          "clipping": "Boston Globe · 1948 game reports; Daily Evening Item · Rolly Charest’s 1948 Thanksgiving report",
-          "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/contributed-2685.webp",
-          "note": "One identified against Salem and four in the Peabody play-by-play, including three touchdown passes. The Thanksgiving box and play-by-play disagree on team passing totals."
+          "clipping": "Boston Globe · 1948 game reports; Daily Evening Item · Rolly Charest’s 1948 Thanksgiving report; 1949 Tontoquonian, p. 63; Daily Evening Item, Nov. 1, 1948",
+          "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/documents/1949-tontoquonian-1948-football-finale.webp",
+          "note": "One identified against Salem and four in the Peabody play-by-play, including three touchdown passes. The Thanksgiving box and play-by-play disagree on team passing totals. One additional completion to Ken Neale for the Revere touchdown."
         },
         "Passing Touchdowns": {
           "partial": true,
-          "clipping": "Boston Globe · 1948 game reports; Daily Evening Item · Rolly Charest’s 1948 Thanksgiving report",
-          "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/contributed-2685.webp",
-          "note": "One to Neale at Salem and three against Peabody, two to Neale and one to Quinlan."
+          "clipping": "Boston Globe · 1948 game reports; Daily Evening Item · Rolly Charest’s 1948 Thanksgiving report; 1949 Tontoquonian, p. 63; Daily Evening Item, Nov. 1, 1948",
+          "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/documents/1949-tontoquonian-1948-football-finale.webp",
+          "note": "One to Neale at Salem and three against Peabody, two to Neale and one to Quinlan. One additional touchdown pass to Ken Neale against Revere."
         }
       }
     },
@@ -17088,27 +17088,27 @@
       "schoolClass": "",
       "values": {
         "Receiving Yards": 107,
-        "Receptions": 4,
-        "Receiving Touchdowns": 3
+        "Receptions": 5,
+        "Receiving Touchdowns": 4
       },
       "statSources": {
         "Receiving Yards": {
           "partial": true,
-          "clipping": "Boston Globe · 1948 game reports; Daily Evening Item · Rolly Charest’s 1948 Thanksgiving report",
-          "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/contributed-2685.webp",
-          "note": "69 at Salem, 18 against Brookline and 20 against Peabody. The other Peabody touchdown catch lacks an explicit distance."
+          "clipping": "Boston Globe · 1948 game reports; Daily Evening Item · Rolly Charest’s 1948 Thanksgiving report; 1949 Tontoquonian, p. 63; Daily Evening Item, Nov. 1, 1948",
+          "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/documents/1949-tontoquonian-1948-football-finale.webp",
+          "note": "69 at Salem, 18 against Brookline and 20 against Peabody. The other Peabody touchdown catch lacks an explicit distance. The distance of the Revere touchdown catch is not specified."
         },
         "Receptions": {
           "partial": true,
-          "clipping": "Boston Globe · 1948 game reports; Daily Evening Item · Rolly Charest’s 1948 Thanksgiving report",
-          "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/contributed-2685.webp",
-          "note": "One at Salem, one against Brookline and two against Peabody."
+          "clipping": "Boston Globe · 1948 game reports; Daily Evening Item · Rolly Charest’s 1948 Thanksgiving report; 1949 Tontoquonian, p. 63; Daily Evening Item, Nov. 1, 1948",
+          "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/documents/1949-tontoquonian-1948-football-finale.webp",
+          "note": "One at Salem, one against Brookline and two against Peabody. One additional touchdown catch against Revere."
         },
         "Receiving Touchdowns": {
           "partial": true,
-          "clipping": "Boston Globe · 1948 game reports; Daily Evening Item · Rolly Charest’s 1948 Thanksgiving report",
-          "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/contributed-2685.webp",
-          "note": "One at Salem and two against Peabody. The Revere report lists a touchdown without specifying the play."
+          "clipping": "Boston Globe · 1948 game reports; Daily Evening Item · Rolly Charest’s 1948 Thanksgiving report; 1949 Tontoquonian, p. 63; Daily Evening Item, Nov. 1, 1948",
+          "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/documents/1949-tontoquonian-1948-football-finale.webp",
+          "note": "One at Salem, one against Revere and two against Peabody."
         }
       }
     },
@@ -17340,7 +17340,10 @@
       "name": "Don Junkins",
       "schoolClass": "",
       "values": {
-        "Blocked Extra Points": 1
+        "Blocked Extra Points": 1,
+        "Interceptions": 1,
+        "Interception Return TDs": 1,
+        "Defensive Touchdowns": 1
       },
       "statSources": {
         "Blocked Extra Points": {
@@ -17348,6 +17351,24 @@
           "clipping": "Daily Evening Item · Rolly Charest’s 1948 Thanksgiving report",
           "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/contributed-2685.webp",
           "note": "Shared credit for blocking Peabody’s first extra-point kick. The play counts as one team block."
+        },
+        "Interceptions": {
+          "partial": true,
+          "clipping": "1949 Tontoquonian, p. 63; Daily Evening Item, Nov. 1, 1948",
+          "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/documents/1949-tontoquonian-1948-football-finale.webp",
+          "note": "Intercepted a pass and returned it for the final touchdown against Revere."
+        },
+        "Interception Return TDs": {
+          "partial": true,
+          "clipping": "1949 Tontoquonian, p. 63; Daily Evening Item, Nov. 1, 1948",
+          "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/documents/1949-tontoquonian-1948-football-finale.webp",
+          "note": "Intercepted a pass and returned it for the final touchdown against Revere."
+        },
+        "Defensive Touchdowns": {
+          "partial": true,
+          "clipping": "1949 Tontoquonian, p. 63; Daily Evening Item, Nov. 1, 1948",
+          "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/documents/1949-tontoquonian-1948-football-finale.webp",
+          "note": "Intercepted a pass and returned it for the final touchdown against Revere."
         }
       }
     },
@@ -29771,6 +29792,23 @@
           "sourceUrl": "sources/1944-closing-games-and-class-b-title.txt",
           "partial": false,
           "note": "Regular-season total from the November 28 Daily Evening Item scoring table."
+        }
+      }
+    },
+    {
+      "category": "Defensive",
+      "year": 1948,
+      "name": "Fred Quinlan",
+      "schoolClass": "Jr.",
+      "values": {
+        "Interceptions": 1
+      },
+      "statSources": {
+        "Interceptions": {
+          "partial": true,
+          "clipping": "1949 Tontoquonian, p. 63; Daily Evening Item, Nov. 1, 1948",
+          "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/documents/1949-tontoquonian-1948-football-finale.webp",
+          "note": "Intercepted a Revere pass and returned it to the Revere 45, setting up Saugus’s second touchdown."
         }
       }
     }
