@@ -1535,7 +1535,7 @@
     {
       "year": 1926,
       "coach": "Albion Rice",
-      "record": "2 - 4 - 1",
+      "record": "2 - 5 - 1",
       "league": "North Shore League",
       "title": null,
       "players": "Forrest Rhodes, Jack Leahy, Walter “Wally” Gautreau, and John H. Pike",
@@ -1547,59 +1547,77 @@
           "date": "Sept. 25",
           "opponent": "Gloucester",
           "result": "L 0–33",
-          "status": "Daily Evening Item, Sept. 25 and 27, 1926; later recap gives 23–0"
+          "status": "Daily Evening Item, Sept. 25 and 27, 1926; Nov. 24 pre-Thanksgiving scorecard gives 23–0"
         },
         {
           "date": "Oct. 9",
           "opponent": "Salem Trade",
           "result": "W 14–6",
-          "status": "Daily Evening Item, Oct. 11, 1926; later recap gives 28–0"
+          "status": "Daily Evening Item, Oct. 11, 1926; Nov. 24 pre-Thanksgiving scorecard gives 28–0"
         },
         {
-          "date": "—",
+          "date": "Oct. 16",
           "opponent": "Winchester",
-          "result": "L 0–31",
-          "status": "Contemporary newspaper season scorecard"
+          "result": "L 0–22",
+          "status": "Daily Evening Item, Oct. 18, 1926; direct game report and scoring summary"
         },
         {
-          "date": "—",
-          "opponent": "Stoneham",
-          "result": "T 6–6",
-          "status": "Contemporary newspaper season scorecard"
-        },
-        {
-          "date": "—",
+          "date": "Oct. 30 (scheduled)",
           "opponent": "Amesbury",
           "result": "L 0–24",
-          "status": "Contemporary newspaper season scorecard"
+          "status": "Daily Evening Item, Oct. 21 preview and Nov. 24 pre-Thanksgiving scorecard; actual date not separately confirmed"
         },
         {
-          "date": "Saturday (exact date unknown)",
+          "date": "Nov. 6",
+          "opponent": "Stoneham",
+          "result": "T 6–6",
+          "status": "Daily Evening Item, Nov. 9 report confirms the Saturday game; Nov. 24 scorecard supplies result"
+        },
+        {
+          "date": "Nov. 13",
           "opponent": "Hyannis",
           "result": "W 12–0",
-          "status": "Contemporary game report and season scorecard"
+          "status": "Daily Evening Item, Nov. 15, 1926 · Saturday game report"
         },
         {
-          "date": "—",
+          "date": "Nov. 20",
           "opponent": "Danvers",
           "result": "L 0–6",
-          "status": "Contemporary newspaper season scorecard"
-        }
-      ],
-      "seasonNote": "In Albion Rice’s first season as Saugus head coach, the Warriors went 2–4–1. They defeated Salem Trade 14–6 and shut out Hyannis 12–0, and tied Stoneham 6–6. Contemporary game reports differ from the later seven-game scorecard on two scores: Gloucester 33–0 rather than 23–0 and Salem Trade 14–6 rather than 28–0. The win-loss-tie record is unchanged.\n\nSaugus shut out former coach Bill Bangs’s Hyannis team 12–0 at Stackpole’s Field. Captain John Leahy threw a 40-yard touchdown pass to Nelson in the second quarter and ran for the other score in the third. The report says Saugus played all 48 minutes without a substitution, with two players appearing in their first game.\n\nSeptember 1926 appointment coverage identifies Albion R. Rice of Lubec, Maine, as successor to William P. Bangs, with responsibility for mathematics instruction, physical education and coaching football and baseball at Saugus High. Rice had graduated from Bates in 1920, won the Maine intercollegiate pole vault title in 1919, and coached state championship basketball at Portsmouth, New Hampshire, in 1924–1925. The Sept. 10 and 11 preseason reports expected captain John Leahy, former captain Walter Gautreau, Arthur Nelson, Charles Swenson, Kenneth Belliveau, Laurence Bradford, Byron Kenerson, Harvey Poole, Paul Murray and center Ralph Hutchins to return. A September 11 report also identifies Forrest Rhodes, Frank Parks, Harold Swenson and James Delaney as line candidates. No actual season participation or starting role is inferred from preseason listings.\n\nThe Sept. 10 preview listed Winchester (Oct. 16), Amesbury (Oct. 30), Stoneham (Nov. 6) and Danvers (Nov. 20) as scheduled games. The Sept. 11 report also announced dates against Gloucester (Oct. 2) and Hyannis (Nov. 13). These are planned dates, not independently confirmed game dates.\n\nSept. 25 at Gloucester: Rice’s team lost 33–0 in its opener. The Sept. 27 report praised the veteran line despite Gloucester having a weight advantage of about ten pounds per player. Quarterback Walter Gautreau, captain of the 1925 eleven, was the only experienced returning back and played almost the whole game. Capt. John Leahy lined up at tackle. The opening lineup included Kidder, Anderson, Swenson, Delaney, Wishnewski, Rhodes, Nelson, Rossetti, Popp, Murray and Randall.\n\nOct. 9 vs. Salem Trade at Stackpole Field: Saugus won 14–6. Walter Gautreau scored both touchdowns and drop-kicked both extra points. Capt. John Leahy recovered a fumble to set up the opening drive, and Gautreau scored his second touchdown on an approximately 20-yard run in the third quarter. Rice experimented with moving center Wishnewski to fullback. The game report listed Kidder, Leahy, Rhodes, Swenson, Delaney, Anderson, Randall, Gautreau, Popp, Rossetti, Murray and Wishnewski in the Saugus lineup. Former coach William P. Bangs attended the game.",
-      "scheduleNote": "The newspaper season scorecard lists seven results, but direct game reports establish the Sept. 25 Gloucester loss (33–0) and Oct. 9 Salem Trade win (14–6). Those reported results replace the scorecard's differing scores without changing the 2–4–1 record. Remaining exact game dates are unverified.",
-      "seasonSources": [
-        {
-          "label": "Contributed newspaper clipping · “Saugus High Team’s Record For Season” · seven-game scorecard"
+          "status": "Daily Evening Item, Nov. 22, 1926 · Saturday game report"
         },
         {
-          "label": "Contributed newspaper clipping · “Saugus High Won From Bangs’ Hyannis Eleven”"
+          "date": "Nov. 25",
+          "opponent": "at Methuen (Thanksgiving)",
+          "result": "L 0–13",
+          "status": "Daily Evening Item, Nov. 26, 1926, p. 11 · Thanksgiving game report"
+        }
+      ],
+      "seasonNote": "Albion Rice’s first Saugus football team finished 2–5–1 in eight documented games. The Nov. 24 Daily Evening Item scorecard reported 2–4–1 before Thanksgiving; the Nov. 26 report establishes a final 13–0 loss at Methuen. Contemporary game reports supersede three differing scores in the previously transcribed scorecard: Gloucester 33–0, Salem Trade 14–6 and Winchester 22–0. The seven pre-Thanksgiving outcomes remain unchanged.\n\nSeptember 1926 appointment coverage identifies Albion R. Rice of Lubec, Maine, as successor to William P. Bangs, with responsibility for mathematics instruction, physical education and coaching football and baseball at Saugus High. Rice had graduated from Bates in 1920, won the Maine intercollegiate pole vault title in 1919, and coached state championship basketball at Portsmouth, New Hampshire, in 1924–1925. The Sept. 10 and 11 preseason reports expected captain John Leahy, former captain Walter Gautreau, Arthur Nelson, Charles Swenson, Kenneth Belliveau, Laurence Bradford, Byron Kenerson, Harvey Poole, Paul Murray and center Ralph Hutchins to return. A September 11 report also identifies Forrest Rhodes, Frank Parks, Harold Swenson and James Delaney as line candidates. No actual season participation or starting role is inferred from preseason listings.\n\nThe Sept. 10 preview listed Winchester (Oct. 16), Amesbury (Oct. 30), Stoneham (Nov. 6) and Danvers (Nov. 20) as scheduled games. The Sept. 11 report also announced dates against Gloucester (Oct. 2) and Hyannis (Nov. 13). The later game reports confirm all but the actual Amesbury date; Gloucester was played Sept. 25 rather than the scheduled Oct. 2.\n\nSept. 25 at Gloucester: Rice’s team lost 33–0 in its opener. The Sept. 27 report praised the veteran line despite Gloucester having a weight advantage of about ten pounds per player. Quarterback Walter Gautreau, captain of the 1925 eleven, was the only experienced returning back and played almost the whole game. Capt. John Leahy lined up at tackle. The opening lineup included Kidder, Anderson, Swenson, Delaney, Wishnewski, Rhodes, Nelson, Rossetti, Popp, Murray and Randall.\n\nOct. 9 vs. Salem Trade at Stackpole Field: Saugus won 14–6. Walter Gautreau scored both touchdowns and drop-kicked both extra points. Capt. John Leahy recovered a fumble to set up the opening drive, and Gautreau scored his second touchdown on an approximately 20-yard run in the third quarter. Rice experimented with moving center Wishnewski to fullback. The game report listed Kidder, Leahy, Rhodes, Swenson, Delaney, Anderson, Randall, Gautreau, Popp, Rossetti, Murray and Wishnewski in the Saugus lineup. Former coach William P. Bangs attended the game.\n\nOct. 16 vs. Winchester at Stackpole Field: Saugus lost 22–0. Winchester scored three touchdowns and two extra points, and Saugus conceded a safety. The Oct. 18 report described Winchester as lighter but faster.\n\nOn Oct. 21, the Item reported that Rice’s roster had dwindled to just 15 boys, several injured, making full-team practice scrimmages impossible. Former captain Walter Gautreau was sidelined with a knee injury, and Forrest Rhodes was also hurt. Rice, principal Robert Ross Webber and faculty manager Vernon W. Evans addressed a school assembly to encourage participation. Webber warned that six of the eleven regulars were due to graduate and that football might be discontinued the following year unless more boys turned out. The Fall River Globe reported the same predicament on Oct. 22, noting Rice's plan to recruit additional players. Football was not disbanded.\n\nNov. 6 vs. Stoneham at Stackpole Field: Saugus tied 6–6. The Nov. 9 report said four starters would be unavailable for the rest of the season because of academic eligibility, including Gautreau. Despite the setbacks, Rice prepared for the game against his predecessor’s Hyannis team.\n\nNov. 13 vs. Hyannis at Stackpole Field: Saugus shut out former coach William P. Bangs’s heavier team, 12–0. Captain John Leahy threw a 40-yard touchdown pass to Nelson in the second quarter and ran for the other score in the third after a series of gains by Leahy and Wishnewski. The Warriors played without substitutions, and two players made their first appearances. The Nov. 15 Daily Evening Item praised their teamwork and execution.\n\nNov. 20 at Danvers: Saugus lost 6–0 when Hawkes scored in the last 42 seconds after catching a pass from Captain Milligan. Rossetti was injured and replaced by McDonald; the Nov. 22 report described this as Rice’s first substitution in three games.\n\nNov. 25 at Methuen (Thanksgiving): A proposed home game against Beverly Trade was canceled after school officials learned that its prospective team might include players without academic standing at the school. Rice and Webber agreed with faculty manager Evans, who arranged an actual high school opponent at Methuen. Saugus lost 13–0 in the morning game. Methuen scored twice in the first quarter; the two teams did not score again. Rossetti was injured and Captain Leahy replaced him at quarterback. The Nov. 26 report described the result as Saugus’s first Thanksgiving defeat in twelve years; this is the newspaper’s retrospective claim, not proof of every intervening holiday result.",
+      "scheduleNote": "Eight games are documented, including the Nov. 25 Thanksgiving finale at Methuen, which is absent from the Nov. 24 pre-holiday scorecard. Saugus finished 2–5–1. Direct game reports resolve the Gloucester, Salem Trade and Winchester scores; Amesbury’s Oct. 30 date remains a schedule date rather than an independently verified game date. Beverly Trade was canceled, not an additional game.",
+      "seasonSources": [
+        {
+          "label": "Daily Evening Item, November 24, 1926, “Saugus High Team’s Record For Season” · pre-Thanksgiving scorecard"
+        },
+        {
+          "label": "Daily Evening Item, November 15, 1926, “Saugus High Won From Bangs’ Hyannis Eleven.”"
         },
         {
           "label": "Daily Evening Item, September 9, 1926, “New Deal For North Shore Grid Outfits”; September 10, 1926, “Saugus To Have Teacher Coach In All Sports”; September 11, 1926, “Saugus To Have Strong Eleven Coming Season.”"
         },
         {
           "label": "Daily Evening Item, September 25, 1926, “Saugus High At Gloucester”; September 27, 1926, “Saugus High Line Offers Hope For Success”; October 11, 1926, “Saugus Whips Salem Trade On Home Gridiron.”"
+        },
+        {
+          "label": "Daily Evening Item, October 18, 1926, “Winchester Is Easy Winner Over Saugus”; October 21, 1926, “Saugus High Football Team May Be Disbanded Due To Lack Of Interest.”"
+        },
+        {
+          "label": "Fall River Globe, October 22, 1926, “Saugus Coach To Draft Players.”"
+        },
+        {
+          "label": "Daily Evening Item, November 9, 1926, “Saugus Loses Four Stars On Eve Of The Big Game”; November 22, 1926, “Saugus Lost To Danvers In Final Seconds.”"
+        },
+        {
+          "label": "Daily Evening Item, November 24, 1926, p. 5, “Saugus To Battle Methuen In Holiday Grid Game”; November 26, 1926, p. 11, “Saugus Lost To Methuen In Turkey Day Game, 13–0.”"
         }
       ]
     },
@@ -12084,7 +12102,7 @@
     "Fred Beresford, William Bangs and Albion Rice · 1920–1934",
     "Fred Beresford took over in 1920. His first team, captained by Tim Bannon, shut out Danvers, Belmont and Manchester. Two years later captain Edward “Googie” Amery and fullback Franklin “Ooze” Pike led a team the Daily Evening Item put at an average of 142 pounds. In a scoreless game against Wellesley, Amery ran 95 yards with about a minute left and Pike took the ball over for a 6–0 win. The Warriors shut out Somersworth 32–0 and beat Danvers 24–6 on Thanksgiving. Nearly 2,000 saw them close the season with a 20–9 win over Woburn at Stackpole Field after Woburn had cut a 13-point deficit to four.",
     "Championship spotlight — 1922: The Warriors finished 9–0–2, the first unbeaten Saugus High football team. One tie came against Coburn Classical Institute of Maine before a reported 7,000 at Stackpole Field. No opponent accepted a postseason challenge. The 1942 Tontoquonian later credited the team with a Class C title, a distinction that contemporary records have yet to confirm.",
-    "William Bangs succeeded Beresford in 1923. His final team went 6–6 in 1925 with players including Ernest Belliveau, Homer McNutt and Wally Gautreau. Albion Rice took over in 1926; the contemporary 1927 season scorecard supports a provisional 5–5 record (the later yearbook reports seven wins in eleven games). Beresford returned for the 1928 season, and Rice resumed coaching in 1929. Rice’s 1931 team, captained by George Riley, went 7–2 in the season register. At Stackpole Field, Harry Gates scored four touchdowns in a 52–0 win over Hamilton, and fullback Edward Oljey finished long drives with touchdowns in each of the first three quarters of an 18–7 Thanksgiving win over Mission High.",
+    "William Bangs succeeded Beresford in 1923. His final team went 6–6 in 1925 with players including Ernest Belliveau, Homer McNutt and Wally Gautreau. Albion Rice took over in 1926. With just fifteen players available by October, the school considered dropping football the following year. Rice’s Warriors nevertheless beat former coach Bangs’s Hyannis team 12–0 and finished 2–5–1 after a Thanksgiving loss at Methuen; the contemporary 1927 season scorecard supports a provisional 5–5 record (the later yearbook reports seven wins in eleven games). Beresford returned for the 1928 season, and Rice resumed coaching in 1929. Rice’s 1931 team, captained by George Riley, went 7–2 in the season register. At Stackpole Field, Harry Gates scored four touchdowns in a 52–0 win over Hamilton, and fullback Edward Oljey finished long drives with touchdowns in each of the first three quarters of an 18–7 Thanksgiving win over Mission High.",
     "Jack Leahy and Charles “Buzz” Harvey · 1935–1940",
     "Former Saugus captain John “Jack” Leahy took over in 1935. His first team went 7–3, with a one-point win over Stoneham and back-to-back shutouts of Amesbury and Swampscott. It closed by beating Danvers 18–12 on Thanksgiving. The following year’s Tontoquonian called it the school’s best team since 1922, and end Gerard Brazis received votes for the All-Eastern State eleven. The Sachems nickname took hold during Leahy’s tenure.",
     "Charles “Buzz” Harvey arrived in 1937 after coaching Northbridge to a title the previous fall. Captain Jim Fauci led a team that beat Marblehead for the first time, 13–6, and knocked unbeaten Gloucester out of the Class C race with a 13–7 win. Saugus opened 5–0 with three shutouts and finished 7–2–1. The Boston Globe gave center Russell “Russ” Collamore and backs George “Bud” McKay and Wendell Brooks All-Scholastic honorable mention. Previewing Harvey’s return to Lynn with New Hampshire champion Nashua in 1947, the Daily Evening Item credited him with raising Saugus’s football profile and developing Ed Shipulski and John “Iron Mike” Harrington.",

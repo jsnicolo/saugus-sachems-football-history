@@ -29811,6 +29811,192 @@
           "note": "Intercepted a Revere pass and returned it to the Revere 45, setting up Saugus’s second touchdown."
         }
       }
+    },
+    {
+      "category": "Rushing",
+      "year": 1926,
+      "name": "Walter Gautreau",
+      "schoolClass": "",
+      "values": {
+        "Rushing Touchdowns": 2
+      },
+      "statSources": {
+        "Rushing Touchdowns": {
+          "partial": true,
+          "clipping": "Daily Evening Item, Oct. 11, 1926, “Saugus Whips Salem Trade On Home Gridiron”",
+          "note": "Scored twice against Salem Trade; the second run was described as about 20 yards, not a precise yardage total."
+        }
+      }
+    },
+    {
+      "category": "Kicking",
+      "year": 1926,
+      "name": "Walter Gautreau",
+      "schoolClass": "",
+      "values": {
+        "Extra Points": 2
+      },
+      "statSources": {
+        "Extra Points": {
+          "partial": true,
+          "clipping": "Daily Evening Item, Oct. 11, 1926, “Saugus Whips Salem Trade On Home Gridiron”",
+          "note": "Drop-kicked both extra points against Salem Trade."
+        }
+      }
+    },
+    {
+      "category": "Scoring",
+      "year": 1926,
+      "name": "Walter Gautreau",
+      "schoolClass": "",
+      "values": {
+        "Total Touchdowns": 2,
+        "Points": 14
+      },
+      "statSources": {
+        "Total Touchdowns": {
+          "partial": true,
+          "clipping": "Daily Evening Item, Oct. 11, 1926, “Saugus Whips Salem Trade On Home Gridiron”",
+          "note": "Two rushing touchdowns and two extra points against Salem Trade."
+        },
+        "Points": {
+          "partial": true,
+          "clipping": "Daily Evening Item, Oct. 11, 1926, “Saugus Whips Salem Trade On Home Gridiron”",
+          "note": "Two rushing touchdowns and two extra points against Salem Trade."
+        }
+      }
+    },
+    {
+      "category": "Passing",
+      "year": 1926,
+      "name": "John Leahy",
+      "schoolClass": "Jr.",
+      "values": {
+        "Passing Yards": 40,
+        "Completions": 1,
+        "Passing Touchdowns": 1
+      },
+      "statSources": {
+        "Passing Yards": {
+          "partial": true,
+          "clipping": "Daily Evening Item, Nov. 15, 1926, “Saugus High Won From Bangs’ Hyannis Eleven”",
+          "note": "A 40-yard touchdown pass to Nelson against Hyannis."
+        },
+        "Completions": {
+          "partial": true,
+          "clipping": "Daily Evening Item, Nov. 15, 1926, “Saugus High Won From Bangs’ Hyannis Eleven”",
+          "note": "A 40-yard touchdown pass to Nelson against Hyannis."
+        },
+        "Passing Touchdowns": {
+          "partial": true,
+          "clipping": "Daily Evening Item, Nov. 15, 1926, “Saugus High Won From Bangs’ Hyannis Eleven”",
+          "note": "A 40-yard touchdown pass to Nelson against Hyannis."
+        }
+      }
+    },
+    {
+      "category": "Rushing",
+      "year": 1926,
+      "name": "John Leahy",
+      "schoolClass": "Jr.",
+      "values": {
+        "Rushing Touchdowns": 1
+      },
+      "statSources": {
+        "Rushing Touchdowns": {
+          "partial": true,
+          "clipping": "Daily Evening Item, Nov. 15, 1926, “Saugus High Won From Bangs’ Hyannis Eleven”",
+          "note": "Ran for the second touchdown against Hyannis."
+        }
+      }
+    },
+    {
+      "category": "Scoring",
+      "year": 1926,
+      "name": "John Leahy",
+      "schoolClass": "Jr.",
+      "values": {
+        "Total Touchdowns": 1,
+        "Points": 6
+      },
+      "statSources": {
+        "Total Touchdowns": {
+          "partial": true,
+          "clipping": "Daily Evening Item, Nov. 15, 1926, “Saugus High Won From Bangs’ Hyannis Eleven”",
+          "note": "Scored a rushing touchdown against Hyannis."
+        },
+        "Points": {
+          "partial": true,
+          "clipping": "Daily Evening Item, Nov. 15, 1926, “Saugus High Won From Bangs’ Hyannis Eleven”",
+          "note": "Scored a rushing touchdown against Hyannis."
+        }
+      }
+    },
+    {
+      "category": "Defensive",
+      "year": 1926,
+      "name": "John Leahy",
+      "schoolClass": "Jr.",
+      "values": {
+        "Fumble Recoveries": 1
+      },
+      "statSources": {
+        "Fumble Recoveries": {
+          "partial": true,
+          "clipping": "Daily Evening Item, Oct. 11, 1926, “Saugus Whips Salem Trade On Home Gridiron”",
+          "note": "Recovered a Salem Trade fumble, setting up Saugus’s opening touchdown."
+        }
+      }
+    },
+    {
+      "category": "Receiving",
+      "year": 1926,
+      "name": "Arthur Nelson",
+      "schoolClass": "",
+      "values": {
+        "Receiving Yards": 40,
+        "Receptions": 1,
+        "Receiving Touchdowns": 1
+      },
+      "statSources": {
+        "Receiving Yards": {
+          "partial": true,
+          "clipping": "Daily Evening Item, Nov. 15, 1926, “Saugus High Won From Bangs’ Hyannis Eleven”",
+          "note": "Caught Leahy’s 40-yard touchdown pass; game report gives surname Nelson, and preseason article identifies Arthur Nelson."
+        },
+        "Receptions": {
+          "partial": true,
+          "clipping": "Daily Evening Item, Nov. 15, 1926, “Saugus High Won From Bangs’ Hyannis Eleven”",
+          "note": "Caught Leahy’s 40-yard touchdown pass; game report gives surname Nelson, and preseason article identifies Arthur Nelson."
+        },
+        "Receiving Touchdowns": {
+          "partial": true,
+          "clipping": "Daily Evening Item, Nov. 15, 1926, “Saugus High Won From Bangs’ Hyannis Eleven”",
+          "note": "Caught Leahy’s 40-yard touchdown pass; game report gives surname Nelson, and preseason article identifies Arthur Nelson."
+        }
+      }
+    },
+    {
+      "category": "Scoring",
+      "year": 1926,
+      "name": "Arthur Nelson",
+      "schoolClass": "",
+      "values": {
+        "Total Touchdowns": 1,
+        "Points": 6
+      },
+      "statSources": {
+        "Total Touchdowns": {
+          "partial": true,
+          "clipping": "Daily Evening Item, Nov. 15, 1926, “Saugus High Won From Bangs’ Hyannis Eleven”",
+          "note": "Caught a touchdown against Hyannis."
+        },
+        "Points": {
+          "partial": true,
+          "clipping": "Daily Evening Item, Nov. 15, 1926, “Saugus High Won From Bangs’ Hyannis Eleven”",
+          "note": "Caught a touchdown against Hyannis."
+        }
+      }
     }
   ],
   "hallOfFame": {

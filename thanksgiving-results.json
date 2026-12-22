@@ -145,12 +145,18 @@
   },
   {
     "year": 1926,
-    "opponent": "Unknown",
-    "result": "—",
-    "status": "Unresolved",
-    "note": "No Thanksgiving opponent/result established in this review.",
-    "sourceFile": "",
-    "sourceUrl": ""
+    "opponent": "Methuen",
+    "result": "L 0–13",
+    "status": "Confirmed contemporary newspaper game report",
+    "note": "Played at Methuen on November 25, 1926. A proposed home game against Beverly Trade was canceled because school officials questioned the eligibility of that school's prospective players; faculty manager Vernon W. Evans arranged the Methuen game. The November 26 Item reported that Saugus lost 13–0, its first Thanksgiving defeat in twelve years according to that newspaper. Saugus's full documented season record was 2–5–1.",
+    "sources": [
+      {
+        "label": "Daily Evening Item, Nov. 24, 1926, p. 5, “Saugus To Battle Methuen In Holiday Grid Game”"
+      },
+      {
+        "label": "Daily Evening Item, Nov. 26, 1926, p. 11, “Saugus Lost To Methuen In Turkey Day Game, 13–0”"
+      }
+    ]
   },
   {
     "year": 1927,

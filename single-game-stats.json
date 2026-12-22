@@ -240,6 +240,39 @@
     ]
   },
   {
+    "season": 1926,
+    "opponent": "Hyannis",
+    "performances": [
+      {
+        "player": "John Leahy",
+        "stats": {
+          "passingYards": 40,
+          "completions": 1,
+          "passingTouchdowns": 1,
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Daily Evening Item, Nov. 15, 1926, “Saugus High Won From Bangs’ Hyannis Eleven”"
+        },
+        "note": "Documented 40-yard touchdown pass to Nelson and rushing touchdown in the 12–0 win; partial game totals."
+      },
+      {
+        "player": "Arthur Nelson",
+        "stats": {
+          "receivingYards": 40,
+          "receptions": 1,
+          "receivingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Daily Evening Item, Nov. 15, 1926, “Saugus High Won From Bangs’ Hyannis Eleven”"
+        },
+        "note": "The game report gives the surname Nelson; the preseason roster identifies Arthur Nelson. Partial game totals."
+      }
+    ]
+  },
+  {
     "season": 1931,
     "opponent": "Hamilton",
     "performances": [
