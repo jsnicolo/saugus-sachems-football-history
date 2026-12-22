@@ -54,6 +54,23 @@
   },
   {
     "season": 1915,
+    "opponent": "Winchester (Oct. 12)",
+    "performances": [
+      {
+        "player": "Tom Smith",
+        "stats": {
+          "points": 12,
+          "rushingTouchdowns": 2
+        },
+        "source": {
+          "label": "Daily Evening Item, Oct. 13, 1915, “Saugus Defeats Winchester by 13 to 6 Score”"
+        },
+        "note": "Smith scored twice after Michael Garofano’s line plunges set up the scores."
+      }
+    ]
+  },
+  {
+    "season": 1915,
     "opponent": "Dedham",
     "performances": [
       {
