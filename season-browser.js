@@ -32,7 +32,11 @@
     content.replaceChildren();
     const list = document.createElement("dl");
     list.className = "season-summary-list";
-    ["Overall W–L–T", "Conference W–L–T / standing", "Head coach", "Championship / distinction", "Record source"].forEach((label,i) => {
+    const baseballLayout=row.closest("[data-season-layout='baseball']");
+    const labels=baseballLayout
+      ? ["Overall W–L–T", "Head coach", "Championship", "Notes", "Record source"]
+      : ["Overall W–L–T", "Conference W–L–T / standing", "Head coach", "Championship / distinction", "Record source"];
+    labels.forEach((label,i) => {
       const div=document.createElement("div"),dt=document.createElement("dt"),dd=document.createElement("dd");
       dt.textContent=label;
       dd.textContent=i===4 ? row.dataset.seasonSource || "See season notes" : cells[i+1].textContent.trim();
