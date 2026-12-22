@@ -212,6 +212,34 @@
     ]
   },
   {
+    "season": 1926,
+    "opponent": "Salem Trade",
+    "performances": [
+      {
+        "player": "Walter Gautreau",
+        "stats": {
+          "rushingTouchdowns": 2,
+          "extraPoints": 2,
+          "points": 14
+        },
+        "source": {
+          "label": "Daily Evening Item, Oct. 11, 1926, “Saugus Whips Salem Trade On Home Gridiron”"
+        },
+        "note": "Two rushing touchdowns and two drop-kicked extra points in a 14–6 win at Stackpole Field on Oct. 9."
+      },
+      {
+        "player": "John Leahy",
+        "stats": {
+          "fumbleRecoveries": 1
+        },
+        "source": {
+          "label": "Daily Evening Item, Oct. 11, 1926"
+        },
+        "note": "Recovered a fumble before the opening Saugus scoring drive."
+      }
+    ]
+  },
+  {
     "season": 1931,
     "opponent": "Hamilton",
     "performances": [

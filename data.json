@@ -1538,22 +1538,22 @@
       "record": "2 - 4 - 1",
       "league": "North Shore League",
       "title": null,
-      "players": "Forrest Rhodes, Jack Leahy, Wally Guatreau, and John H. Pike",
+      "players": "Forrest Rhodes, Jack Leahy, Walter “Wally” Gautreau, and John H. Pike",
       "awards": null,
       "nickname": "Warriors",
       "sourceRow": 19,
       "games": [
         {
-          "date": "—",
+          "date": "Sept. 25",
           "opponent": "Gloucester",
-          "result": "L 0–23",
-          "status": "Contemporary newspaper season scorecard"
+          "result": "L 0–33",
+          "status": "Daily Evening Item, Sept. 25 and 27, 1926; later recap gives 23–0"
         },
         {
-          "date": "—",
+          "date": "Oct. 9",
           "opponent": "Salem Trade",
-          "result": "W 28–0",
-          "status": "Contemporary newspaper season scorecard"
+          "result": "W 14–6",
+          "status": "Daily Evening Item, Oct. 11, 1926; later recap gives 28–0"
         },
         {
           "date": "—",
@@ -1586,8 +1586,8 @@
           "status": "Contemporary newspaper season scorecard"
         }
       ],
-      "seasonNote": "In Albion Rice’s first season as Saugus head coach, the Warriors went 2–4–1. They shut out Salem Trade 28–0 and Hyannis 12–0 and tied Stoneham 6–6.\n\nSaugus shut out former coach Bill Bangs’s Hyannis team 12–0 at Stackpole’s Field. Captain John Leahy threw a 40-yard touchdown pass to Nelson in the second quarter and ran for the other score in the third. The report says Saugus played all 48 minutes without a substitution, with two players appearing in their first game.\n\nSeptember 1926 appointment coverage identifies Albion R. Rice of Lubec, Maine, as successor to William P. Bangs, with responsibility for mathematics instruction, physical education and coaching football and baseball at Saugus High. Rice had graduated from Bates in 1920, won the Maine intercollegiate pole vault title in 1919, and coached state championship basketball at Portsmouth, New Hampshire, in 1924–1925. The Sept. 10 and 11 preseason reports expected captain John Leahy, former captain Walter Gautreau, Arthur Nelson, Charles Swenson, Kenneth Belliveau, Laurence Bradford, Byron Kenerson, Harvey Poole, Paul Murray and center Ralph Hutchins to return. A September 11 report also identifies Forrest Rhodes, Frank Parks, Harold Swenson and James Delaney as line candidates. No actual season participation or starting role is inferred from preseason listings.\n\nThe Sept. 10 preview listed Winchester (Oct. 16), Amesbury (Oct. 30), Stoneham (Nov. 6) and Danvers (Nov. 20) as scheduled games. The Sept. 11 report also announced dates against Gloucester (Oct. 2) and Hyannis (Nov. 13). These are planned dates, not independently confirmed game dates.",
-      "scheduleNote": "The newspaper scorecard lists all seven results. Exact game dates are unverified.",
+      "seasonNote": "In Albion Rice’s first season as Saugus head coach, the Warriors went 2–4–1. They defeated Salem Trade 14–6 and shut out Hyannis 12–0, and tied Stoneham 6–6. Contemporary game reports differ from the later seven-game scorecard on two scores: Gloucester 33–0 rather than 23–0 and Salem Trade 14–6 rather than 28–0. The win-loss-tie record is unchanged.\n\nSaugus shut out former coach Bill Bangs’s Hyannis team 12–0 at Stackpole’s Field. Captain John Leahy threw a 40-yard touchdown pass to Nelson in the second quarter and ran for the other score in the third. The report says Saugus played all 48 minutes without a substitution, with two players appearing in their first game.\n\nSeptember 1926 appointment coverage identifies Albion R. Rice of Lubec, Maine, as successor to William P. Bangs, with responsibility for mathematics instruction, physical education and coaching football and baseball at Saugus High. Rice had graduated from Bates in 1920, won the Maine intercollegiate pole vault title in 1919, and coached state championship basketball at Portsmouth, New Hampshire, in 1924–1925. The Sept. 10 and 11 preseason reports expected captain John Leahy, former captain Walter Gautreau, Arthur Nelson, Charles Swenson, Kenneth Belliveau, Laurence Bradford, Byron Kenerson, Harvey Poole, Paul Murray and center Ralph Hutchins to return. A September 11 report also identifies Forrest Rhodes, Frank Parks, Harold Swenson and James Delaney as line candidates. No actual season participation or starting role is inferred from preseason listings.\n\nThe Sept. 10 preview listed Winchester (Oct. 16), Amesbury (Oct. 30), Stoneham (Nov. 6) and Danvers (Nov. 20) as scheduled games. The Sept. 11 report also announced dates against Gloucester (Oct. 2) and Hyannis (Nov. 13). These are planned dates, not independently confirmed game dates.\n\nSept. 25 at Gloucester: Rice’s team lost 33–0 in its opener. The Sept. 27 report praised the veteran line despite Gloucester having a weight advantage of about ten pounds per player. Quarterback Walter Gautreau, captain of the 1925 eleven, was the only experienced returning back and played almost the whole game. Capt. John Leahy lined up at tackle. The opening lineup included Kidder, Anderson, Swenson, Delaney, Wishnewski, Rhodes, Nelson, Rossetti, Popp, Murray and Randall.\n\nOct. 9 vs. Salem Trade at Stackpole Field: Saugus won 14–6. Walter Gautreau scored both touchdowns and drop-kicked both extra points. Capt. John Leahy recovered a fumble to set up the opening drive, and Gautreau scored his second touchdown on an approximately 20-yard run in the third quarter. Rice experimented with moving center Wishnewski to fullback. The game report listed Kidder, Leahy, Rhodes, Swenson, Delaney, Anderson, Randall, Gautreau, Popp, Rossetti, Murray and Wishnewski in the Saugus lineup. Former coach William P. Bangs attended the game.",
+      "scheduleNote": "The newspaper season scorecard lists seven results, but direct game reports establish the Sept. 25 Gloucester loss (33–0) and Oct. 9 Salem Trade win (14–6). Those reported results replace the scorecard's differing scores without changing the 2–4–1 record. Remaining exact game dates are unverified.",
       "seasonSources": [
         {
           "label": "Contributed newspaper clipping · “Saugus High Team’s Record For Season” · seven-game scorecard"
@@ -1597,6 +1597,9 @@
         },
         {
           "label": "Daily Evening Item, September 9, 1926, “New Deal For North Shore Grid Outfits”; September 10, 1926, “Saugus To Have Teacher Coach In All Sports”; September 11, 1926, “Saugus To Have Strong Eleven Coming Season.”"
+        },
+        {
+          "label": "Daily Evening Item, September 25, 1926, “Saugus High At Gloucester”; September 27, 1926, “Saugus High Line Offers Hope For Success”; October 11, 1926, “Saugus Whips Salem Trade On Home Gridiron.”"
         }
       ]
     },
