@@ -2151,10 +2151,10 @@
     {
       "year": 1933,
       "coach": "Albion Rice",
-      "record": "2 - 6 - 2",
+      "record": "3 - 6 - 2 (partial)",
       "league": "Northeastern Conference",
       "title": null,
-      "players": "Vincent Pendleton, Dizzy Pierce, Colman “Red” Doherty (captain, RG)",
+      "players": "Vincent Pendleton, Dizzy Pierce (FB), Colman “Red” Doherty (captain, RG), McNutt (RE), Riley (RT), Collamore (C), Popkowski (LG), Maxwell (LT), Fiske (LE), McGregor (RHB), Daniels (QB), Pendleton (LHB)",
       "awards": "Colman “Red” Doherty — Boston Globe All-Scholastic second team, right guard (1933).",
       "nickname": "Eagles",
       "sourceRow": 28,
@@ -2183,8 +2183,8 @@
         {
           "date": "—",
           "opponent": "Angel Guardian",
-          "result": "L 6–19",
-          "status": "Played",
+          "result": "L 12–19",
+          "status": "Daily Evening Item, Nov. 29, 1933, reports 12–19; Boston Globe preview reports 6–19.",
           "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/1933-globe-thanksgiving-preview.webp"
         },
         {
@@ -2203,6 +2203,12 @@
         },
         {
           "date": "—",
+          "opponent": "Mission High",
+          "result": "W 13–0",
+          "status": "Daily Evening Item, Nov. 29, 1933; omitted from the Boston Globe preview."
+        },
+        {
+          "date": "—",
           "opponent": "Swampscott",
           "result": "L 2–6",
           "status": "Played",
@@ -2216,10 +2222,10 @@
           "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/1933-globe-thanksgiving-preview.webp"
         },
         {
-          "date": "—",
+          "date": "1933-11-25",
           "opponent": "St. John's",
           "result": "W 31–0",
-          "status": "Played",
+          "status": "Daily Evening Item, Nov. 29, 1933, reports the win the preceding Saturday; second string played much of the game.",
           "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/1933-globe-thanksgiving-preview.webp"
         },
         {
@@ -2230,7 +2236,7 @@
           "sourceUrl": "https://jsnicolo.github.io/saugus-sachems-football-history/photos/thanksgiving-IMG_3294.webp"
         }
       ],
-      "scheduleNote": "Season-to-date results transcribed from the Boston Globe preview; dates are not printed. Thanksgiving result comes from the existing separately cited source.",
+      "scheduleNote": "Partial schedule reconciled from the Boston Globe and Daily Evening Item Thanksgiving previews. The Item adds Mission (13–0) and gives a different Saugus score against Angel Guardian. The 0–0 Thanksgiving result is separately documented. The game dates are unprinted except St. John's and Thanksgiving; see source notes.",
       "seasonSources": [
         {
           "label": "Retrospective Thanksgiving newspaper results table · 0–0 tie with Danvers",
@@ -2250,9 +2256,16 @@
         },
         {
           "label": "Contemporary newspaper · “Doherty Heads Saugus High” · 1932 lettermen and election of the 1933 captain"
+        },
+        {
+          "label": "Daily Evening Item, November 29, 1933, p. 12, Paul A. Haley, “Saugus Will Enter Annual Gridiron Battle With Danvers On Even Terms.”"
+        },
+        {
+          "label": "Daily Evening Item, November 29, 1933, p. 12 · Saugus Thanksgiving lineup photograph and season-to-date results",
+          "url": "photos/1933-thanksgiving-team.webp"
         }
       ],
-      "seasonNote": "Boston Globe Thanksgiving preview: season-to-date results (Saugus score first): Winchester 0–6; Lynn English 0–12; Gloucester 6–0; Angel Guardian 6–19; Newburyport 13–13; Amesbury 6–25; Swampscott 2–6; Marblehead 2–33; St. John's 31–0. Saugus closed the season at home against Danvers on Thanksgiving, November 30. A retrospective newspaper results table records a 0–0 tie, leaving Saugus at 2–6–2. The Boston Globe’s Thanksgiving preview confirms the matchup and home site.\n\nSeason scoring totals (from the 10 listed games): Saugus scored 66 points and allowed 114.\n\nSaugus back Vincent Pendleton received one vote in the Boston Globe’s 1933 consensus All-Scholastic balloting.\n\nColman “Red” Doherty was elected captain by the 1932 lettermen. He played right guard and earned Boston Globe second-team All-Scholastic honors in 1933.",
+      "seasonNote": "Saugus opened with losses to Winchester (0–6) and Lynn English (0–12), then defeated Gloucester 6–0. The November 29 Daily Evening Item reports a 12–19 loss to Angel Guardian (the Boston Globe preview gives 6–19), a 13–13 tie with Newburyport, and a 13–0 victory over Mission High. The Item score table also lists a 6–25 loss to Amesbury, a 2–6 loss to Swampscott, a 2–33 loss to Marblehead and a 31–0 win over St. John’s of Danvers on November 25, when Saugus’s second string played much of the game. Saugus finished with a separately documented 0–0 home Thanksgiving tie against Danvers on November 30.\n\nThe two previews differ: the Globe lists nine pre-Thanksgiving games and omits Mission; its results plus Thanksgiving tally 2–6–2, with 66 Saugus points and 114 allowed. The Item lists the additional Mission win and the higher Angel Guardian score. Combining the reported school-game results and the Thanksgiving tie yields 3–6–2 (partial) and 85 points scored, 114 allowed using the Item’s Angel Guardian score (79 scored using the Globe score). The Item's printed total and wins/losses heading do not reconcile with its game list; these figures are sums of documented scores, not a verified final season total.\n\nThe November 29 Item preview identifies the Saugus players pictured (front row, left to right): McNutt (RE), Riley (RT), captain Red Doherty (RG), Collamore (C), Popkowski (LG), Maxwell (LT), Fiske (LE); back row: McGregor (RHB), Daniels (QB), Pendleton (LHB), Pierce (FB). A new annual Thanksgiving arrangement called for the rivalry to alternate home sites. The preview expected a close contest and more than 3,000 fans; this is a prediction, not actual attendance.\n\nSaugus back Vincent Pendleton received one vote in the Boston Globe’s 1933 consensus All-Scholastic balloting.\n\nColman “Red” Doherty was elected captain by the 1932 lettermen. He played right guard and earned Boston Globe second-team All-Scholastic honors in 1933.",
       "captainSource": "Contributor-supplied 1933 clipping, “Capt Doherty Star in Defeat,” identifies Capt. “Red” Doherty at right guard. Source-only image: 2389D0BE-E98B-4B2C-BD4F-DC3ED1B7B569.png; supplied November 7, 2026."
     },
     {
