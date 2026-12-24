@@ -31225,6 +31225,94 @@
         "sourceLabel": "Advocate News · 2026 induction class",
         "note": "The November 2026 school announcement published by Advocate News identifies Mike Nicolo and documents his Saugus football honors.",
         "footballEvidence": "2003 Item All-Star clipping; existing football alumni profile."
+      },
+      {
+        "name": "Robert Burns",
+        "nameAsListed": "Robert Burns",
+        "role": "Player",
+        "graduationYear": null,
+        "inductionYear": 1988,
+        "sourcePage": 2,
+        "footballEvidence": "Existing Hall of Fame biography and its source notes",
+        "footballSourceUrl": "hall-of-fame.html#hof-1988-robert-burns",
+        "note": "Roster lists 1966; contemporary football history identifies a likely Class of 1939 player. Graduation identity conflict remains unresolved."
+      },
+      {
+        "name": "Stan Krzywicki",
+        "nameAsListed": "Stan Krzywicki",
+        "role": "Player",
+        "graduationYear": 1939,
+        "inductionYear": 1991,
+        "sourcePage": 5,
+        "footballEvidence": "Existing Hall of Fame biography and its source notes",
+        "footballSourceUrl": "hall-of-fame.html#hof-1991-stan-krzywicki",
+        "note": ""
+      },
+      {
+        "name": "Ed Godett",
+        "nameAsListed": "Ed Godett",
+        "role": "Player",
+        "graduationYear": null,
+        "inductionYear": 1998,
+        "sourcePage": 12,
+        "footballEvidence": "Existing Hall of Fame biography and its source notes",
+        "footballSourceUrl": "hall-of-fame.html#hof-1998-ed-godett",
+        "note": "Roster lists 1948; induction coverage identifies 1943. Graduation year unresolved."
+      },
+      {
+        "name": "James Burns",
+        "nameAsListed": "James Burns",
+        "role": "Player",
+        "graduationYear": null,
+        "inductionYear": 1998,
+        "sourcePage": 12,
+        "footballEvidence": "Existing Hall of Fame biography and its source notes",
+        "footballSourceUrl": "hall-of-fame.html#hof-1998-james-burns",
+        "note": "Roster lists 1940; induction coverage may identify 1944. Graduation year remains unresolved."
+      },
+      {
+        "name": "Jim Marand",
+        "nameAsListed": "Jim Marand",
+        "role": "Player",
+        "graduationYear": null,
+        "inductionYear": 2001,
+        "sourcePage": 15,
+        "footballEvidence": "Existing Hall of Fame biography and its source notes",
+        "footballSourceUrl": "hall-of-fame.html#hof-2001-jim-marand",
+        "note": "Football archive uses Jim Marano and lists 1951; school induction roster lists Jim Marand, 1950."
+      },
+      {
+        "name": "Chris Milkulski",
+        "nameAsListed": "Chris Milkulski",
+        "role": "Player",
+        "graduationYear": 1991,
+        "inductionYear": 2003,
+        "sourcePage": 17,
+        "footballEvidence": "Existing Hall of Fame biography and its source notes",
+        "footballSourceUrl": "hall-of-fame.html#hof-2003-chris-milkulski",
+        "note": "Induction coverage spells the name Mikulski."
+      },
+      {
+        "name": "Jay LeBranti",
+        "nameAsListed": "Jay LeBranti",
+        "role": "Player",
+        "graduationYear": null,
+        "inductionYear": 2005,
+        "sourcePage": 19,
+        "footballEvidence": "Football memorable games: 1975 Saugus–Salem",
+        "footballSourceUrl": "hall-of-fame.html#hof-2005-jay-lebranti-verified",
+        "note": "Quarterback who threw the decisive 25-yard touchdown pass in the 1975 comeback at Salem."
+      },
+      {
+        "name": "Chris McBride",
+        "nameAsListed": "Chris McBride",
+        "role": "Player",
+        "graduationYear": 1998,
+        "inductionYear": 2009,
+        "sourcePage": 23,
+        "footballEvidence": "Football coaching and season archives",
+        "footballSourceUrl": "hall-of-fame.html#hof-2009-chris-mcbride-verified",
+        "note": "Caught the winning touchdown in Saugus’s 24–20 victory at Salem in 1997."
       }
     ],
     "note": "School inductees with a documented Saugus football role and a verified induction year."
