@@ -219,7 +219,7 @@ The MIAA [boys basketball history](https://www.miaa.net/boys-basketball-history)
 Contemporary Tontoquonian editions [1971](https://archive.org/stream/tontoquonian1971saug/tontoquonian1971saug_djvu.txt), [1972](https://archive.org/stream/tontoquonian1972saug/tontoquonian1972saug_djvu.txt), [1973](https://archive.org/stream/tontoquonian1973saug/tontoquonian1973saug_djvu.txt), [1975](https://archive.org/stream/tontoquonian1975saug/tontoquonian1975saug_djvu.txt), [1976](https://archive.org/stream/tontoquonian1976saug/tontoquonian1976saug_djvu.txt), [1995](https://archive.org/stream/tontoquonian1995saug/tontoquonian1995saug_djvu.txt), [2000](https://archive.org/stream/tontoquonian2000saug/tontoquonian2000saug_djvu.txt) supersede earlier provisional assignments. Girls basketball 1970–71 8–3; 1971–72 9–1 and corrected captains; 1975–76 15–3, state quarterfinal (not 1974–75); 1994–95 tournament under Tom Burns. Boys soccer fall 1975 14–4 and tied first NEC (not fall 1976); participation by 1972–73. Fall 1972 field hockey 6–1–2, second NEC. Girls tennis 1995 10–8, tournament qualification; girls soccer 1999 10–4–4 pre-tournament, first postseason victory; 1999 golf 7–3–4, sectional titles confirmed by MIAA. Girls indoor track 1994–95 participation, coach Bill Babcock. New contributor clippings: 1972 softball NEC champion 7–1, coach Diane Giovino, 20–8 vs Lynn Classical and 13–1 vs Lynnfield in finale (Daily Item May 19 p17 and May 20 p9); exact sole/shared status unspecified.
 
 ### Contributor checks still needed
-1. 1975 softball: co-championship, other champion, final W–L, Methuen result. Banner listing alone cannot establish title level.
+1. 1975 softball: **resolved championship and record** by contributor and contemporary Globe pairings/results; 12–1 regular season, bye, 6–5 second-round Billerica victory, quarterfinal loss to Methuen, derived 13–2 overall. Shared vs outright title and exact Methuen score need a better source.
 2. 1973–74 boys basketball: claimed 15–3 overall conflicts with 14–4 NEC standings; Tech tournament games vs Chelmsford and Melrose.
 3. 1994–95 hockey: coaching transition Scott Brazis vs Louis Finocchiaro; final record and tournament.
 4. Fall 1973 field hockey 5–2–1 and captains; fall 1972 independently confirmed.
@@ -228,3 +228,9 @@ Contemporary Tontoquonian editions [1971](https://archive.org/stream/tontoquonia
 7. 1939 baseball 10–8–5 and exact year.
 8. 1999 vs 2000 baseball postseason; purported 1999 boys track roster appears in 1995 yearbook; verify 6–3, and indoor or outdoor.
 Preserve Stewart's reports as leads and link to them; do not treat unsupported dates, records and titles as established.
+
+
+### New 1975 contributor newspaper evidence
+- Softball: NEC champion, 12–1 regular season with District 1 first-round bye; beat Billerica 6–5 June 5, then lost to Methuen in quarterfinal June 7 for 13–2 overall. The small June 8 scoreboard appears to show 10–4, but exact score needs a higher-resolution crop. Joan Barnes won her 13th game; Cindy Hashem tripled. Boston Globe June 2 p. 23, June 6, June 8; 1976 yearbook corroborates name spelling. Preserve uncertainty about shared vs outright championship.
+- Baseball: 11–7 NEC, tied third with Lynn English; Danvers title, Gloucester second. May 27 win over Winthrop 11–3. Daily Evening Item, May 28, 1975, p. 26. Overall record still unknown; do not conflate with NEC record.
+- Boys outdoor track: Massachusetts all-state discus champion Doug Mackie (junior), June 7 at Andover; Saugus 10 team points. Boston Globe June 8 p. 87; Patriot Ledger June 2 p. 22 class-meet summary. Mark exact discus distance and Stewart's reported 7–3 dual-meet record as pending confirmation. HOF profile now records 1975 as well as sourced 1976 titles.
