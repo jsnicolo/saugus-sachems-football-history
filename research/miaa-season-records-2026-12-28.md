@@ -221,7 +221,7 @@ Contemporary Tontoquonian editions [1971](https://archive.org/stream/tontoquonia
 ### Contributor checks still needed
 1. 1975 softball: **resolved championship and record** by contributor and contemporary Globe pairings/results; 12–1 regular season, bye, 6–5 second-round Billerica victory, quarterfinal loss to Methuen, derived 13–2 overall. Shared vs outright title and exact Methuen score need a better source.
 2. 1973–74 boys basketball: **tournament scores, coach, league record resolved.** 14–4 NEC second (Winthrop 15–3); Saugus 76–55 Chelmsford Feb 26, Melrose 66–56 Saugus Feb 28. 15–5 documented league/postseason combined; overall unknown if nonconference games occurred. Magura head coach. Division I North confirmed by Boston Sunday Globe, February 24, 1974, p. 85, and contributor confirmation.
-3. 1994–95 hockey: coaching transition Scott Brazis vs Louis Finocchiaro; final record and tournament.
+3. 1994–95 hockey: **coaching transition resolved** — Scott Brazis head coach; Louis Finocchiaro assistant/interim for two opening regular-season games, first full head coaching season 1995–96. Final record and tournament still pending.
 4. Fall 1973 field hockey 5–2–1 and captains; fall 1972 independently confirmed.
 5. Golf 1975 roster, two named players graduated spring 1975; verify season and reinstatement.
 6. Boys lacrosse inaugural season 1999 or 2000; boys soccer 1971 start.
@@ -245,3 +245,7 @@ Daily Evening Item, June 9, 1975, p. 17, Mike Williams, “Local stars shine in 
 
 
 1973–74 boys basketball division verification: contributor supplied a close-up of the Boston Sunday Globe, February 24, 1974, p. 85, “State basketball pairings.” The bracket explicitly lists Saugus vs. Chelmsford as Division I North, game 6 at Medford, February 26. Record the February 28 Melrose loss as a Division I North quarterfinal.
+
+
+### 1994–95 boys hockey coaching transition resolved
+Daily Evening Item, December 12, 1994, p. 18; December 15, 1994, p. 17; December 19, 1994, p. 20 (contributor clippings). Scott Brazis was head coach throughout 1994–95; Louis Finocchiaro served as assistant and interim head coach for opening two regular-season games during Brazis’s suspension. Brazis was due to return December 21 vs Danvers. The existing 1999 championship report describing Finocchiaro's fourth head coaching season corroborates his first full season as 1995–96, not 1994–95. Updated tenure: Brazis 1987–1995 (start per contributor), Finocchiaro 1995–1999. December 10 preseason NEC jamboree Saugus 5–4 Winthrop (not a varsity regular-season result); December 14 Saugus 4–3 Lynn English; December 17 Saugus 3–3 Swampscott, record 1–0–1. Preserve 11–5–2 archive regular-season mark and 9–4–1 yearbook snapshot; postseason still to verify.
