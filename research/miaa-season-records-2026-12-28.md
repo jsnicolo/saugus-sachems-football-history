@@ -220,7 +220,7 @@ Contemporary Tontoquonian editions [1971](https://archive.org/stream/tontoquonia
 
 ### Contributor checks still needed
 1. 1975 softball: **resolved championship and record** by contributor and contemporary Globe pairings/results; 12–1 regular season, bye, 6–5 second-round Billerica victory, quarterfinal loss to Methuen, derived 13–2 overall. Shared vs outright title and exact Methuen score need a better source.
-2. 1973–74 boys basketball: claimed 15–3 overall conflicts with 14–4 NEC standings; Tech tournament games vs Chelmsford and Melrose.
+2. 1973–74 boys basketball: **tournament scores, coach, league record resolved.** 14–4 NEC second (Winthrop 15–3); Saugus 76–55 Chelmsford Feb 26, Melrose 66–56 Saugus Feb 28. 15–5 documented league/postseason combined; overall unknown if nonconference games occurred. Magura head coach. Division designation inconsistent between Globe bracket (I North) and Item report (II North).
 3. 1994–95 hockey: coaching transition Scott Brazis vs Louis Finocchiaro; final record and tournament.
 4. Fall 1973 field hockey 5–2–1 and captains; fall 1972 independently confirmed.
 5. Golf 1975 roster, two named players graduated spring 1975; verify season and reinstatement.
@@ -234,3 +234,7 @@ Preserve Stewart's reports as leads and link to them; do not treat unsupported d
 - Softball: NEC champion, 12–1 regular season with District 1 first-round bye; beat Billerica 6–5 June 5, then lost to Methuen in quarterfinal June 7 for 13–2 overall. The small June 8 scoreboard appears to show 10–4, but exact score needs a higher-resolution crop. Joan Barnes won her 13th game; Cindy Hashem tripled. Boston Globe June 2 p. 23, June 6, June 8; 1976 yearbook corroborates name spelling. Preserve uncertainty about shared vs outright championship.
 - Baseball: 11–7 NEC, tied third with Lynn English; Danvers title, Gloucester second. May 27 win over Winthrop 11–3. Daily Evening Item, May 28, 1975, p. 26. Overall record still unknown; do not conflate with NEC record.
 - Boys outdoor track: Massachusetts all-state discus champion Doug Mackie (junior), June 7 at Andover; Saugus 10 team points. Boston Globe June 8 p. 87; Patriot Ledger June 2 p. 22 class-meet summary. Mark exact discus distance and Stewart's reported 7–3 dual-meet record as pending confirmation. HOF profile now records 1975 as well as sourced 1976 titles.
+
+
+### 1973–74 boys basketball additional verification
+Contributor clippings: Boston Sunday Globe, February 24, 1974 final school basketball standings and state pairings; Daily Evening Item February 23, 1974 p. 8 and March 1, 1974 p. 13. Independent opponent-school source: [1974 Chelmsford High School yearbook, p. 28](https://www.chelmhist.org/YearbookFiles/1974_Chelmsford_High_Yearbook.pdf#page=28), confirms Saugus 76–55 Chelmsford. Melrose beat Saugus 66–56 in North quarterfinal Feb 28. Senior Rick Lanney 26 points, 22 rebounds, second NEC scorer despite missing four games. Coach Greg Magura; 14–4 NEC, second to Winthrop (15–3); 15–5 documented league and postseason record, not independently confirmed as full overall total. Stewart's 15–3 regular-season record is incorrect; both reported opponents/results corroborated. Globe labels bracket Division I North; Item labels Division II North, so record North quarterfinal without an asserted division pending confirmation.
