@@ -117,3 +117,66 @@ Primary source: [MIAA final power-ranking archive](https://www.miaa.net/game-day
 ## Integrity
 
 Records from MIAA supersede contradictory incomplete MaxPreps tallies only at the same record scope. Earlier figures remain in season notes when relevant. Where no bracket verified a final total, the website labels the MIAA number pre-tournament or retains a compatible previously documented full-season total. No main-branch deployment was made.
+
+## Second pass: historical sectional tournament brackets and additional verified results
+
+The following records are the official seeding-cutoff totals, not full-season records unless independently reconstructed from the complete tournament path. The official bracket may use a different seed than a power ranking because of automatic qualification or bracket construction. Prior totals from MaxPreps and local coverage are retained in the season detail where they conflict. Hockey year refers to the ending calendar year.
+
+| Sport | Year | Seeding record | Seed | Final if newly established | Source |
+|---|---:|---:|---:|---|---|
+| baseball | 1997 | 11–9 | 15 | 11–10 | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-10/brackets-baseball-1997.pdf#page=7) |
+| baseball | 2001 | 10–10 | 14 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-10/brackets-baseball-2001.pdf#page=9) |
+| baseball | 2009 | 9–11 | 22 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-04/brackets-baseball-2009.pdf#page=13) |
+| baseball | 2010 | 6–14 | 17 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-04/brackets-baseball-2010.pdf#page=13) |
+| baseball | 2011 | 5–15 | 17 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-04/brackets-baseball-2011.pdf#page=13) |
+| baseball | 2012 | 7–13 | 18 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-04/brackets-baseball-2012.pdf#page=14) |
+| baseball | 2013 | 11–9 | 12 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-04/brackets-baseball-2013.pdf#page=14) |
+| baseball | 2014 | 10–10 | 17 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-04/brackets-baseball-2014.pdf#page=12) |
+| baseball | 2015 | 8–12 | 21 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-04/brackets-baseball-2015.pdf#page=12) |
+| baseball | 2016 | 10–10 | 19 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-04/brackets-baseball-2016.pdf#page=12) |
+| baseball | 2017 | 8–12 | 19 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-04/brackets-baseball-2017.pdf#page=12) |
+| baseball | 2018 | 10–10 | 15 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-04/brackets-baseball-2018.pdf#page=13) |
+| baseball | 2019 | 14–6 | 5 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-04/brackets-baseball-2019.pdf#page=12) |
+| baseball | 2021 | 5–9 | 19 | 7–10 | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-04/brackets-baseball-2021.pdf#page=11) |
+| boys-ice-hockey | 1998 | 15–2–3 | 2 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-07/brackets-boys-ice-hockey-1998.pdf#page=5) |
+| boys-ice-hockey | 1999 | 17–1–2 | 1 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-07/brackets-boys-ice-hockey-1999.pdf#page=4) |
+| boys-ice-hockey | 2000 | 16–4 | 2 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-07/brackets-boys-ice-hockey-2000.pdf#page=3) |
+| boys-ice-hockey | 2001 | 14–5–1 | 4 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-07/brackets-boys-ice-hockey-2001.pdf#page=6) |
+| boys-ice-hockey | 2002 | 14–5–1 | 6 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-07/brackets-boys-ice-hockey-2002.pdf#page=5) |
+| boys-ice-hockey | 2003 | 17–1–2 | 2 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-07/brackets-boys-ice-hockey-2003.pdf#page=5) |
+| boys-ice-hockey | 2004 | 14–4–2 | 4 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-07/brackets-boys-ice-hockey-2004.pdf#page=5) |
+| boys-ice-hockey | 2005 | 13–3–4 | 3 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-07/brackets-boys-ice-hockey-2005.pdf#page=5) |
+| boys-ice-hockey | 2008 | 9–7–3 | 11 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-02/brackets-boys-ice-hockey-2008.pdf#page=6) |
+| boys-ice-hockey | 2009 | 9–10–2 | 13 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-02/brackets-boys-ice-hockey-2009.pdf#page=6) |
+| boys-ice-hockey | 2011 | 12–1–7 | 4 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-02/brackets-boys-ice-hockey-2011.pdf#page=6) |
+| boys-ice-hockey | 2012 | 11–6–3 | 11 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-02/brackets-boys-ice-hockey-2012.pdf#page=6) |
+| boys-ice-hockey | 2017 | 9–7–4 | 12 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-02/brackets-boys-ice-hockey-2017.pdf#page=6) |
+| field-hockey | 1997 | 5–4–4 | 9 | 6–5–4 | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-07/brackets-field-hockey-1997.pdf#page=3) |
+| field-hockey | 2003 | 9–4–3 | 7 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-07/brackets-field-hockey-2003.pdf#page=11) |
+| field-hockey | 2004 | 12–0–4 | 4 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-07/brackets-field-hockey-2004.pdf#page=10) |
+| field-hockey | 2005 | 13–1 | 2 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-07/brackets-field-hockey-2005.pdf#page=3) |
+| field-hockey | 2006 | 12–1–2 | 3 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-07/brackets-field-hockey-2006.pdf#page=3) |
+| field-hockey | 2007 | 9–5–4 | 7 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2024-11/brackets-field-hockey-2007.pdf#page=8) |
+| field-hockey | 2008 | 7–5–6 | 9 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2024-11/brackets-field-hockey-2008.pdf#page=8) |
+| field-hockey | 2009 | 12–3–3 | 6 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2024-11/brackets-field-hockey-2009.pdf#page=8) |
+| field-hockey | 2010 | 13–3–2 | 6 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2024-11/brackets-field-hockey-2010.pdf#page=8) |
+| field-hockey | 2016 | 8–6–4 | 12 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2024-11/brackets-field-hockey-2016.pdf#page=8) |
+| football | 2014 | 5–2 | 6 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2025-10/brackets-football-2014.pdf#page=16) |
+| football | 2018 | 2–5 | 6 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2025-10/brackets-football-2018.pdf#page=18) |
+| softball | 2005 | 13–7 | 12 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-07/brackets-softball-2005.pdf#page=10) |
+| softball | 2006 | 16–4 | 5 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-07/brackets-softball-2006.pdf#page=10) |
+| softball | 2007 | 13–7 | 12 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-07/brackets-softball-2007.pdf#page=8) |
+| softball | 2008 | 10–10 | 15 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-07/brackets-softball-2008.pdf#page=8) |
+| softball | 2010 | 12–8 | 14 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-07/brackets-softball-2010.pdf#page=8) |
+| softball | 2011 | 17–3 | 3 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-07/brackets-softball-2011.pdf#page=8) |
+| softball | 2012 | 11–9 | 15 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-07/brackets-softball-2012.pdf#page=8) |
+| softball | 2016 | 13–7 | 10 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-07/brackets-softball-2016.pdf#page=8) |
+| softball | 2017 | 11–9 | 14 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-07/brackets-softball-2017.pdf#page=8) |
+| softball | 2018 | 11–9 | 14 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-07/brackets-softball-2018.pdf#page=8) |
+| softball | 2019 | 12–8 | 11 | — | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-07/brackets-softball-2019.pdf#page=8) |
+| softball | 2021 | 9–4 | 9 | 9–5 | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-07/brackets-softball-2021.pdf#page=8) |
+| softball | 2026 | 10–10 | 36 | 10–11 | [MIAA bracket](https://www.miaa.net/sites/default/files/2026-05/brackets-softball-2026.pdf#page=6) |
+
+Four first-time final-record reconstructions in this pass, plus 2026 softball: 1997 baseball 11–10, 1997 field hockey 6–5–4, 2021 baseball 7–10, 2021 softball 9–5, and 2026 softball 10–11. The 2021 baseball bracket shows Saugus advancing from Swampscott to Boston Latin Academy and then losing to Gloucester. Individual game scores were read from the bracket progression. Baseball's 2021 official seeded record conflicts with the earlier MaxPreps total and should be reconciled with a full game log if one becomes available.
+
+The MIAA [boys basketball history](https://www.miaa.net/boys-basketball-history) also links to annual tournament archives (1994–2026, except 2021), a high-value target for the next pass.
