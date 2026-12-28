@@ -180,3 +180,36 @@ The following records are the official seeding-cutoff totals, not full-season re
 Four first-time final-record reconstructions in this pass, plus 2026 softball: 1997 baseball 11–10, 1997 field hockey 6–5–4, 2021 baseball 7–10, 2021 softball 9–5, and 2026 softball 10–11. The 2021 baseball bracket shows Saugus advancing from Swampscott to Boston Latin Academy and then losing to Gloucester. Individual game scores were read from the bracket progression. Baseball's 2021 official seeded record conflicts with the earlier MaxPreps total and should be reconciled with a full game log if one becomes available.
 
 The MIAA [boys basketball history](https://www.miaa.net/boys-basketball-history) also links to annual tournament archives (1994–2026, except 2021), a high-value target for the next pass.
+
+## Local newspaper source expansion — Saugus Advocate, Advertiser, and town media directory
+
+- [Saugus Advocate](https://advocatenews.net/saugus): contemporary and retrospective stories, including the historical columns by Bill Stewart. Many older retrospective dates are ambiguous or contradict contemporary records; never overwrite a verified record solely on their strength.
+- [Wicked Local / Saugus Advertiser](https://www.wickedlocal.com/): online newspaper access blocked by robots.txt during this research pass. [Town media directory](https://www.saugus-ma.gov/229/Media) links the Saugus Advertiser, Saugus Advocate, Daily Item and Saugus TV.
+- [Saugus Public Library historical holdings](https://www.sauguspubliclibrary.org/explore/saugus-history-resources-at-the-saugus-public-library/): Advertiser on microfilm 1877–2010 (with gaps), Boston Globe 1988–2006. Microfilm reader/scanner and clipping collection. [Digital historical materials](https://www.sauguspubliclibrary.org/saugus-digital-history/) include yearbooks and photographs. Use yearbooks as sources only, not a standalone public section. [Library e-resources](https://www.sauguspubliclibrary.org/explore/e-resources/) include Daily Item archive access at the library or on library Wi-Fi.
+
+### Retrospective records added or sourced
+
+| Sport | Year | Finding | Article |
+|---|---:|---|---|
+| boys-soccer | 1971 | — · Program participation (reported) | [Saugus Advocate](https://advocatenews.net/saugus/sports/the-old-sachem-sachems-in-the-early-seventies-seasons/) |
+| boys-soccer | 1976 | 14–4 (reported) · — | [Saugus Advocate](https://advocatenews.net/saugus/news/the-old-sachem-saugus-high-sports-1975-to-1979/) |
+| girls-basketball | 1971 | 8–3 (reported) · — | [Saugus Advocate](https://advocatenews.net/saugus/sports/the-old-sachem-sachems-in-the-early-seventies-seasons/) |
+| girls-basketball | 1972 | 9–1 (reported) · — | [Saugus Advocate](https://advocatenews.net/saugus/sports/the-old-sachem-sachems-in-the-early-seventies-seasons/) |
+| girls-basketball | 1995 | — · State tournament (reported) | [Saugus Advocate](https://advocatenews.net/saugus/news/the-old-sachem-saugus-sports-in-the-late-90s/) |
+| field-hockey | 1973 | 5–2–1 (reported) · — | [Saugus Advocate](https://advocatenews.net/saugus/sports/the-old-sachem-sachems-in-the-early-seventies-seasons/) |
+| girls-tennis | 1995 | 10–8 (reported) · State tournament (reported) | [Saugus Advocate](https://advocatenews.net/saugus/news/the-old-sachem-saugus-sports-in-the-late-90s/) |
+| girls-soccer | 1999 | 10–4–4 (reported pre-tournament) · State tournament win (reported) | [Saugus Advocate](https://advocatenews.net/saugus/news/the-old-sachem-saugus-sports-in-the-late-90s/) |
+| boys-golf | 1975 | — · Documented participation | [Saugus Advocate](https://advocatenews.net/saugus/news/the-old-sachem-saugus-high-sports-1975-to-1979/) |
+| boys-lacrosse | 1999 | — · Program participation (reported) | [Saugus Advocate](https://advocatenews.net/saugus/news/the-old-sachem-saugus-sports-in-the-late-90s/) |
+| boys-golf | 1999 | 7–3–4 (reported) | [Saugus Advocate](https://advocatenews.net/saugus/news/the-old-sachem-saugus-sports-in-the-late-90s/) |
+| softball | 1975 | 12–1 (reported) · NEC co-champion (reported) | [Saugus Advocate](https://advocatenews.net/saugus/news/the-old-sachem-saugus-high-sports-1975-to-1979/) |
+| boys-basketball | 1974 | 15–3 (reported pre-tournament) | [Saugus Advocate](https://advocatenews.net/saugus/sports/the-old-sachem-sachems-in-the-early-seventies-seasons/) |
+| baseball | 1999 | Participation/notes | [Saugus Advocate](https://advocatenews.net/saugus/news/the-old-sachem-saugus-sports-in-the-late-90s/) |
+
+### Further leads requiring verification
+
+- The [early 1970s column](https://advocatenews.net/saugus/sports/the-old-sachem-sachems-in-the-early-seventies-seasons/) describes boys gymnastics in 1971 (9–2) and girls gymnastics in 1973 and 1974. Gymnastics does not yet have separate sport pages on this site; confirm the season labels and historical program before expanding. It also confirms the 1972 boys basketball postseason path already in the archive and contains a conflicting 1972 hockey record; retain contemporary hockey evidence.
+- The [1975–1979 column](https://advocatenews.net/saugus/news/the-old-sachem-saugus-high-sports-1975-to-1979/) reports a 1975 boys track record of 7–3; which season (indoor or outdoor) is unspecified. The [late 1990s column](https://advocatenews.net/saugus/news/the-old-sachem-saugus-sports-in-the-late-90s/) reports 1995 girls track participation and a 1999 boys track record of 6–3; indoor/outdoor and year labels need contemporary confirmation. It also attributes 1995 hockey to Scott Brazis, conflicting with the existing timeline; do not change the coach.
+- The [1938–1941 column](https://advocatenews.net/saugus/sports/the-old-sachem-the-golden-age-of-saugus-football/) provides a 1939 baseball tally of 10–8–5, which needs checking because the tie count is unusual and the column contains inconsistent football totals. Do not overwrite the documented partial baseball record. Its [1942–1946 follow-up](https://advocatenews.net/sports/the-old-sachem-the-golden-age-continues/) dates the known 1941 football results to 1942 and shifts the 1944 championship to 1945; cross-country and track details in this follow-up need exact-year verification.
+- The [November 2026 Hall of Fame article](https://advocatenews.net/saugus/sports/sachem-sports-legends/) corroborates the 2002–2003 and 2003–2004 hockey final records (22–1–2 and 19–4–2).
+- [2023 banner announcement](https://advocatenews.net/saugus/news/the-sounds-of-saugus-80/) is useful for leads but does not specify championship level; verify against contemporary coverage and MIAA archives.
