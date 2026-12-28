@@ -252,7 +252,7 @@ Daily Evening Item, December 12, 1994, p. 18; December 15, 1994, p. 17; December
 
 
 ### Field hockey primary sources and college follow-up
-- 1959: October 2 Daily Evening Item team photo independently confirms varsity existence and captain Carol Banks, co-captain Linda Farley, and 11 named players. Hall of Fame retrospective recalls the sport’s introduction in Banks’s senior year; final record/coach still open.
+- 1959: October 2 Daily Evening Item, p. 9, “Saugus High News,” Girls Field Hockey, explicitly confirms Saugus High’s first season on the field hockey schedule. October 1 inaugural home game vs Woburn; schedule also included Malden and Stoneham. Team photograph identifies captain Carol Banks, co-captain Linda Farley and 11 pictured players; the school-news column separately names 22 players by grade. Eileen Holland (caption) vs Arlene Holland (column) remains unresolved; Annette Boisvert is printed Anetee in the report. Final record, coach and opening-game result still open.
 - 1979: November 9 Item p. 19 confirms November 8 Division I North quarterfinal decision, Melrose 2–1 (1–1 through regulation, two overtimes and penalties; total corners 5–4), Marylee Wall’s 22nd goal. Existing calculated final record 11–3–2 retained.
 - 1981: October 24 Item reports 5–3–2 overall and 2–0–2 NEC as of October 23 after a 3–3 Danvers draw; earlier 1–4–3 transcription conflicts and remains unresolved. No final record assigned.
 - 1982: November 3 Item title report and undated “A night for Saugus champions” banquet photograph independently corroborate outright NEC title and identify roster. Existing 11–0–3 regular and 12–1–3 final maintained.
