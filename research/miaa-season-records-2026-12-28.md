@@ -213,3 +213,18 @@ The MIAA [boys basketball history](https://www.miaa.net/boys-basketball-history)
 - The [1938–1941 column](https://advocatenews.net/saugus/sports/the-old-sachem-the-golden-age-of-saugus-football/) provides a 1939 baseball tally of 10–8–5, which needs checking because the tie count is unusual and the column contains inconsistent football totals. Do not overwrite the documented partial baseball record. Its [1942–1946 follow-up](https://advocatenews.net/sports/the-old-sachem-the-golden-age-continues/) dates the known 1941 football results to 1942 and shifts the 1944 championship to 1945; cross-country and track details in this follow-up need exact-year verification.
 - The [November 2026 Hall of Fame article](https://advocatenews.net/saugus/sports/sachem-sports-legends/) corroborates the 2002–2003 and 2003–2004 hockey final records (22–1–2 and 19–4–2).
 - [2023 banner announcement](https://advocatenews.net/saugus/news/the-sounds-of-saugus-80/) is useful for leads but does not specify championship level; verify against contemporary coverage and MIAA archives.
+
+
+## Bill Stewart corroboration and contributor verification, December 28
+Contemporary Tontoquonian editions [1971](https://archive.org/stream/tontoquonian1971saug/tontoquonian1971saug_djvu.txt), [1972](https://archive.org/stream/tontoquonian1972saug/tontoquonian1972saug_djvu.txt), [1973](https://archive.org/stream/tontoquonian1973saug/tontoquonian1973saug_djvu.txt), [1975](https://archive.org/stream/tontoquonian1975saug/tontoquonian1975saug_djvu.txt), [1976](https://archive.org/stream/tontoquonian1976saug/tontoquonian1976saug_djvu.txt), [1995](https://archive.org/stream/tontoquonian1995saug/tontoquonian1995saug_djvu.txt), [2000](https://archive.org/stream/tontoquonian2000saug/tontoquonian2000saug_djvu.txt) supersede earlier provisional assignments. Girls basketball 1970–71 8–3; 1971–72 9–1 and corrected captains; 1975–76 15–3, state quarterfinal (not 1974–75); 1994–95 tournament under Tom Burns. Boys soccer fall 1975 14–4 and tied first NEC (not fall 1976); participation by 1972–73. Fall 1972 field hockey 6–1–2, second NEC. Girls tennis 1995 10–8, tournament qualification; girls soccer 1999 10–4–4 pre-tournament, first postseason victory; 1999 golf 7–3–4, sectional titles confirmed by MIAA. Girls indoor track 1994–95 participation, coach Bill Babcock. New contributor clippings: 1972 softball NEC champion 7–1, coach Diane Giovino, 20–8 vs Lynn Classical and 13–1 vs Lynnfield in finale (Daily Item May 19 p17 and May 20 p9); exact sole/shared status unspecified.
+
+### Contributor checks still needed
+1. 1975 softball: co-championship, other champion, final W–L, Methuen result. Banner listing alone cannot establish title level.
+2. 1973–74 boys basketball: claimed 15–3 overall conflicts with 14–4 NEC standings; Tech tournament games vs Chelmsford and Melrose.
+3. 1994–95 hockey: coaching transition Scott Brazis vs Louis Finocchiaro; final record and tournament.
+4. Fall 1973 field hockey 5–2–1 and captains; fall 1972 independently confirmed.
+5. Golf 1975 roster, two named players graduated spring 1975; verify season and reinstatement.
+6. Boys lacrosse inaugural season 1999 or 2000; boys soccer 1971 start.
+7. 1939 baseball 10–8–5 and exact year.
+8. 1999 vs 2000 baseball postseason; purported 1999 boys track roster appears in 1995 yearbook; verify 6–3, and indoor or outdoor.
+Preserve Stewart's reports as leads and link to them; do not treat unsupported dates, records and titles as established.
