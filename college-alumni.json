@@ -377,7 +377,7 @@
       "position": "HB",
       "rosterYears": "1950 (Wake Forest freshman); 1952–1954 (LSU letterwinner records)",
       "professional": "",
-      "notes": "After graduating from Saugus in 1950, Nicolo spent his freshman year at Wake Forest before transferring to LSU, according to contributor-supplied historical information. LSU’s official all-time letterwinners list identifies him as Sal Nicolo of Saugus, Massachusetts. Nicolo’s 94-yard touchdown run against Rice on October 4, 1952, stood as a share of LSU’s longest rush and longest offensive play from scrimmage until Derrius Guice’s 96-yard touchdown in 2016. An April 28, 1950 Item column projected Boston University as his destination; that was contemporary recruiting news, not proof of enrollment or team membership, and does not supersede the documented Wake Forest/LSU history.",
+      "notes": "After graduating from Saugus in 1950, Nicolo spent his freshman year at Wake Forest before transferring to LSU, according to contributor-supplied historical information. LSU’s official all-time letterwinners list identifies him as Sal Nicolo of Saugus, Massachusetts. Nicolo’s 94-yard touchdown run against Rice on October 4, 1952, stood as a share of LSU’s longest rush and longest offensive play from scrimmage until Derrius Guice’s 96-yard touchdown in 2016. Newspaper action photographs document his appearances against Maryland and Mississippi State in 1952 and against Texas and Ole Miss in 1954. In the Associated Press photograph from the October 30, 1954 Ole Miss game, he is identified as LSU left halfback No. 31. An April 28, 1950 Item column projected Boston University as his destination; that was contemporary recruiting news, not proof of enrollment or team membership, and does not supersede the documented Wake Forest/LSU history.",
       "sources": [
         {
           "label": "LSU all-time letterwinners",
@@ -400,6 +400,22 @@
         },
         {
           "label": "Daily Evening Item, Apr. 28, 1950"
+        },
+        {
+          "label": "AP wirephoto · LSU vs. Ole Miss · October 30, 1954",
+          "url": "photos/sardi-lsu-1954-ole-miss.webp"
+        },
+        {
+          "label": "LSU official football record guide · historical game results",
+          "url": "https://static.lsusports.net/assets/docs/fb/pdf/25guide.pdf#page=107"
+        },
+        {
+          "label": "Daily Evening Item · October 9, 1952 · Sardi Nicolo gives LSU a bounce",
+          "url": "photos/contributed-2566.webp"
+        },
+        {
+          "label": "The Constitution · Edwin Pope · LSU's 1952 victory over Rice",
+          "url": "photos/sardi-lsu-1952-rice-constitution.webp"
         }
       ]
     },

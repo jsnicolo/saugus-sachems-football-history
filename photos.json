@@ -1953,15 +1953,15 @@
   {
     "file": "photos/contributed-2558.webp",
     "thumb": "photos/thumb-contributed-2558.webp",
-    "title": "Sal “Sardi” Nicolo · LSU college football, 1950–1953",
-    "caption": "A four-clipping collection documenting Saugus High alumnus Salvatore “Sardi” (“Pepsi”) Nicolo’s Louisiana State University football years. Early coverage pictures Nicolo alongside LSU linemen Jim Sanford and Paul Miller and recounts how his scrimmage performances attracted coach Gus Tinsley’s attention. Two 1952 reports commemorate his 94-yard touchdown run against Rice on October 4, when LSU won 27–7. The collection is labeled 1950–1953 as the requested college-era range; individual clippings retain their more specific dates where documented.",
+    "title": "Sal “Sardi” Nicolo · LSU college football, 1950–1954",
+    "caption": "A collection documenting Saugus High alumnus Salvatore “Sardi” (“Pepsi”) Nicolo’s LSU football years, including early practice photographs, his 94-yard touchdown in the 1952 upset of Rice, 1952 action against Maryland and Mississippi State, and 1954 action against Texas and Ole Miss. The October 30, 1954 Ole Miss photograph confirms his college playing career extended beyond the originally supplied 1950–1953 range. Individual dates reflect documented games or publication dates; undated clippings are identified as such.",
     "year": 1950,
     "original": "IMG_2558.jpeg",
     "category": "College & pro",
     "golden": false,
-    "dateSource": "Date range supplied by Sal Nicolo; exact publication date is not shown.",
-    "yearEnd": 1953,
-    "dateLabel": "1950–1953",
+    "dateSource": "Original family-supplied college range extended through 1954 based on the Ole Miss game photograph and LSU's official historical schedules.",
+    "yearEnd": 1954,
+    "dateLabel": "1950–1954",
     "images": [
       {
         "file": "photos/contributed-2558.webp",
@@ -2013,15 +2013,164 @@
         ]
       },
       {
-        "file": "photos/contributed-2566.webp",
-        "thumb": "photos/thumb-contributed-2566.webp",
-        "title": "Sardi Nicolo gives LSU a bounce · 1952",
-        "caption": "This Item feature profiles former Sachem Sal “Sardi” Nicolo after his 94-yard touchdown run helped LSU defeat Rice 27–7 on October 4, 1952. The article celebrates his elusive running and recounts his path from Saugus to LSU. It also notes that his brother Richie had joined LSU as a freshman.",
+        "file": "photos/sardi-lsu-1952-rice-constitution.webp",
+        "thumb": "photos/thumb-sardi-lsu-1952-rice-constitution.webp",
+        "title": "Oakley, Nicolo and Stephens keys in LSU's upset of Rice",
+        "caption": "Edwin Pope's article in The Constitution credits LSU sophomore Sal Nicolo with the 94-yard third-quarter touchdown in the 27–7 victory over Rice, highlighting him alongside Charley Oakley and Norm Stephens.",
         "year": 1952,
-        "original": "IMG_2566.jpeg",
+        "dateLabel": "October 1952 · after October 4",
+        "original": "C802D77B-E6DA-46F8-8EEE-BB2B37CCCFFD.png",
         "category": "College & pro",
         "golden": false,
-        "dateSource": "1952 identified from the article’s account of LSU’s October 4, 1952 victory over Rice."
+        "dateSource": "The article identifies the Rice game; its exact newspaper issue date is not visible.",
+        "sources": [
+          {
+            "label": "Rice official LSU series history",
+            "url": "https://riceowls.com/sports/football/opponent-history/lsu/291"
+          },
+          {
+            "label": "LSU official football record guide · historical results",
+            "url": "https://static.lsusports.net/assets/docs/fb/pdf/25guide.pdf#page=107"
+          }
+        ]
+      },
+      {
+        "file": "photos/sardi-lsu-1952-item-portrait.webp",
+        "thumb": "photos/thumb-sardi-lsu-1952-item-portrait.webp",
+        "title": "Daily Evening Item: Sardi Nicolo gives LSU a bounce",
+        "caption": "Portrait of Sardi Nicolo (14) from the Daily Evening Item's October 9, 1952 feature, page 30, reporting his 94-yard touchdown in LSU's 27–7 upset of Rice. The article also describes his path to LSU and his brother Richie's arrival as a freshman. This portrait complements the previously contributed article scan.",
+        "year": 1952,
+        "dateLabel": "October 9, 1952",
+        "original": "AED9A78B-0123-4049-9EC7-D6207538F910.webp",
+        "category": "College & pro",
+        "golden": false,
+        "dateSource": "Publication, date and page are printed on the supplied full newspaper page.",
+        "sources": [
+          {
+            "label": "Daily Evening Item · original article clipping",
+            "url": "photos/contributed-2566.webp"
+          },
+          {
+            "label": "Rice official LSU series history",
+            "url": "https://riceowls.com/sports/football/opponent-history/lsu/291"
+          }
+        ]
+      },
+      {
+        "file": "photos/sardi-lsu-1952-maryland-alderton.webp",
+        "thumb": "photos/thumb-sardi-lsu-1952-maryland-alderton.webp",
+        "title": "Sardi Nicolo tackled by John Alderton at Maryland",
+        "caption": "An AP wirephoto shows LSU back Sal Nicolo (14) gaining four yards in the second quarter before Maryland co-captain John Alderton brings him down. Maryland won 34–6 at College Park.",
+        "year": 1952,
+        "dateLabel": "October 25, 1952",
+        "original": "A2B1B127-1D74-4A96-87AF-B64ECEF7CC2D.png",
+        "category": "College & pro",
+        "golden": false,
+        "dateSource": "Game score and date confirmed by LSU's historical results; publication issue date is not visible.",
+        "sources": [
+          {
+            "label": "LSU official football record guide · historical results",
+            "url": "https://static.lsusports.net/assets/docs/fb/pdf/25guide.pdf#page=107"
+          }
+        ]
+      },
+      {
+        "file": "photos/sardi-lsu-1952-maryland-return.webp",
+        "thumb": "photos/thumb-sardi-lsu-1952-maryland-return.webp",
+        "title": "Sardi Nicolo returning a kickoff against Maryland",
+        "caption": "Star staff photographer Francis Routt captures Maryland tackle Bob Morgan stopping LSU halfback Sal Nicolo (14) after a kickoff return to the LSU 23-yard line. Maryland won 34–6.",
+        "year": 1952,
+        "dateLabel": "October 25, 1952",
+        "original": "2A669B5C-D7B0-4DF2-B3DE-9F46F79391D2.webp",
+        "category": "College & pro",
+        "golden": false,
+        "dateSource": "Game score and date confirmed by LSU's historical results; the clipping credits Star staff photographer Francis Routt.",
+        "sources": [
+          {
+            "label": "LSU official football record guide · historical results",
+            "url": "https://static.lsusports.net/assets/docs/fb/pdf/25guide.pdf#page=107"
+          }
+        ]
+      },
+      {
+        "file": "photos/sardi-lsu-1952-mississippi-state-run.webp",
+        "thumb": "photos/thumb-sardi-lsu-1952-mississippi-state-run.webp",
+        "title": "Sardi Nicolo runs against Mississippi State",
+        "caption": "The Times-Picayune photograph shows LSU halfback Sal Nicolo advancing one yard through right tackle in the opening quarter. The Tigers led 14–7 at halftime but lost 33–14 to Mississippi State.",
+        "year": 1952,
+        "dateLabel": "November 15, 1952",
+        "original": "58D59FC7-A374-498F-B80B-F0B1BD924507.webp",
+        "category": "College & pro",
+        "golden": false,
+        "dateSource": "Game score and date confirmed by LSU's historical results; newspaper issue date is not visible.",
+        "sources": [
+          {
+            "label": "LSU official football record guide · historical results",
+            "url": "https://static.lsusports.net/assets/docs/fb/pdf/25guide.pdf#page=107"
+          }
+        ]
+      },
+      {
+        "file": "photos/sardi-lsu-1952-mississippi-state-return.webp",
+        "thumb": "photos/thumb-sardi-lsu-1952-mississippi-state-return.webp",
+        "title": "Sardi Nicolo returning a kickoff against Mississippi State",
+        "caption": "LSU halfback Sal Nicolo returns a third-quarter kickoff and is met near LSU's 17-yard line by Mississippi State defenders Don Morris and John Santillo. Mississippi State won 33–14.",
+        "year": 1952,
+        "dateLabel": "November 15, 1952",
+        "original": "0DCFE701-2010-4325-8993-91C3376187E4.webp",
+        "category": "College & pro",
+        "golden": false,
+        "dateSource": "Game score and date confirmed by LSU's historical results; newspaper title and issue date are not shown.",
+        "sources": [
+          {
+            "label": "LSU official football record guide · historical results",
+            "url": "https://static.lsusports.net/assets/docs/fb/pdf/25guide.pdf#page=107"
+          }
+        ]
+      },
+      {
+        "file": "photos/sardi-lsu-1954-texas.webp",
+        "thumb": "photos/thumb-sardi-lsu-1954-texas.webp",
+        "title": "Sardi Nicolo defending a pass against Texas",
+        "caption": "A United Press Telephoto shows Texas receiver Mike Trant reaching for an incomplete pass with LSU's Sal Nicolo (31) defending. The original caption calls Nicolo a quarterback.",
+        "year": 1954,
+        "dateLabel": "1954 · likely September 18",
+        "original": "D88FDFA3-8D3F-4275-825E-4865641144A5.webp",
+        "category": "College & pro",
+        "golden": false,
+        "dateSource": "Texas identifies Trant as a 1954–1956 letterwinner and lists him in its 1954 LSU game; the clipping's exact issue date is absent.",
+        "sources": [
+          {
+            "label": "Texas official 1954 LSU game statistics",
+            "url": "https://stats.texassports.com/custompages/sports/m-footbl/archive/stats/54/ut-lsu.htm"
+          },
+          {
+            "label": "Texas official all-time lettermen",
+            "url": "https://texaslonghorns.com/documents/download/2022/8/13/FB-all-time-lettermen.pdf"
+          }
+        ]
+      },
+      {
+        "file": "photos/sardi-lsu-1954-ole-miss.webp",
+        "thumb": "photos/thumb-sardi-lsu-1954-ole-miss.webp",
+        "title": "Sardi Nicolo against Ole Miss",
+        "caption": "In this Associated Press wirephoto, Ole Miss end Bob Drewry (81) blocks LSU left halfback Sal Nicolo (31) as fullback Paige Cothren gains five yards. Ole Miss defeated LSU 21–6.",
+        "year": 1954,
+        "dateLabel": "October 30, 1954",
+        "original": "3F75442D-F790-4C76-AD42-E10BA00FC71F.png",
+        "category": "College & pro",
+        "golden": false,
+        "dateSource": "Game date and result confirmed by LSU and Ole Miss historical schedules; publication issue date is not visible.",
+        "sources": [
+          {
+            "label": "LSU official football record guide · historical results",
+            "url": "https://static.lsusports.net/assets/docs/fb/pdf/25guide.pdf#page=107"
+          },
+          {
+            "label": "Ole Miss official LSU series history",
+            "url": "https://olemisssports.com/sports/football/opponent-history/lsu/33"
+          }
+        ]
       }
     ]
   },
