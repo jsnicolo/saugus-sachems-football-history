@@ -1,6 +1,135 @@
+/* Issue #17: verified team titles only. Winter keys are the ending year.
+ * This explicit inventory, reviewed against the sport's season rows and source
+ * notes, prevents individual honors, opponents' titles, banners of unknown
+ * level, and runners-up from acquiring winner badges. Keep it in sync with
+ * sourced season corrections; no title is inferred from the record alone.
+ * See research/championship-season-inventory-2026-12-09.csv and the
+ * championship/season notes on each sport page for evidence. */
+(() => {
+  "use strict";
+  const artwork = "logos/sachems-state-championship.png";
+  const titles = {
+    "football": {
+      1939: ["North Shore Champion", "Bowl Game Champion"],
+      1941: ["Class C State Champion"],
+      1944: ["Class B State Co-Champion"],
+      1949: ["North Shore Co-Champion", "Exchange Bowl Champion"],
+      1950: ["Exchange Bowl Champion"],
+      1953: ["North Shore League Champion"],
+      1959: ["North Shore League Co-Champion"],
+      1975: ["NEC Co-Champion"],
+      1977: ["NEC Champion"]
+    },
+    "boys-ice-hockey": {
+      1948: ["North Shore League Champion"],
+      1949: ["North Shore League Champion"],
+      1960: ["North Shore League Champion"],
+      1965: ["North Shore League Champion"],
+      1983: ["NEC Co-Champion", "Woodman Cup Conference Playoff Champion"],
+      1986: ["NEC Champion"],
+      1987: ["NEC Champion"],
+      1998: ["NEC Champion"],
+      1999: ["NEC Champion", "Division 2 North Champion", "Division 2 State Champion"],
+      2000: ["NEC Champion"],
+      2001: ["NEC Champion"],
+      2003: ["NEC Champion", "Division 2 North Champion", "Division 2 State Champion"],
+      2004: ["Division 2 North Champion", "Division 2 State Champion"],
+      // Both NEC North and NEC/CAL Tier 1 appear in the existing sources.
+      2005: ["Conference Champion", "Division 2 North Champion"]
+    },
+    "softball": {
+      1972: ["NEC Champion"],
+      1975: ["NEC Champion"],
+      1979: ["Division 1 North Champion"],
+      1980: ["NEC Champion", "Division 1 North Champion", "Division 1 State Champion"],
+      1981: ["NEC Champion", "Division 1 North Champion"],
+      1988: ["NEC Co-Champion"],
+      1999: ["NEC Champion"],
+      2001: ["NEC Co-Champion"],
+      2003: ["NEC Champion"],
+      2011: ["NEC South Champion"],
+      2021: ["NEC South Champion"]
+    },
+    "baseball": {
+      1906: ["Middlesex–Essex League Champion"],
+      1932: ["NEC Class A Champion", "Overall Conference Champion"],
+      1965: ["Essex County League Champion"],
+      1969: ["NEC Champion"],
+      1984: ["NEC Champion", "Division 2 North Champion"]
+    },
+    "field-hockey": {
+      1978: ["NEC Co-Champion"],
+      1982: ["NEC Champion"],
+      1986: ["Division 1 North Champion", "Eastern Massachusetts Champion"],
+      1987: ["NEC Champion"]
+    },
+    "boys-basketball": {
+      1991: ["NEC Co-Champion"]
+    },
+    "girls-basketball": {
+      1973: ["NEC Champion"],
+      2023: ["NEC Lynch Co-Champion"],
+      2024: ["NEC Lynch Champion"],
+      2025: ["NEC Lynch Champion"]
+    },
+    "boys-golf": {
+      1981: ["NEC Champion"],
+      1998: ["Division 3 North Champion"],
+      1999: ["Division 3 North Champion"],
+      2002: ["NEC Champion"]
+    },
+    "boys-soccer": {
+      1975: ["NEC Co-Champion"],
+      2022: ["NEC Lynch Champion"]
+    },
+    "boys-tennis": {
+      1997: ["NEC Co-Champion"]
+    },
+    "wrestling": {
+      2025: ["NEC Dual Meet Champion", "CAL/NEC Tournament Champion"],
+      2026: ["NEC Dual Meet Champion", "CAL/NEC Tournament Champion", "Division 2 North Champion"]
+    }
+  };
+
+  function render(sport, year) {
+    const labels = Object.hasOwn(titles, sport) && Object.hasOwn(titles[sport], year)
+      ? titles[sport][year] : [];
+    if (!labels.length) return null;
+    const group = document.createElement("div");
+    group.className = "season-badges";
+    group.setAttribute("role", "list");
+    group.setAttribute("aria-label", sport === "wrestling"
+      ? "Saugus–Peabody co-op team championships" : "Team championships");
+    for (const label of labels) {
+      const badge = document.createElement("div");
+      badge.className = "season-badge";
+      badge.setAttribute("role", "listitem");
+      const mark = document.createElement("span");
+      mark.className = "season-badge-mark";
+      mark.setAttribute("aria-hidden", "true");
+      const img = document.createElement("img");
+      img.src = artwork;
+      img.alt = "";
+      img.width = 44;
+      img.height = 44;
+      mark.append(img);
+      const caption = document.createElement("span");
+      caption.className = "season-badge-caption";
+      caption.textContent = label;
+      badge.append(mark, caption);
+      group.append(badge);
+    }
+    return group;
+  }
+  window.SachemsChampionshipBadges = Object.freeze({ render });
+})();
+
 /* Shared season archive controls for the sport history pages. */
 (() => {
   "use strict";
+  // Football loads this file for the shared renderer only.
+  if (!document.querySelector("[data-season-browser]")) return;
+  const sport = location.pathname.split("/").pop().replace(/\.html$/, "");
   const norm = (value) => value.toLowerCase().replace(/[–—]/g, "-").replace(/\s+/g, " ").trim();
   const details = new Map();
   document.querySelectorAll("[data-season-detail-key]").forEach(article => {
@@ -30,6 +159,16 @@
     const cells = Array.from(row.cells);
     d.querySelector("h2").textContent = cells[0].textContent.trim() + " season";
     content.replaceChildren();
+    const badges = window.SachemsChampionshipBadges.render(sport, row.dataset.seasonKey);
+    if (badges) {
+      if (sport === "wrestling") {
+        const team = document.createElement("p");
+        team.className = "season-badge-team";
+        team.textContent = "Saugus–Peabody co-op";
+        content.append(team);
+      }
+      content.append(badges);
+    }
     const list = document.createElement("dl");
     list.className = "season-summary-list";
     const baseballLayout=row.closest("[data-season-layout='baseball']");

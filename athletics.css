@@ -1,3 +1,5 @@
+@import url("championship-badges.css");
+
 :root{color-scheme:light;--ink:#211918;--muted:#655550;--paper:#f8f4ed;--white:#fffcf7;--red:#781222;--dark:#4a0b17;--line:#ded2c5;--gold:#f2d8a9;--display:Georgia,'Times New Roman',serif}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}

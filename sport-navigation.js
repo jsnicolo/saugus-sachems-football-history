@@ -29,7 +29,10 @@
       const template = document.getElementById('hockey-season-' + year);
       if (!template) return;
       document.getElementById('hockeySeasonTitle').textContent = (year - 1) + '–' + year + ' Winter';
-      document.getElementById('hockeySeasonContent').replaceChildren(template.content.cloneNode(true));
+      const content = document.getElementById('hockeySeasonContent');
+      content.replaceChildren(template.content.cloneNode(true));
+      const badges = window.SachemsChampionshipBadges?.render('boys-ice-hockey', year);
+      if (badges) content.prepend(badges);
       seasonDialog.showModal(); seasonDialog.scrollTop = 0;
       return;
     }

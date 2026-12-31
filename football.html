@@ -94,16 +94,7 @@ dialog .close{position:sticky;top:0;z-index:20;min-width:64px;min-height:48px;fo
 .alumni-clipping{max-width:380px;margin:16px 0}.alumni-clipping img{display:block;width:100%;height:auto}.alumni-clipping figcaption{margin-top:6px}
 .season-team-photo img{display:block;width:100%;height:auto}
 .season-team-photo figcaption{margin-top:.5rem}
-.season-badges{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:.35rem;max-width:50%}
-.season-badge{display:grid;justify-items:center;gap:.2rem;width:3.5rem;color:var(--red);font-size:.6875rem;font-weight:750;line-height:1.15;text-align:center}
-.season-badge-mark{width:2.75rem;height:2.75rem;display:grid;place-items:center;background:#fff;border:1px solid var(--line);border-radius:.45rem;overflow:hidden}
-.season-badge-mark img{width:100%;height:100%;object-fit:contain}
-.season-badge-conference .season-badge-mark{background:var(--red);isolation:isolate}
-.season-badge-conference img{filter:grayscale(1) invert(1) contrast(4);mix-blend-mode:screen}
-.season-badge-ball{position:relative;display:block;width:1.9rem;height:1.15rem;background:var(--red);border-radius:65% 45%;transform:rotate(-32deg)}
-.season-badge-ball::before,.season-badge-ball::after{content:"";position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%)}
-.season-badge-ball::before{width:1rem;height:2px;background:#fff}
-.season-badge-ball::after{width:.68rem;height:.35rem;background:repeating-linear-gradient(90deg,#fff 0 2px,transparent 2px 4px)}
+
 
 /* Keep section links available while scrolling the archive. */
 html{scroll-padding-top:var(--archive-nav-height, 96px)}
@@ -135,7 +126,7 @@ html{scroll-padding-top:var(--archive-nav-height, 96px)}
   .archive-nav a{flex:none}
 }
 </style><!-- 2003-2004 season-data publication refresh: 2026-11-18 -->
-<link rel="stylesheet" href="source-disclosure.css"><script src="source-disclosure-v2.js" defer></script></head><body><header><a class="brand" href="#"><img class="brand-emblem" src="logos/sachems-headdress-red-white.webp" alt="">SAUGUS FOOTBALL ARCHIVE</a></header><nav class="archive-nav" aria-label="Main navigation"><a href="./">Athletics Home</a><a href="#memorable">Memorable Games</a><a href="#seasons">Seasons</a><a href="#thanksgiving">Thanksgiving</a><a href="#championships">Championships</a><a href="#captains">Captains</a><a href="#honors">Honors</a><a href="#alumni">Alumni</a><a href="#college-alumni">College & Beyond</a><a href="#hall-of-fame">Hall of Fame</a><a href="#head-coaches">Head Coaches</a><a href="#notable-assistant-coaches">Notable Assistant Coaches</a><a href="index.html#athletic-directors">Athletic Directors</a><a href="#player-stats">Player Stats</a><a href="#gallery">Newspaper Clippings &amp; Photos</a><a href="#history">The history</a><a href="#sources">Sources</a></nav>
+<link rel="stylesheet" href="championship-badges.css"><script src="season-browser.js?v=20261231-badges" defer></script><link rel="stylesheet" href="source-disclosure.css"><script src="source-disclosure-v2.js" defer></script></head><body><header><a class="brand" href="#"><img class="brand-emblem" src="logos/sachems-headdress-red-white.webp" alt="">SAUGUS FOOTBALL ARCHIVE</a></header><nav class="archive-nav" aria-label="Main navigation"><a href="./">Athletics Home</a><a href="#memorable">Memorable Games</a><a href="#seasons">Seasons</a><a href="#thanksgiving">Thanksgiving</a><a href="#championships">Championships</a><a href="#captains">Captains</a><a href="#honors">Honors</a><a href="#alumni">Alumni</a><a href="#college-alumni">College & Beyond</a><a href="#hall-of-fame">Hall of Fame</a><a href="#head-coaches">Head Coaches</a><a href="#notable-assistant-coaches">Notable Assistant Coaches</a><a href="index.html#athletic-directors">Athletic Directors</a><a href="#player-stats">Player Stats</a><a href="#gallery">Newspaper Clippings &amp; Photos</a><a href="#history">The history</a><a href="#sources">Sources</a></nav>
 <script>
   const archiveNav = document.querySelector('.archive-nav');
   const updateArchiveNavOffset = () => {
@@ -1328,17 +1319,7 @@ function refreshSeasonHonors(){
 }
 function seasonChampionshipBadges(season){
  if(season.championshipStatus!=='supported') return '';
- const title=season.title||'';
- const badges=[
-  {kind:'conference',label:'Conference',description:'Conference or league championship',image:'logos/sachems-conference-championship.jpeg',earned:/\b(?:conference|league) (?:co-)?champions\b/i.test(title)||(/^north shore$/i.test(season.league?.trim())&&/north shore co-champions/i.test(title))},
-  {kind:'state',label:'State',description:'State championship',image:'logos/sachems-state-championship.png',earned:/\bstate (?:co-)?champions\b/i.test(title)},
-  {kind:'bowl',label:'Bowl win',description:'Bowl game winner',earned:/\bbowl(?: game)? champions\b/i.test(title)}
- ].filter(badge=>badge.earned);
- if(!badges.length) return '';
- return `<div class="season-badges" aria-label="Season honors">${badges.map(({kind,label,description,image})=>
-  `<span class="season-badge season-badge-${kind}"><span class="season-badge-mark" aria-hidden="true">${image?
-   `<img src="${image}" alt="" width="44" height="44">`:'<span class="season-badge-ball"></span>'}</span><span aria-label="${description}" title="${description}">${label}</span></span>`
- ).join('')}</div>`;
+ return window.SachemsChampionshipBadges?.render('football', season.year)?.outerHTML || '';
 }
 function showSeason(y){activeSeasonYear=y;const s=data.seasons.find(s=>s.year===y);
 const gameDetails=(s.games&&s.games.length)?`<h4>Schedule and results</h4><div class="tablewrap"><table><thead><tr><th>Date</th><th>Opponent</th><th>Result</th><th>Status</th></tr></thead><tbody>${s.games.map(g=>`<tr><td>${esc(g.date||"—")}</td><td>${esc(g.opponent)}</td><td>${esc(g.result)}</td><td>${esc(g.status)}</td></tr>`).join('')}</tbody></table></div>`:'<p class="muted">Game-by-game results are still being researched.</p>';
