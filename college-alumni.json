@@ -1,6 +1,6 @@
 {
   "title": "Sachems Who Played in College & Beyond",
-  "updated": "2026-12-19",
+  "updated": "2027-01-02",
   "status": "Research in progress; additions require verified college or professional football roster evidence. Saugus, Massachusetts, not Saugus, California.",
   "eligibility": "A documented college or professional roster spot qualifies even without game appearances; redshirts, reserves, and practice squads count. Being drafted or invited to a tryout does not alone establish a professional roster spot.",
   "entries": [
@@ -579,13 +579,36 @@
       ]
     },
     {
+      "name": "Richie (Dick) Serino",
+      "gradYear": 1974,
+      "college": "University of Pennsylvania",
+      "position": "QB (freshman); TE (planned move)",
+      "rosterYears": "1974 freshman squad; 1975 camp invitation",
+      "footballAccolades": [
+        "1973 Item and NEC All-Star (Saugus)",
+        "1974 Agganis All-Star"
+      ],
+      "professional": "",
+      "notes": "The September 11, 1975 Item identifies Dick Serino of Saugus as a Penn sophomore, one of two quarterbacks on the 1974 freshman squad, invited to 1975 fall camp with a planned move to tight end. The name, hometown, position and timeline match Saugus’s Class of 1974 quarterback Richie Serino (1973 Item and NEC All-Star and 1974 Agganis North squad quarterback). Freshman squad membership is documented; 1975 varsity roster membership and game appearances remain unverified.",
+      "sources": [
+        {
+          "label": "Daily Evening Item · September 11, 1975, p. 20 · “Item detective finds North Shore collegians”",
+          "url": "sources/spinney-college/1975-09-11.webp"
+        },
+        {
+          "label": "1973 football All-Stars and 1974 Agganis roster · Saugus football honors",
+          "url": "football.html#honors"
+        }
+      ]
+    },
+    {
       "name": "Dan Cordeau",
       "gradYear": 1975,
       "college": "Boston College",
       "position": "OT",
       "rosterYears": "1976–1978",
       "professional": "",
-      "notes": "Boston College's official 1976 roster identifies Dan Cordeau as a sophomore offensive tackle from Saugus, Massachusetts, with Saugus High School as his previous school. Listed at 6 feet 6 inches and 245 pounds. His existing 1976–1978 roster span is retained; not to be confused with Bob Cordeau in later clippings.",
+      "notes": "Boston College's official 1976 roster identifies Dan Cordeau as a sophomore offensive tackle from Saugus, Massachusetts, with Saugus High School as his previous school. Listed at 6 feet 6 inches and 245 pounds. His existing 1976–1978 roster span is retained; not to be confused with Bob Cordeau in later clippings. The April 2, 1977 Item described the 6-foot-5, 255-pound Saugus graduate as competing for a line starting position in Boston College spring training; it does not establish that he won the job. The official 1976 listing and the 1977 newspaper measurements are recorded separately.",
       "sources": [
         {
           "label": "BC 1978 official roster",
@@ -594,8 +617,45 @@
         {
           "label": "BC 1976 official roster",
           "url": "https://bceagles.com/sports/football/roster/1976"
+        },
+        {
+          "label": "Daily Evening Item · April 2, 1977, p. 32 · 60-Second Sports",
+          "url": "sources/spinney-college/1977-04-02.webp"
         }
       ]
+    },
+    {
+      "name": "Steve Spinney",
+      "gradYear": 1975,
+      "college": "Syracuse University",
+      "position": "TE (1975 report); LB; C (spring 1978 trial)",
+      "rosterYears": "1975–1977; spring 1978",
+      "footballAccolades": [
+        "1974 Saugus captain",
+        "1974 Lynn Item and NEC All-Star",
+        "Saugus High Athletic Hall of Fame (1994)"
+      ],
+      "professional": "",
+      "notes": "Spinney, a 1975 Saugus High graduate, captained the 1974 Sachems and earned Item and Northeastern Conference All-Star honors. The September 1975 Item identified him as a Syracuse tight end. The August 1976 report identified him as a sophomore linebacker; in April 1977 he was taking part in spring workouts as a defensive linebacker behind returning starters. In March 1978 the Item reported that he had been a linebacker for the preceding three seasons and was to be tried at center in spring drills. His Syracuse program participation is documented for 1975–1977 and spring 1978; varsity game appearances, letters, a starting role and regular-season participation at center are not verified.",
+      "sources": [
+        {
+          "label": "Daily Evening Item · September 11, 1975, p. 20 · “Item detective finds North Shore collegians”",
+          "url": "sources/spinney-college/1975-09-11.webp"
+        },
+        {
+          "label": "Daily Evening Item · August 20, 1976, p. 17 · 60-Second Sports",
+          "url": "sources/spinney-college/1976-08-20.webp"
+        },
+        {
+          "label": "Daily Evening Item · April 2, 1977, p. 32 · 60-Second Sports",
+          "url": "sources/spinney-college/1977-04-02.webp"
+        },
+        {
+          "label": "Daily Evening Item · March 24, 1978, p. 14 · 60-Second Sports",
+          "url": "sources/spinney-college/1978-03-24.webp"
+        }
+      ],
+      "portrait": "photos/steve-spinney-syracuse-1975.webp"
     },
     {
       "name": "Doug Mackie",

@@ -7344,7 +7344,7 @@
       "name": "Steve Spinney",
       "position": "End / Captain",
       "schoolClass": "1975",
-      "bio": "Steve Spinney captained the 1974 Sachems and earned Lynn Item and Northeastern Conference All-Star recognition. The Item selected the 6-foot-2, 215-pound senior at offensive end and highlighted his versatility, noting that he played many positions. He helped lead Saugus to a 6–4 season under Mike Ginolfi. He returned an interception 39 yards for the deciding touchdown in the 12–7 win at Marblehead and caught a two-point pass in the win over Lynn Classical.\n\nSteve is the son of fellow Saugus football great Art Spinney, Class of 1945, who captained Boston College and became an All-Pro lineman and two-time NFL champion with the Baltimore Colts. The contemporary Item profile explicitly identifies their father–son relationship, connecting two generations of Sachems football.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 1994.",
+      "bio": "Steve Spinney captained the 1974 Sachems and earned Lynn Item and Northeastern Conference All-Star recognition. The Item selected the 6-foot-2, 215-pound senior at offensive end and highlighted his versatility, noting that he played many positions. He helped lead Saugus to a 6–4 season under Mike Ginolfi. He returned an interception 39 yards for the deciding touchdown in the 12–7 win at Marblehead and caught a two-point pass in the win over Lynn Classical.\n\nSteve is the son of fellow Saugus football great Art Spinney, Class of 1945, who captained Boston College and became an All-Pro lineman and two-time NFL champion with the Baltimore Colts. The contemporary Item profile explicitly identifies their father–son relationship, connecting two generations of Sachems football.\n\nSaugus High School Athletic Hall of Fame inductee, Class of 1994.\n\nCollege & Beyond — Syracuse University: The September 1975 Item identified him as a Syracuse tight end. The August 1976 report identified him as a sophomore linebacker; in April 1977 he was taking part in spring workouts as a defensive linebacker behind returning starters. In March 1978 the Item reported that he had been a linebacker for the preceding three seasons and was to be tried at center in spring drills. His Syracuse program participation is documented for 1975–1977 and spring 1978; varsity game appearances, letters, a starting role and regular-season participation at center are not verified.",
       "source": "1974 Item All-Star profile and team yearbook page; season honors in the archive; graduation class confirmed by Sal Nicolo.",
       "sources": [
         {
@@ -7366,10 +7366,33 @@
         {
           "label": "Saugus High Athletic Hall of Fame · Class of 1994",
           "url": "https://middlehigh.saugus.k12.ma.us/ourpages/auto/2025/1/17/53447519/SHS%20HOF.pdf?rnd=1737643905477"
+        },
+        {
+          "label": "Daily Evening Item · September 11, 1975, p. 20 · “Item detective finds North Shore collegians”",
+          "url": "sources/spinney-college/1975-09-11.webp"
+        },
+        {
+          "label": "Daily Evening Item · August 20, 1976, p. 17 · 60-Second Sports",
+          "url": "sources/spinney-college/1976-08-20.webp"
+        },
+        {
+          "label": "Daily Evening Item · April 2, 1977, p. 32 · 60-Second Sports",
+          "url": "sources/spinney-college/1977-04-02.webp"
+        },
+        {
+          "label": "Daily Evening Item · March 24, 1978, p. 14 · 60-Second Sports",
+          "url": "sources/spinney-college/1978-03-24.webp"
         }
       ],
       "row": "Archive research, November 2026",
-      "hallOfFameYear": 1994
+      "hallOfFameYear": 1994,
+      "clipping": {
+        "url": "photos/steve-spinney-syracuse-1975.webp",
+        "alt": "Steve Spinney’s Syracuse portrait, published September 11, 1975",
+        "width": 214,
+        "height": 290,
+        "caption": "Steve Spinney at Syracuse · Daily Evening Item, September 11, 1975, p. 20."
+      }
     },
     {
       "name": "Colt Meredith",
@@ -9631,7 +9654,7 @@
       "name": "Richie Serino",
       "schoolClass": "1974",
       "position": "Quarterback / defensive back",
-      "bio": "Serino passed for 122 yards and ran for both fourth-quarter touchdowns in Saugus’s 14–7 comeback over Danvers in 1973. He also intercepted two passes that season. He earned Northeastern Conference honors and was selected at defensive back by the Item. Saugus closed the season by shutting out previously unbeaten Peabody 12–0 on Thanksgiving.",
+      "bio": "Serino passed for 122 yards and ran for both fourth-quarter touchdowns in Saugus’s 14–7 comeback over Danvers in 1973. He also intercepted two passes that season. He earned Northeastern Conference honors and was selected at defensive back by the Item. Saugus closed the season by shutting out previously unbeaten Peabody 12–0 on Thanksgiving.\n\nCollege & Beyond — University of Pennsylvania: The September 11, 1975 Item identifies Dick Serino of Saugus as a Penn sophomore, one of two quarterbacks on the 1974 freshman squad, invited to 1975 fall camp with a planned move to tight end. The name, hometown, position and timeline match Saugus’s Class of 1974 quarterback Richie Serino (1973 Item and NEC All-Star and 1974 Agganis North squad quarterback). Freshman squad membership is documented; 1975 varsity roster membership and game appearances remain unverified.",
       "source": "Daily Evening Item · 1973 football All-Stars; Saugus football season and game archive; Saugus football statistics archive.",
       "sources": [
         {
@@ -9645,6 +9668,10 @@
         {
           "label": "Saugus football statistics archive",
           "url": "#player-stats"
+        },
+        {
+          "label": "Daily Evening Item · September 11, 1975, p. 20 · “Item detective finds North Shore collegians”",
+          "url": "sources/spinney-college/1975-09-11.webp"
         }
       ]
     },
