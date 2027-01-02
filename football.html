@@ -28,6 +28,22 @@ dialog .close{position:sticky;top:0;z-index:20;min-width:64px;min-height:48px;fo
 .tablewrap tbody tr:last-child td{border-bottom:0}
 .tablewrap .table-primary{font-weight:750}
 #single-game-stats .tablewrap :is(th,td):nth-child(2){white-space:nowrap;overflow-wrap:normal}
+#single-game-stats .tablewrap td{overflow-wrap:normal;word-break:normal}
+#singleGameRows td:nth-child(5){font-weight:750;font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(max-width:700px){
+  #single-game-stats .tablewrap{max-height:none;overflow:visible;border:0}
+  #single-game-stats table,#singleGameRows{display:block;width:100%;background:transparent}
+  #single-game-stats thead{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+  #singleGameRows tr{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:4px 12px;margin-bottom:10px;padding:12px;border:1px solid var(--line);border-radius:8px;background:#fff}
+  #singleGameRows td,#singleGameRows td:first-child{display:block;min-width:0;padding:0;border:0;color:inherit;white-space:normal;overflow-wrap:break-word}
+  #singleGameRows td:nth-child(1){grid-row:2;grid-column:2;text-align:right}
+  #singleGameRows td:nth-child(2){grid-row:2;grid-column:1;white-space:normal}
+  #singleGameRows td:nth-child(3){grid-row:1;grid-column:1/-1;color:var(--red);font-size:1.0625rem;font-weight:750;overflow:visible}
+  #singleGameRows td:nth-child(4){grid-row:3;grid-column:1}
+  #singleGameRows td:nth-child(5){grid-row:3;grid-column:2;text-align:right;white-space:nowrap}
+  #singleGameRows td:nth-child(6){grid-row:4;grid-column:1/-1;overflow-wrap:anywhere}
+}
+
 .person-name{
   display:inline-block;
   max-width:100%;
@@ -1586,7 +1602,11 @@ function addScoringTouchdownTotals(stats) {
     for (const [category, keys] of Object.entries(scoredTouchdownStats)) {
       const row = rows.get(category);
       if (!row) continue;
-      for (const key of keys) {
+      const blockedKickTotal = category === 'Returns' ? row.values['Blocked Kick Return Touchdowns'] : undefined;
+      const specificBlocked = (row.values['Blocked Field Goal Return Touchdowns'] ?? 0) + (row.values['Blocked Punt Return Touchdowns'] ?? 0);
+      const useBlockedTotal = Number.isFinite(blockedKickTotal) && blockedKickTotal >= specificBlocked;
+      const metricKeys = useBlockedTotal ? [...keys.filter(key => !key.startsWith('Blocked ')), 'Blocked Kick Return Touchdowns'] : keys;
+      for (const key of metricKeys) {
         const value = row.values[key];
         if (!Number.isFinite(value)) continue;
         documented += value;
@@ -1679,7 +1699,7 @@ const careerMetrics = {
     'Combined Return Yards', 'Punt Return Yards', 'Punt Return Touchdowns',
     'Kickoff Returns', 'Kickoff Return Yards', 'Kickoff Return Touchdowns',
     'Blocked Field Goal Return Yards', 'Blocked Field Goal Return Touchdowns',
-    'Blocked Punt Return Touchdowns'
+    'Blocked Punt Return Touchdowns', 'Blocked Kick Return Touchdowns'
   ].map(metric => [metric, ['Returns']]))
 };
 const careerNameAliases = new Map([
