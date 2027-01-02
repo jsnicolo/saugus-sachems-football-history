@@ -54,23 +54,6 @@
   },
   {
     "season": 1915,
-    "opponent": "Winchester (Oct. 12)",
-    "performances": [
-      {
-        "player": "Tom Smith",
-        "stats": {
-          "points": 12,
-          "rushingTouchdowns": 2
-        },
-        "source": {
-          "label": "Daily Evening Item, Oct. 13, 1915, “Saugus Defeats Winchester by 13 to 6 Score”"
-        },
-        "note": "Smith scored twice after Michael Garofano’s line plunges set up the scores."
-      }
-    ]
-  },
-  {
-    "season": 1915,
     "opponent": "Dedham",
     "performances": [
       {
@@ -105,6 +88,23 @@
         "source": {
           "label": "Newspaper game report summarized in the 1915 season notes"
         }
+      }
+    ]
+  },
+  {
+    "season": 1915,
+    "opponent": "Winchester (Oct. 12)",
+    "performances": [
+      {
+        "player": "Tom Smith",
+        "stats": {
+          "points": 12,
+          "rushingTouchdowns": 2
+        },
+        "source": {
+          "label": "Daily Evening Item, Oct. 13, 1915, “Saugus Defeats Winchester by 13 to 6 Score”"
+        },
+        "note": "Smith scored twice after Michael Garofano’s line plunges set up the scores."
       }
     ]
   },
@@ -213,34 +213,6 @@
   },
   {
     "season": 1926,
-    "opponent": "Salem Trade",
-    "performances": [
-      {
-        "player": "Walter Gautreau",
-        "stats": {
-          "rushingTouchdowns": 2,
-          "extraPoints": 2,
-          "points": 14
-        },
-        "source": {
-          "label": "Daily Evening Item, Oct. 11, 1926, “Saugus Whips Salem Trade On Home Gridiron”"
-        },
-        "note": "Two rushing touchdowns and two drop-kicked extra points in a 14–6 win at Stackpole Field on Oct. 9."
-      },
-      {
-        "player": "John Leahy",
-        "stats": {
-          "fumbleRecoveries": 1
-        },
-        "source": {
-          "label": "Daily Evening Item, Oct. 11, 1926"
-        },
-        "note": "Recovered a fumble before the opening Saugus scoring drive."
-      }
-    ]
-  },
-  {
-    "season": 1926,
     "opponent": "Hyannis",
     "performances": [
       {
@@ -269,6 +241,34 @@
           "label": "Daily Evening Item, Nov. 15, 1926, “Saugus High Won From Bangs’ Hyannis Eleven”"
         },
         "note": "The game report gives the surname Nelson; the preseason roster identifies Arthur Nelson. Partial game totals."
+      }
+    ]
+  },
+  {
+    "season": 1926,
+    "opponent": "Salem Trade",
+    "performances": [
+      {
+        "player": "Walter Gautreau",
+        "stats": {
+          "rushingTouchdowns": 2,
+          "extraPoints": 2,
+          "points": 14
+        },
+        "source": {
+          "label": "Daily Evening Item, Oct. 11, 1926, “Saugus Whips Salem Trade On Home Gridiron”"
+        },
+        "note": "Two rushing touchdowns and two drop-kicked extra points in a 14–6 win at Stackpole Field on Oct. 9."
+      },
+      {
+        "player": "John Leahy",
+        "stats": {
+          "fumbleRecoveries": 1
+        },
+        "source": {
+          "label": "Daily Evening Item, Oct. 11, 1926"
+        },
+        "note": "Recovered a fumble before the opening Saugus scoring drive."
       }
     ]
   },
@@ -351,48 +351,6 @@
   },
   {
     "season": 1932,
-    "opponent": "Swampscott",
-    "performances": [
-      {
-        "player": "George Woodman",
-        "stats": {
-          "interceptions": 1
-        },
-        "source": {
-          "label": "Contemporary game report · Saugus 0, Swampscott 0"
-        },
-        "note": "Returned a late interception to the two-yard line."
-      }
-    ]
-  },
-  {
-    "season": 1932,
-    "opponent": "Winchester",
-    "performances": [
-      {
-        "player": "George Woodman",
-        "stats": {
-          "fumbleRecoveries": 1
-        },
-        "source": {
-          "label": "Contemporary game report · Saugus 6, Winchester 0"
-        },
-        "note": "Recovered a fumble at midfield to set up the winning drive."
-      },
-      {
-        "player": "Walter Daniels",
-        "stats": {
-          "points": 6
-        },
-        "source": {
-          "label": "Contemporary game report · Saugus 6, Winchester 0"
-        },
-        "note": "Scored the only touchdown after Saugus drove 50 yards in eight plays."
-      }
-    ]
-  },
-  {
-    "season": 1932,
     "opponent": "Mission High (Roxbury)",
     "performances": [
       {
@@ -436,6 +394,48 @@
           "label": "Paul A. Haley · Thanksgiving game report, “Saugus Proves Proficient in Mud and Mire”"
         },
         "note": "Kicked the extra point after LaViska’s touchdown."
+      }
+    ]
+  },
+  {
+    "season": 1932,
+    "opponent": "Swampscott",
+    "performances": [
+      {
+        "player": "George Woodman",
+        "stats": {
+          "interceptions": 1
+        },
+        "source": {
+          "label": "Contemporary game report · Saugus 0, Swampscott 0"
+        },
+        "note": "Returned a late interception to the two-yard line."
+      }
+    ]
+  },
+  {
+    "season": 1932,
+    "opponent": "Winchester",
+    "performances": [
+      {
+        "player": "George Woodman",
+        "stats": {
+          "fumbleRecoveries": 1
+        },
+        "source": {
+          "label": "Contemporary game report · Saugus 6, Winchester 0"
+        },
+        "note": "Recovered a fumble at midfield to set up the winning drive."
+      },
+      {
+        "player": "Walter Daniels",
+        "stats": {
+          "points": 6
+        },
+        "source": {
+          "label": "Contemporary game report · Saugus 6, Winchester 0"
+        },
+        "note": "Scored the only touchdown after Saugus drove 50 yards in eight plays."
       }
     ]
   },
@@ -780,38 +780,29 @@
   },
   {
     "season": 1944,
-    "opponent": "Watertown",
+    "opponent": "Amesbury",
     "performances": [
-      {
-        "player": "Bob Kane",
-        "stats": {
-          "rushingTouchdowns": 2,
-          "points": 12
-        },
-        "source": {
-          "label": "Newspaper game report · Watertown, Sept. 23 game",
-          "url": "sources/1944-september-october-clippings.txt"
-        }
-      },
       {
         "player": "Frank Pyszko",
         "stats": {
-          "interceptions": 1
+          "passingTouchdowns": 1,
+          "passingYards": 40
         },
         "source": {
-          "label": "Newspaper game report · Watertown, Sept. 23 game",
-          "url": "sources/1944-september-october-clippings.txt"
+          "label": "Newspaper game report · Oct. 14 game",
+          "url": "sources/1944-october-november-clippings.txt"
         }
       },
       {
         "player": "Art Spinney",
         "stats": {
-          "extraPoints": 1,
-          "points": 1
+          "receivingTouchdowns": 1,
+          "points": 6,
+          "receivingYards": 40
         },
         "source": {
-          "label": "Newspaper game report · Watertown, Sept. 23 game",
-          "url": "sources/1944-september-october-clippings.txt"
+          "label": "Newspaper game report · Oct. 14 game",
+          "url": "sources/1944-october-november-clippings.txt"
         }
       }
     ]
@@ -886,76 +877,6 @@
   },
   {
     "season": 1944,
-    "opponent": "Amesbury",
-    "performances": [
-      {
-        "player": "Frank Pyszko",
-        "stats": {
-          "passingTouchdowns": 1,
-          "passingYards": 40
-        },
-        "source": {
-          "label": "Newspaper game report · Oct. 14 game",
-          "url": "sources/1944-october-november-clippings.txt"
-        }
-      },
-      {
-        "player": "Art Spinney",
-        "stats": {
-          "receivingTouchdowns": 1,
-          "points": 6,
-          "receivingYards": 40
-        },
-        "source": {
-          "label": "Newspaper game report · Oct. 14 game",
-          "url": "sources/1944-october-november-clippings.txt"
-        }
-      }
-    ]
-  },
-  {
-    "season": 1944,
-    "opponent": "Melrose",
-    "performances": [
-      {
-        "player": "Frank Pyszko",
-        "stats": {
-          "interceptions": 5,
-          "rushingTouchdowns": 1,
-          "points": 6
-        },
-        "source": {
-          "label": "Daily Evening Item · Oct. 24, 1944",
-          "url": "sources/1944-october-november-clippings.txt"
-        }
-      },
-      {
-        "player": "Bob Kane",
-        "stats": {
-          "interceptions": 1,
-          "rushingTouchdowns": 1,
-          "points": 6
-        },
-        "source": {
-          "label": "Daily Evening Item · Oct. 24, 1944",
-          "url": "sources/1944-october-november-clippings.txt"
-        }
-      },
-      {
-        "player": "Jim Blundell",
-        "stats": {
-          "extraPoints": 1,
-          "points": 1
-        },
-        "source": {
-          "label": "Daily Evening Item · Oct. 24, 1944",
-          "url": "sources/1944-october-november-clippings.txt"
-        }
-      }
-    ]
-  },
-  {
-    "season": 1944,
     "opponent": "Lynn Classical",
     "performances": [
       {
@@ -1001,36 +922,6 @@
         },
         "source": {
           "label": "Daily Evening Item · Nov. 4, 1944, p. 7",
-          "url": "sources/1944-october-november-clippings.txt"
-        }
-      }
-    ]
-  },
-  {
-    "season": 1944,
-    "opponent": "Swampscott",
-    "performances": [
-      {
-        "player": "Frank Pyszko",
-        "stats": {
-          "rushingTouchdowns": 3,
-          "extraPoints": 1,
-          "points": 19
-        },
-        "source": {
-          "label": "Newspaper game report · Nov. 11 game",
-          "url": "sources/1944-october-november-clippings.txt"
-        }
-      },
-      {
-        "player": "Bob Kane",
-        "stats": {
-          "rushingTouchdowns": 2,
-          "extraPoints": 1,
-          "points": 13
-        },
-        "source": {
-          "label": "Newspaper game report · Nov. 11 game",
           "url": "sources/1944-october-november-clippings.txt"
         }
       }
@@ -1099,6 +990,105 @@
   },
   {
     "season": 1944,
+    "opponent": "Melrose",
+    "performances": [
+      {
+        "player": "Frank Pyszko",
+        "stats": {
+          "interceptions": 5,
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Daily Evening Item · Oct. 24, 1944",
+          "url": "sources/1944-october-november-clippings.txt"
+        }
+      },
+      {
+        "player": "Bob Kane",
+        "stats": {
+          "interceptions": 1,
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Daily Evening Item · Oct. 24, 1944",
+          "url": "sources/1944-october-november-clippings.txt"
+        }
+      },
+      {
+        "player": "Jim Blundell",
+        "stats": {
+          "extraPoints": 1,
+          "points": 1
+        },
+        "source": {
+          "label": "Daily Evening Item · Oct. 24, 1944",
+          "url": "sources/1944-october-november-clippings.txt"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1944,
+    "opponent": "Peabody",
+    "performances": [
+      {
+        "player": "Frank Pyszko",
+        "stats": {
+          "kickoffReturnTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Daily Evening Item · Nov. 29, 1944 · postseason",
+          "url": "sources/1944-closing-games-and-class-b-title.txt"
+        }
+      },
+      {
+        "player": "Charlie Sampson",
+        "stats": {
+          "extraPoints": 1,
+          "points": 1
+        },
+        "source": {
+          "label": "Daily Evening Item · Nov. 29, 1944 · postseason",
+          "url": "sources/1944-closing-games-and-class-b-title.txt"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1944,
+    "opponent": "Swampscott",
+    "performances": [
+      {
+        "player": "Frank Pyszko",
+        "stats": {
+          "rushingTouchdowns": 3,
+          "extraPoints": 1,
+          "points": 19
+        },
+        "source": {
+          "label": "Newspaper game report · Nov. 11 game",
+          "url": "sources/1944-october-november-clippings.txt"
+        }
+      },
+      {
+        "player": "Bob Kane",
+        "stats": {
+          "rushingTouchdowns": 2,
+          "extraPoints": 1,
+          "points": 13
+        },
+        "source": {
+          "label": "Newspaper game report · Nov. 11 game",
+          "url": "sources/1944-october-november-clippings.txt"
+        }
+      }
+    ]
+  },
+  {
+    "season": 1944,
     "opponent": "Wakefield",
     "performances": [
       {
@@ -1153,28 +1143,38 @@
   },
   {
     "season": 1944,
-    "opponent": "Peabody",
+    "opponent": "Watertown",
     "performances": [
       {
-        "player": "Frank Pyszko",
+        "player": "Bob Kane",
         "stats": {
-          "kickoffReturnTouchdowns": 1,
-          "points": 6
+          "rushingTouchdowns": 2,
+          "points": 12
         },
         "source": {
-          "label": "Daily Evening Item · Nov. 29, 1944 · postseason",
-          "url": "sources/1944-closing-games-and-class-b-title.txt"
+          "label": "Newspaper game report · Watertown, Sept. 23 game",
+          "url": "sources/1944-september-october-clippings.txt"
         }
       },
       {
-        "player": "Charlie Sampson",
+        "player": "Frank Pyszko",
+        "stats": {
+          "interceptions": 1
+        },
+        "source": {
+          "label": "Newspaper game report · Watertown, Sept. 23 game",
+          "url": "sources/1944-september-october-clippings.txt"
+        }
+      },
+      {
+        "player": "Art Spinney",
         "stats": {
           "extraPoints": 1,
           "points": 1
         },
         "source": {
-          "label": "Daily Evening Item · Nov. 29, 1944 · postseason",
-          "url": "sources/1944-closing-games-and-class-b-title.txt"
+          "label": "Newspaper game report · Watertown, Sept. 23 game",
+          "url": "sources/1944-september-october-clippings.txt"
         }
       }
     ]
@@ -1203,6 +1203,25 @@
           "label": "Boston Globe game report",
           "url": "photos/1946-saugus-peabody-upset.jpeg"
         }
+      }
+    ]
+  },
+  {
+    "season": 1947,
+    "opponent": "Amesbury",
+    "performances": [
+      {
+        "player": "Salvatore “Sardi” Nicolo",
+        "stats": {
+          "passingTouchdowns": 1,
+          "passingYards": 60,
+          "completions": 1
+        },
+        "source": {
+          "label": "Boston Globe · Laskey’s two scores against Amesbury",
+          "url": "photos/1947-boston-globe-laskey-amesbury.webp"
+        },
+        "note": "Threw a 60-yard touchdown pass to George Laskey, who scored on the play."
       }
     ]
   },
@@ -1432,6 +1451,24 @@
   },
   {
     "season": 1948,
+    "opponent": "Salem",
+    "performances": [
+      {
+        "player": "Salvatore “Sardi” Nicolo",
+        "stats": {
+          "passingTouchdowns": 1,
+          "passingYards": 69,
+          "completions": 1
+        },
+        "source": {
+          "label": "Boston Globe game report · 1948 season archive"
+        },
+        "note": "Threw a 69-yard touchdown pass to Ken Neale."
+      }
+    ]
+  },
+  {
+    "season": 1948,
     "opponent": "Swampscott",
     "performances": [
       {
@@ -1460,18 +1497,54 @@
   },
   {
     "season": 1949,
+    "opponent": "Amesbury",
+    "performances": [
+      {
+        "player": "Salvatore “Sardi” Nicolo",
+        "stats": {
+          "rushingTouchdowns": 2
+        },
+        "source": {
+          "label": "Detailed Amesbury game report",
+          "url": "sources/1949-amesbury-detail.webp"
+        },
+        "note": "Scored on runs of 3 and 53 yards in the detailed game report."
+      }
+    ]
+  },
+  {
+    "season": 1949,
+    "opponent": "Beverly",
+    "performances": [
+      {
+        "player": "Salvatore “Sardi” Nicolo",
+        "stats": {
+          "rushingTouchdowns": 1
+        },
+        "source": {
+          "label": "Henry Collins · Beverly game report",
+          "url": "sources/1949-beverly.webp"
+        },
+        "note": "Scored on a run after Richie Nicolo’s 28-yard completion to Ted Frederick helped set up the drive."
+      }
+    ]
+  },
+  {
+    "season": 1949,
     "opponent": "Brookline",
     "performances": [
       {
         "player": "Salvatore “Sardi” Nicolo",
         "stats": {
-          "interceptions": 3
+          "interceptions": 3,
+          "rushingTouchdowns": 1,
+          "points": 12
         },
         "source": {
           "label": "Dexter Smallman · Brookline game report",
           "url": "sources/1949-brookline.webp"
         },
-        "note": "Sept. 17, 1949 · Saugus won 26–14. Nicolo made two interceptions in the first half and his third on Brookline’s last possession."
+        "note": "Sept. 17, 1949 · Saugus won 26–14. Nicolo made two interceptions in the first half and his third on Brookline’s last possession. The newspaper box score credits Sardi with two touchdowns and three interceptions. The yearbook describes a 27-yard rushing touchdown. The accounts differ on the scoring sequence, and the other touchdown type is unresolved. Additional source: Dexter Smallman · Brookline game report."
       }
     ]
   },
@@ -1482,12 +1555,31 @@
       {
         "player": "Salvatore “Sardi” Nicolo",
         "stats": {
-          "points": 18
+          "points": 18,
+          "rushingTouchdowns": 3
         },
         "source": {
           "label": "Newspaper game report",
           "url": "sources/1949-chelsea.webp"
-        }
+        },
+        "note": "The yearbook lists runs of 15, 6 and 53 yards. Additional source: 1950 Tontoquonian · Football Folio, p. 69 (see 1949 season sources)."
+      }
+    ]
+  },
+  {
+    "season": 1949,
+    "opponent": "Lynn Classical",
+    "performances": [
+      {
+        "player": "Salvatore “Sardi” Nicolo",
+        "stats": {
+          "rushingTouchdowns": 1
+        },
+        "source": {
+          "label": "Newspaper scoring summary",
+          "url": "sources/1949-lynn-classical.webp"
+        },
+        "note": "The newspaper summary credits Sardi with one rushing touchdown and Fred Quinlan with two. The yearbook prose credits Sardi with two, but the newspaper split reconciles with the published season scoring totals."
       }
     ]
   },
@@ -1653,12 +1745,14 @@
       {
         "player": "Salvatore “Sardi” Nicolo",
         "stats": {
-          "points": 12
+          "points": 12,
+          "rushingTouchdowns": 2
         },
         "source": {
           "label": "Newspaper scoring summary",
           "url": "sources/1949-revere.webp"
-        }
+        },
+        "note": "The newspaper confirms two scores. The yearbook describes touchdown runs of 25 and 40 yards. Additional source: 1950 Tontoquonian · Football Folio, p. 69 (see 1949 season sources)."
       },
       {
         "player": "Tony Serino",
@@ -2555,6 +2649,112 @@
     ]
   },
   {
+    "season": 1974,
+    "opponent": "Gloucester",
+    "performances": [
+      {
+        "player": "John Nicolo",
+        "stats": {
+          "rushingTouchdowns": 2
+        },
+        "source": {
+          "label": "Newspaper scoring summary",
+          "url": "sources/1974-gloucester-scoring.webp"
+        },
+        "note": "Scored both Saugus touchdowns on runs."
+      }
+    ]
+  },
+  {
+    "season": 1974,
+    "opponent": "Lynn Classical",
+    "performances": [
+      {
+        "player": "John Nicolo",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "puntReturnTouchdowns": 1,
+          "rushingYards": 158
+        },
+        "source": {
+          "label": "Newspaper scoring summary",
+          "url": "sources/1974-lynn-classical-scoring.webp"
+        },
+        "note": "One touchdown run and a 66-yard punt-return touchdown. The Item game coverage credits him with 158 yards on 23 carries."
+      }
+    ]
+  },
+  {
+    "season": 1974,
+    "opponent": "Lynn English",
+    "performances": [
+      {
+        "player": "John Nicolo",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "rushingYards": 111
+        },
+        "source": {
+          "label": "Newspaper scoring summary",
+          "url": "sources/1974-lynn-english-scoring.webp"
+        },
+        "note": "28-yard touchdown run. The Item game coverage credits him with 111 yards on 15 carries."
+      }
+    ]
+  },
+  {
+    "season": 1974,
+    "opponent": "Marblehead",
+    "performances": [
+      {
+        "player": "John Nicolo",
+        "stats": {
+          "rushingTouchdowns": 1
+        },
+        "source": {
+          "label": "Newspaper scoring summary",
+          "url": "sources/1974-marblehead-scoring.webp"
+        },
+        "note": "4-yard touchdown run."
+      }
+    ]
+  },
+  {
+    "season": 1974,
+    "opponent": "Swampscott",
+    "performances": [
+      {
+        "player": "John Nicolo",
+        "stats": {
+          "rushingTouchdowns": 2
+        },
+        "source": {
+          "label": "Newspaper scoring summary",
+          "url": "sources/1974-swampscott-scoring.webp"
+        },
+        "note": "Two fourth-quarter touchdown runs."
+      }
+    ]
+  },
+  {
+    "season": 1974,
+    "opponent": "Winthrop",
+    "performances": [
+      {
+        "player": "John Nicolo",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "rushingYards": 138
+        },
+        "source": {
+          "label": "Newspaper scoring summary",
+          "url": "sources/1974-winthrop-scoring.webp"
+        },
+        "note": "10-yard touchdown run. The game roundup credits him with 138 yards."
+      }
+    ]
+  },
+  {
     "season": 1975,
     "opponent": "Beverly",
     "performances": [
@@ -2715,6 +2915,25 @@
           "label": "Newspaper scoring summary and game report",
           "url": "sources/1975-marblehead-scoring.webp"
         }
+      }
+    ]
+  },
+  {
+    "season": 1975,
+    "opponent": "Peabody",
+    "performances": [
+      {
+        "player": "John Nicolo",
+        "stats": {
+          "otherSpecialTeamsTouchdowns": 1,
+          "points": 6,
+          "rushingYards": 71
+        },
+        "source": {
+          "label": "Newspaper scoring summary",
+          "url": "photos/1975-item-saugus-wins-on-blocked-kick.webp"
+        },
+        "note": "Returned a blocked field goal for the only touchdown. The Daily Evening Item game report gives the return as 82 yards and the scoring summary gives 80. The Item box score credits him with 71 yards on 22 carries."
       }
     ]
   },
@@ -4916,6 +5135,24 @@
   },
   {
     "season": 2007,
+    "opponent": "Chelsea",
+    "performances": [
+      {
+        "player": "Mike Dean",
+        "stats": {
+          "rushingYards": 133,
+          "rushingTouchdowns": 3,
+          "points": 18
+        },
+        "source": {
+          "label": "Contributor-supplied Thanksgiving game clipping"
+        },
+        "note": "Nov. 22, 2007 at Stackpole Field: six carries, 133 rushing yards and three touchdowns. Saugus won 49–14."
+      }
+    ]
+  },
+  {
+    "season": 2007,
     "opponent": "Watertown",
     "performances": [
       {
@@ -5067,24 +5304,6 @@
     ]
   },
   {
-    "season": 2007,
-    "opponent": "Chelsea",
-    "performances": [
-      {
-        "player": "Mike Dean",
-        "stats": {
-          "rushingYards": 133,
-          "rushingTouchdowns": 3,
-          "points": 18
-        },
-        "source": {
-          "label": "Contributor-supplied Thanksgiving game clipping"
-        },
-        "note": "Nov. 22, 2007 at Stackpole Field: six carries, 133 rushing yards and three touchdowns. Saugus won 49–14."
-      }
-    ]
-  },
-  {
     "season": 2008,
     "opponent": "Marblehead",
     "performances": [
@@ -5156,23 +5375,6 @@
         },
         "source": {
           "label": "MaxPreps game box score"
-        }
-      }
-    ]
-  },
-  {
-    "season": 2014,
-    "opponent": "Lynn English",
-    "performances": [
-      {
-        "player": "Justin Winn",
-        "stats": {
-          "rushingTouchdowns": 5,
-          "points": 30
-        },
-        "source": {
-          "label": "Daily Item All-Scholastic profile",
-          "url": "photos/highlights-IMG_4149.webp"
         }
       }
     ]
@@ -5364,75 +5566,6 @@
   },
   {
     "season": 2014,
-    "opponent": "Northeast Metro Tech",
-    "performances": [
-      {
-        "player": "Dan Cacciola",
-        "stats": {
-          "rushingYards": 183,
-          "rushingTouchdowns": 3,
-          "points": 21,
-          "extraPoints": 1
-        },
-        "source": {
-          "label": "Boston Globe game report",
-          "url": "photos/2014-boston-globe-cacciola-off-and-running.webp"
-        },
-        "note": "The supplied box score credits him with a rushing two-point conversion."
-      },
-      {
-        "player": "Justin Winn",
-        "stats": {
-          "rushingYards": 120,
-          "rushingTouchdowns": 2,
-          "points": 14
-        },
-        "source": {
-          "label": "Boston Globe game report",
-          "url": "photos/2014-boston-globe-cacciola-off-and-running.webp"
-        },
-        "note": "The supplied box score credits him with a rushing two-point conversion."
-      }
-    ]
-  },
-  {
-    "season": 2014,
-    "opponent": "Triton Regional",
-    "performances": [
-      {
-        "player": "Justin Winn",
-        "stats": {
-          "rushingTouchdowns": 3,
-          "points": 24
-        },
-        "source": {
-          "label": "Supplied newspaper scoring summary · Triton Regional, 2014"
-        }
-      },
-      {
-        "player": "Dan Cacciola",
-        "stats": {
-          "rushingTouchdowns": 1,
-          "points": 6
-        },
-        "source": {
-          "label": "Supplied newspaper scoring summary · Triton Regional, 2014"
-        }
-      },
-      {
-        "player": "Seth Roy",
-        "stats": {
-          "rushingTouchdowns": 1,
-          "points": 6
-        },
-        "source": {
-          "label": "Supplied newspaper scoring summary · Triton Regional, 2014"
-        }
-      }
-    ]
-  },
-  {
-    "season": 2014,
     "opponent": "Cape Cod Tech",
     "performances": [
       {
@@ -5484,52 +5617,6 @@
         },
         "source": {
           "label": "Supplied newspaper scoring summary · Cape Cod Tech, 2014"
-        }
-      }
-    ]
-  },
-  {
-    "season": 2014,
-    "opponent": "Pentucket Regional",
-    "performances": [
-      {
-        "player": "Justin Winn",
-        "stats": {
-          "rushingTouchdowns": 4,
-          "points": 24
-        },
-        "source": {
-          "label": "Supplied newspaper scoring summary · Pentucket Regional, 2014"
-        }
-      },
-      {
-        "player": "Dan Cacciola",
-        "stats": {
-          "rushingTouchdowns": 1,
-          "points": 10
-        },
-        "source": {
-          "label": "Supplied newspaper scoring summary · Pentucket Regional, 2014"
-        }
-      },
-      {
-        "player": "Marvins Moife",
-        "stats": {
-          "rushingTouchdowns": 1,
-          "points": 6
-        },
-        "source": {
-          "label": "Supplied newspaper scoring summary · Pentucket Regional, 2014"
-        }
-      },
-      {
-        "player": "Luke Furrette",
-        "stats": {
-          "extraPoints": 1,
-          "points": 1
-        },
-        "source": {
-          "label": "Supplied newspaper scoring summary · Pentucket Regional, 2014"
         }
       }
     ]
@@ -5591,6 +5678,138 @@
         },
         "source": {
           "label": "Supplied newspaper game roundup · Hamilton-Wenham, 2014"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2014,
+    "opponent": "Lynn English",
+    "performances": [
+      {
+        "player": "Justin Winn",
+        "stats": {
+          "rushingTouchdowns": 5,
+          "points": 30
+        },
+        "source": {
+          "label": "Daily Item All-Scholastic profile",
+          "url": "photos/highlights-IMG_4149.webp"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2014,
+    "opponent": "Northeast Metro Tech",
+    "performances": [
+      {
+        "player": "Dan Cacciola",
+        "stats": {
+          "rushingYards": 183,
+          "rushingTouchdowns": 3,
+          "points": 21,
+          "extraPoints": 1
+        },
+        "source": {
+          "label": "Boston Globe game report",
+          "url": "photos/2014-boston-globe-cacciola-off-and-running.webp"
+        },
+        "note": "The supplied box score credits him with a rushing two-point conversion."
+      },
+      {
+        "player": "Justin Winn",
+        "stats": {
+          "rushingYards": 120,
+          "rushingTouchdowns": 2,
+          "points": 14
+        },
+        "source": {
+          "label": "Boston Globe game report",
+          "url": "photos/2014-boston-globe-cacciola-off-and-running.webp"
+        },
+        "note": "The supplied box score credits him with a rushing two-point conversion."
+      }
+    ]
+  },
+  {
+    "season": 2014,
+    "opponent": "Pentucket Regional",
+    "performances": [
+      {
+        "player": "Justin Winn",
+        "stats": {
+          "rushingTouchdowns": 4,
+          "points": 24
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Pentucket Regional, 2014"
+        }
+      },
+      {
+        "player": "Dan Cacciola",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 10
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Pentucket Regional, 2014"
+        }
+      },
+      {
+        "player": "Marvins Moife",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Pentucket Regional, 2014"
+        }
+      },
+      {
+        "player": "Luke Furrette",
+        "stats": {
+          "extraPoints": 1,
+          "points": 1
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Pentucket Regional, 2014"
+        }
+      }
+    ]
+  },
+  {
+    "season": 2014,
+    "opponent": "Triton Regional",
+    "performances": [
+      {
+        "player": "Justin Winn",
+        "stats": {
+          "rushingTouchdowns": 3,
+          "points": 24
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Triton Regional, 2014"
+        }
+      },
+      {
+        "player": "Dan Cacciola",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Triton Regional, 2014"
+        }
+      },
+      {
+        "player": "Seth Roy",
+        "stats": {
+          "rushingTouchdowns": 1,
+          "points": 6
+        },
+        "source": {
+          "label": "Supplied newspaper scoring summary · Triton Regional, 2014"
         }
       }
     ]
